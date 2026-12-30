@@ -89,7 +89,7 @@ function reveal(){
    <div class="answer">${q.answer}</div><p>${q.explanation}</p>
    <div class="result">${h?s?'Punkt dla obu stron!':'Punkt dla ludzi!':s?'Punkt dla kamieni!':'Pudło po obu stronach!'}<br>
    Ludzie ${mark(human,q)}　 Kamienie ${mark(stone,q)}</div>
-   <a target="_blank" rel="noopener noreferrer" href="${q.source}">Źródło · ${new URL(q.source).hostname.replace(/^www\./,'')} ↗</a>`)+
+   <a target="_blank" rel="noopener noreferrer" href="${q.source}">Źródło · ${new URL(q.source).hostname.replace(/^www\./,'')} ↗</a>${q.extra?`<br><a target="_blank" rel="noopener noreferrer" href="${q.extra}">Drugie źródło · ${new URL(q.extra).hostname} ↗</a>`:""}`)+
    `<button class="primary" onclick="next()">${rounds.length===5?'Zobacz wynik':'Następne pytanie'} <span>➜</span></button>`)
 }
 function finish(){

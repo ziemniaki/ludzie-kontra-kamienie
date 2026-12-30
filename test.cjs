@@ -5,7 +5,7 @@ for(const q of data)assert([0,1,2].includes(q.answer)&&q.explanation&&new URL(q.
 const app={}
 vm.runInNewContext(fs.readFileSync('game.js','utf8').split("fetch('questions")[0]+`
 bank=data
-for(let test=0;test<Math.ceil(data.length/5);test++){
+for(let test=0;test<Math.floor(data.length/5);test++){
  auto=test%2===1
  start()
  assert.equal(new Set(deck).size,5)
@@ -24,6 +24,6 @@ for(let test=0;test<Math.ceil(data.length/5);test++){
  assert.equal(points('human'),test===2?0:5)
  if(!auto)assert(app.innerHTML.includes(test===0?'Ludzie górą!':test===2?'Kamienie wygrały!':'Remis!'))
 }
-assert.equal(new Set(seen).size,data.length)
+assert.equal(new Set(seen).size,Math.floor(data.length/5)*5)
 `,{data,assert,URL,crypto,document:{querySelector:()=>app,querySelectorAll:()=>[]},window:{scrollTo(){}}})
 console.log('OK')

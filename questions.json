@@ -2,10 +2,11 @@
   {
     "id": 1,
     "category": "Geografia",
-    "question": "Z iloma królestwami Kanada uzgodniła w 2022 roku podział wyspy Hans?",
-    "answer": 1,
-    "explanation": "Z Królestwem Danii. Przez wyspę przebiega granica między Kanadą a Grenlandią.",
-    "source": "https://www.canada.ca/en/global-affairs/news/2022/06/boundary-dispute.html"
+    "question": "Z iloma państwami Kanada ma granicę lądową po zawarciu umowy o podziale wyspy Hans?",
+    "answer": 2,
+    "explanation": "Z USA i Królestwem Danii. Ta druga granica przecina maleńką wyspę Hans między Kanadą a Grenlandią.",
+    "source": "https://www.canada.ca/en/global-affairs/news/2022/06/boundary-dispute.html",
+    "extra": "https://publications.gc.ca/collections/collection_2025/parl/xc11-1/XC11-1-2-451-5-eng.pdf#page=11"
   },
   {
     "id": 2,
@@ -146,9 +147,9 @@
   {
     "id": 19,
     "category": "Film",
-    "question": "Ile filmów z oryginalnej trylogii „Gwiezdnych wojen” (1977–1983) wyreżyserował osobiście George Lucas?",
-    "answer": 1,
-    "explanation": "Wyłącznie pierwszą część („Nowa nadzieja”, 1977); „Imperium kontratakuje” wyreżyserował Irvin Kershner, a „Powrót Jedi” — Richard Marquand.",
+    "question": "Ile razy nazwisko George’a Lucasa pojawia się jako nazwisko głównego reżysera w dwóch kontynuacjach pierwszych „Gwiezdnych wojen” z lat 1980 i 1983?",
+    "answer": 0,
+    "explanation": "„Imperium kontratakuje” wyreżyserował Irvin Kershner, a „Powrót Jedi” Richard Marquand.",
     "source": "https://en.wikipedia.org/wiki/Star_Wars_original_trilogy"
   },
   {
@@ -274,10 +275,11 @@
   {
     "id": 35,
     "category": "Muzyka i film",
-    "question": "Ilu reżyserów o nazwisku Scorsese nakręciło teledysk Michaela Jacksona do „Bad”?",
-    "answer": 1,
-    "explanation": "Za kamerą stanął Martin Scorsese. W klipie wystąpił też Wesley Snipes.",
-    "source": "https://www.filmweb.pl/film/Bad-1987-151986"
+    "question": "Przy ilu z tych dwóch produkcji za kamerą jako reżyser stanął Martin Scorsese – filmie „Infiltracja” i teledysku „Bad” Michaela Jacksona?",
+    "answer": 2,
+    "explanation": "Przy obu. Za „Infiltrację” dostał Oscara za reżyserię. Klip do „Bad” nakręcił blisko dwie dekady wcześniej.",
+    "source": "https://www.filmweb.pl/film/Bad-1987-151986",
+    "extra": "https://www.oscars.org/oscars/ceremonies/2007/D?qt-honorees=1"
   },
   {
     "id": 36,
@@ -410,10 +412,11 @@
   {
     "id": 52,
     "category": "Moda",
-    "question": "Z iloma włoskimi domami mody z pary Chanel i Fendi Karl Lagerfeld współpracował już w 1965 roku?",
-    "answer": 1,
-    "explanation": "Z włoskim Fendi. Chanel to francuski dom mody.",
-    "source": "https://fidmmuseum.org/learn/articles/legacy-karl-lagerfeld"
+    "question": "Dla ilu z tych domów mody pracował Karl Lagerfeld – Chanel i Fendi?",
+    "answer": 2,
+    "explanation": "Dla obu. Z Fendi współpracował już w 1965 roku, a do Chanel przyszedł w 1983 roku.",
+    "source": "https://fidmmuseum.org/learn/articles/legacy-karl-lagerfeld",
+    "extra": "https://www.chanel.com/us/about-chanel/the-house-of-chanel/1980/"
   },
   {
     "id": 53,

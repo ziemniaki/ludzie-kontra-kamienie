@@ -6,10 +6,16 @@ const app={}
 vm.runInNewContext(fs.readFileSync('game.js','utf8').split("fetch('questions")[0]+`
 bank=data
 ids=new Set(bank.map(q=>q.id))
-for(let test=0;test<Math.floor(data.length/5);test++){
+assert.equal(matchSize,5)
+for(const size of [5,10,20]){
+ chooseLength(size)
+ home()
+ assert(app.innerHTML.includes('chooseLength('+size+')" aria-pressed="true"'))
+ for(let test=0;test<Math.floor(data.length/size);test++){
  auto=test%2===1
  start()
- for(let i=0;i<5;i++){
+ for(let i=0;i<size;i++){
+   assert(app.innerHTML.includes("Tura "+(i+1)+" / "+size))
    const q=deck[i]
    assert(!app.innerHTML.includes('href='))
    select('human',test===2?(q.answer+1)%3:q.answer)
@@ -19,15 +25,17 @@ for(let test=0;test<Math.floor(data.length/5);test++){
    }
    assert(!app.disabled)
    reveal()
+   assert.equal(app.innerHTML.includes("Zobacz wynik"),i===size-1)
    assert(app.innerHTML.includes(q.source)&&digits.includes(stone))
    if(q.extra)assert(app.innerHTML.includes(q.extra))
    next()
  }
- assert.equal(new Set(deck).size,5)
- assert.equal(points('human'),test===2?0:5)
+ assert.equal(new Set(deck).size,size)
+ assert.equal(points('human'),test===2?0:size)
  if(!auto)assert(app.innerHTML.includes(test===0?'Ludzie górą!':test===2?'Kamienie wygrały!':'Remis!'))
 }
-assert.equal(new Set(seen).size,Math.floor(data.length/5)*5)
+assert.equal(new Set(seen).size,Math.floor(data.length/size)*size)
+}
 `,{data,assert,URL,crypto,document:{querySelector:()=>app,querySelectorAll:()=>[]},window:{scrollTo(){}}})
 
 // Two tabs, interrupted matches, reloads and new questions.

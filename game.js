@@ -1,5 +1,12 @@
 const app=document.querySelector('#app')
 let bank,auto=false,deck=[],rounds=[],human=null,stone=null,seen=[]
+const lengths=[5,10,20]
+let matchSize=5
+function chooseLength(n){
+  if(!lengths.includes(n))return
+  matchSize=n
+  document.querySelectorAll('#lengths button').forEach((el,i)=>el.setAttribute('aria-pressed',lengths[i]===n))
+}
 const digits=[0,1,2]
 function random(n){
   const byte=new Uint32Array(1)
@@ -27,8 +34,12 @@ let ids
 function home(){
   readHistory()
   show(`<img src="duel.svg" alt=""><h1>Ludzie <span>kontra</span><br>Kamienie</h1>
-   <p class="lead">Cała impreza przeciwko ślepemu trafowi.<br>5 pytań. 3 odpowiedzi. Kto wygra?</p>
-   <section class="controls"><label>Kto losuje za kamienie?</label><div class="pair">
+   <p class="lead">Cała impreza przeciwko ślepemu trafowi.</p>
+   <section class="controls">
+   <label id="lengthTitle">Ile pytań w rundzie?</label>
+   <div class="pair" id="lengths" role="group" aria-labelledby="lengthTitle">
+   ${lengths.map(n=>`<button onclick="chooseLength(${n})" aria-pressed="${n===matchSize}">${n}</button>`).join('')}</div>
+   <label>Kto losuje za kamienie?</label><div class="pair" id="modes">
    <button onclick="mode(false)" aria-pressed="${!auto}">My ręcznie</button>
    <button onclick="mode(true)" aria-pressed="${auto}">Gra losuje</button></div>
    <button class="primary" onclick="start()">Zaczynamy! <span>➜</span></button>
@@ -36,7 +47,7 @@ function home(){
 }
 function mode(value){
   auto=value
-  document.querySelectorAll('.pair button').forEach((el,i)=>el.setAttribute('aria-pressed',auto===!!i))
+  document.querySelectorAll('#modes button').forEach((el,i)=>el.setAttribute('aria-pressed',auto===!!i))
 }
 function start(){
   rounds=[]
@@ -48,7 +59,7 @@ function draw(){
   const used=new Set(seen)
   let pool=bank.filter(q=>!used.has(q.id))
   if(!pool.length){
-    const recent=new Set(seen.slice(-5))
+    const recent=new Set(seen.slice(-matchSize))
     seen=[]
     pool=bank.filter(q=>!recent.has(q.id))
     if(!pool.length)pool=bank
@@ -68,7 +79,7 @@ function draw(){
   paint()
 }
 function next(){
-  if(rounds.length===5)return finish()
+  if(rounds.length===matchSize)return finish()
   // Serialize draws across tabs sharing the same browser storage.
   if(globalThis.navigator?.locks){
     app.innerHTML=''
@@ -95,7 +106,7 @@ function card(q,tail=''){
   return `<article><b class="tag">${q.category}</b><h2>${q.question}</h2>${tail}</article>`
 }
 function paint(){
-  show(score(`Tura ${rounds.length+1} / 5`)+card(deck[rounds.length])+choices('human','Wasza odpowiedź')+
+  show(score(`Tura ${rounds.length+1} / ${matchSize}`)+card(deck[rounds.length])+choices('human','Wasza odpowiedź')+
     (auto?'':choices('stone','Wynik kamieni'))+
     `<button class="primary" id="reveal" onclick="reveal()" disabled>${auto?'Losuj i sprawdź':'Sprawdź odpowiedź'} <span>➜</span></button>
     <div class="sub"><button onclick="leave()">Zakończ grę</button></div>`)
@@ -114,12 +125,12 @@ function reveal(){
   if(auto)stone=random(3)
   rounds.push({human,stone,q})
   const h=human===q.answer,s=stone===q.answer
-  show(score(`Tura ${rounds.length} / 5`)+card(q,`
+  show(score(`Tura ${rounds.length} / ${matchSize}`)+card(q,`
    <div class="answer">${q.answer}</div><p>${q.explanation}</p>
    <div class="result">${h?s?'Punkt dla obu stron!':'Punkt dla ludzi!':s?'Punkt dla kamieni!':'Pudło po obu stronach!'}<br>
    Ludzie ${mark(human,q)}　 Kamienie ${mark(stone,q)}</div>
    <a target="_blank" rel="noopener noreferrer" href="${q.source}">Źródło · ${new URL(q.source).hostname.replace(/^www\./,'')} ↗</a>${q.extra?`<br><a target="_blank" rel="noopener noreferrer" href="${q.extra}">Drugie źródło · ${new URL(q.extra).hostname} ↗</a>`:""}`)+
-   `<button class="primary" onclick="next()">${rounds.length===5?'Zobacz wynik':'Następne pytanie'} <span>➜</span></button>`)
+   `<button class="primary" onclick="next()">${rounds.length===matchSize?'Zobacz wynik':'Następne pytanie'} <span>➜</span></button>`)
 }
 function finish(){
   const diff=points('human')-points('stone')

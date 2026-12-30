@@ -3489,5 +3489,405 @@
     "answer": 0,
     "explanation": "Drewniane elementy podpory zazębiają się dzięki tradycyjnym złączom ciesielskim. Dotyczy to konstrukcji tarasu, a nie całej świątyni.",
     "source": "https://kiyomizu-dera.com/stage/"
+  },
+  {
+    "id": 411,
+    "category": "Film",
+    "question": "Ilu spośród pięciu czarodziejów (Istarich) Śródziemia pojawia się osobiście na ekranie w kinowej trylogii „Władca Pierścieni” (2001–2003)?",
+    "answer": 2,
+    "explanation": "Wyłącznie Gandalf i Saruman. Radagast pojawił się dopiero w „Hobbicie”, a dwóch Błękitnych Czarodziejów nie pokazano wcale.",
+    "source": "https://en.wikipedia.org/wiki/Wizards_in_Middle-earth"
+  },
+  {
+    "id": 412,
+    "category": "Film",
+    "question": "Ilu ludzi z załogi Nostromo przeżywa wydarzenia filmu „Obcy – ósmy pasażer Nostromo” (1979)?",
+    "answer": 1,
+    "explanation": "Wyłącznie Ellen Ripley. Towarzyszył jej w kapsule ratunkowej jeszcze tylko rudy kot Jonesy.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Alien_%28franchise%29_characters"
+  },
+  {
+    "id": 413,
+    "category": "Seriale",
+    "question": "Ile dzieci adoptowali Monica i Chandler w finale serialu „Przyjaciele”?",
+    "answer": 2,
+    "explanation": "Monica i Chandler spodziewali się jednego dziecka. Ku ich zaskoczeniu Erica urodziła bliźnięta. Dali im na imię Jack i Erica.",
+    "source": "https://www.youtube.com/watch?v=evYEy8T7feY"
+  },
+  {
+    "id": 414,
+    "category": "Film",
+    "question": "Ilu hobbitów z dziewięcioosobowej Drużyny Pierścienia dotarło razem aż do wnętrza Góry Przeznaczenia w „Powrocie króla”?",
+    "answer": 2,
+    "explanation": "Frodo i Sam weszli do wnętrza góry. Merry i Pippin walczyli pod Czarną Bramą.",
+    "source": "https://ew.com/frodo-returns-in-lord-of-the-rings-the-hunt-for-gollum-first-look-12138321"
+  },
+  {
+    "id": 415,
+    "category": "Seriale",
+    "question": "Ile razy w całym serialu „Przyjaciele” Ross Geller wziął ślub z Rachel Green?",
+    "answer": 1,
+    "explanation": "Raz, po pijaku w Las Vegas w finale piątego sezonu. W dziesiątym sezonie znów się zeszli, ale drugiego ślubu w serialu już nie było.",
+    "source": "https://ew.com/friends-experience-las-vegas-ross-rachel-wedding-chapel-8662592"
+  },
+  {
+    "id": 416,
+    "category": "Film",
+    "question": "Ile palców odgryzł Gollum Frodowi Bagginsowi w Szczelinie Zagłady na Górze Przeznaczenia?",
+    "answer": 1,
+    "explanation": "Ten jeden, na którym Frodo miał założony Jedyny Pierścień.",
+    "source": "https://www.digitalspy.com/movies/a31925985/lord-of-the-rings-ending-frodo-gollum/"
+  },
+  {
+    "id": 417,
+    "category": "Film",
+    "question": "W ilu częściach trylogii „Powrót do przyszłości” widzimy Marty’ego McFly’a w roku 2015?",
+    "answer": 1,
+    "explanation": "Tylko w drugiej. W finale pierwszego filmu widzimy odlot DeLoreana, a dopiero w sequelu poznajemy Hill Valley z 21 października 2015 roku.",
+    "source": "https://www.backtothefuture.com/movies/backtothefuture2"
+  },
+  {
+    "id": 418,
+    "category": "Film",
+    "question": "Ile razy w „Pulp Fiction” widzowie mogą zobaczyć samą zawartość walizki Marsellusa Wallace’a?",
+    "answer": 0,
+    "explanation": "Widać wyłącznie złotą poświatę padającą na twarze bohaterów. Tarantino świadomie zostawił zawartość wyobraźni widzów.",
+    "source": "https://www.mentalfloss.com/entertainment/movies/pulp-fiction-secrets-easter-eggs"
+  },
+  {
+    "id": 419,
+    "category": "Film",
+    "question": "Ile kobiet wchodziło w skład oryginalnej sześcioosobowej drużyny w pierwszym filmie „Avengers” z 2012 roku?",
+    "answer": 1,
+    "explanation": "Wyłącznie Czarna Wdowa, czyli Natasha Romanoff. Scarlet Witch czy Kapitan Marvel dołączyły dopiero w późniejszych filmach.",
+    "source": "https://www.wired.com/2012/08/open-letter-to-joss-whedon"
+  },
+  {
+    "id": 420,
+    "category": "Film",
+    "question": "Ile solowych filmów kinowych pod własnym tytułem dostał w pierwszych trzech fazach kinowego uniwersum Marvela (MCU, 2008–2019) Hawkeye (Clint Barton)?",
+    "answer": 0,
+    "explanation": "W przeciwieństwie do Iron Mana, Thora, Kapitana Ameryki i Hulka nie miał własnego filmu — dostał później serial na Disney+.",
+    "source": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe"
+  },
+  {
+    "id": 421,
+    "category": "Seriale",
+    "question": "Ile nagród Primetime Emmy zdobył serial „Zadzwoń do Saula” w ciągu sześciu sezonów?",
+    "answer": 0,
+    "explanation": "Serial zdobył 53 nominacje do nagród Primetime Emmy. Żadna nie przyniosła mu statuetki.",
+    "source": "https://www.televisionacademy.com/shows/better-call-saul"
+  },
+  {
+    "id": 422,
+    "category": "Seriale",
+    "question": "Ile razy w całym serialu „Gra o tron” (2011–2019) Daenerys Targaryen zasiadła na Żelaznym Tronie?",
+    "answer": 0,
+    "explanation": "W finale podeszła do tronu i dotknęła jego poręczy, ale zginęła z ręki Jona Snowa, zanim zdążyła na nim usiąść.",
+    "source": "https://www.abc.net.au/news/2019-05-20/game-of-thrones-season-8-episode-6-wrap/11131388"
+  },
+  {
+    "id": 423,
+    "category": "Film",
+    "question": "Ilu z sześciu oryginalnych Avengersów podniosło młot Thora (Mjolnir) i walczyło nim w filmie „Avengers: Koniec gry” (2019)?",
+    "answer": 2,
+    "explanation": "Thor oraz Kapitan Ameryka, który ku zaskoczeniu wszystkich przyzwał młot w finałowej bitwie z Thanosem.",
+    "source": "https://comicbook.com/marvel/news/avengers-endgame-directors-why-captain-america-lift-wield-thor-hammer-mjolnir-worthy/"
+  },
+  {
+    "id": 424,
+    "category": "Film",
+    "question": "Ile z pierwszych sześciu filmów o Terminatorze wyreżyserował James Cameron?",
+    "answer": 2,
+    "explanation": "Pierwszego „Terminatora” z 1984 r. oraz „Terminatora 2: Dzień sądu” z 1991 r. Przy późniejszych częściach nie stawał już za kamerą.",
+    "source": "https://en.wikipedia.org/wiki/Terminator_%28franchise%29"
+  },
+  {
+    "id": 425,
+    "category": "Seriale",
+    "question": "Ile razy w finałowej scenie „Rodziny Soprano” w restauracji Holsten’s widzimy, jak ktoś strzela do Tony’ego?",
+    "answer": 0,
+    "explanation": "Gdy Tony podnosi wzrok, ekran nagle robi się czarny. Widzowie nie dowiadują się, co stało się potem.",
+    "source": "https://www.rte.ie/entertainment/2007/1024/411596-thesopranos/"
+  },
+  {
+    "id": 426,
+    "category": "Popkultura",
+    "question": "Ile osób spośród czwórki Huncwotów (James Potter, Syriusz Black, Remus Lupin, Peter Pettigrew) było wilkołakiem?",
+    "answer": 1,
+    "explanation": "Tylko Remus Lupin. Pozostali trzej nauczyli się zmieniać w zwierzęta jako animagowie, żeby dotrzymywać mu towarzystwa podczas pełni.",
+    "source": "https://www.harrypotter.com/fact-file/magical-miscellany/marauders"
+  },
+  {
+    "id": 427,
+    "category": "Popkultura",
+    "question": "Ile razy w siedmiu książkach o Harrym Potterze główny bohater rzucił zaklęcie uśmiercające Avada Kedavra?",
+    "answer": 0,
+    "explanation": "W przeciwieństwie do Crucio i Imperio, Harry nigdy nie użył zaklęcia uśmiercającego — jego znakiem firmowym pozostało Expelliarmus.",
+    "source": "https://www.hp-lexicon.org/magic/killing-curse/"
+  },
+  {
+    "id": 428,
+    "category": "Seriale",
+    "question": "Ile aktorskich nominacji do nagrody Emmy otrzymała Courteney Cox za rolę Moniki Geller w dziesięciu sezonach serialu „Przyjaciele” (1994–2004)?",
+    "answer": 0,
+    "explanation": "Jako jedyna z głównej szóstki obsady nie dostała ani jednej aktorskiej nominacji za ten serial (nominowano ją dopiero lata później jako producentkę odcinka specjalnego).",
+    "source": "https://www.abc.net.au/news/2010-08-16/courteney-cox-hurt-by-emmy-snubs/946024"
+  },
+  {
+    "id": 429,
+    "category": "Seriale",
+    "question": "Ile statuetek Emmy zdobył Steve Carell za swoją kultową rolę Michaela Scotta w amerykańskim serialu „Biuro” (The Office)?",
+    "answer": 0,
+    "explanation": "Nominowano go sześć razy z rzędu i za każdym razem wracał do domu bez statuetki.",
+    "source": "https://www.televisionacademy.com/bios/steve-carell"
+  },
+  {
+    "id": 430,
+    "category": "Seriale",
+    "question": "Ile dzieci miał łącznie Ross Geller pod koniec finałowego, dziesiątego sezonu serialu „Przyjaciele”?",
+    "answer": 2,
+    "explanation": "Syna Bena z pierwszego małżeństwa z Carol oraz córkę Emmę ze związku z Rachel.",
+    "source": "https://www.friends-tv.org/faq.html"
+  },
+  {
+    "id": 431,
+    "category": "Film",
+    "question": "Ile razy w filmie „Gwiezdne wojny: Imperium kontratakuje” (1980) Darth Vader wypowiada dokładnie słynne zdanie „Luke, jestem twoim ojcem” („Luke, I am your father”)?",
+    "answer": 0,
+    "explanation": "Naprawdę mówi: „Nie, to ja jestem twoim ojcem” („No, I am your father”). Wersja z imieniem Luke’a to jeden z najsłynniejszych fałszywych cytatów w kinie.",
+    "source": "https://www.reuters.com/world/us/five-facts-james-earl-jones-2024-09-09/"
+  },
+  {
+    "id": 432,
+    "category": "Seriale",
+    "question": "Ilu prób potrzebował Bryan Cranston, żeby trafić pizzą na dach domu Waltera White’a w „Breaking Bad”?",
+    "answer": 1,
+    "explanation": "Trafił za pierwszym razem. Ekipa przygotowała zapasowe pizze na wypadek kolejnych prób.",
+    "source": "https://time.com/5695599/breaking-bad-pizza-scene-evolution/"
+  },
+  {
+    "id": 433,
+    "category": "Film",
+    "question": "Ile razy w ostatniej scenie filmu „Incepcja” (2010) widzowie widzą, jak kręcący się na stole bączek Cobba faktycznie przewraca się i zatrzymuje?",
+    "answer": 0,
+    "explanation": "Obraz urywa się w momencie, gdy bączek leciutko się chwieje — zanim ktokolwiek zobaczy, czy upadnie.",
+    "source": "https://parade.com/entertainment/what-is-the-meaning-of-the-spinning-top-at-the-end-of-inception"
+  },
+  {
+    "id": 434,
+    "category": "Film",
+    "question": "Ile statuetek Oscara zdobyła łącznie cała ośmioczęściowa główna seria filmów o Harrym Potterze (2001–2011)?",
+    "answer": 0,
+    "explanation": "Dwanaście nominacji i ani jednej wygranej. Pierwszego Oscara dla tego uniwersum zdobyły dopiero „Fantastyczne zwierzęta” za kostiumy.",
+    "source": "https://www.slashfilm.com/1790729/harry-potter-only-movies-without-oscar-nominations/"
+  },
+  {
+    "id": 435,
+    "category": "Film",
+    "question": "Ile indywidualnych statuetek Oscara zdobył w całej swojej karierze reżyser Stanley Kubrick?",
+    "answer": 1,
+    "explanation": "Wyłącznie za efekty specjalne do „2001: Odysei kosmicznej”. Mimo dwunastu innych nominacji nigdy nie wygrał za reżyserię ani scenariusz.",
+    "source": "https://www.slashfilm.com/1802531/stanley-kubrick-oscar-win-not-best-director/"
+  },
+  {
+    "id": 436,
+    "category": "Seriale",
+    "question": "Ilu aktorów kolejno grało główną rolę Geralta z Rivii w pierwszych czterech sezonach „Wiedźmina” Netfliksa?",
+    "answer": 2,
+    "explanation": "Henry Cavill w sezonach 1–3, a od czwartego sezonu (2025) w Białego Wilka wcielił się Liam Hemsworth.",
+    "source": "https://www.netflix.com/tudum/articles/the-witcher-season-4-liam-hemsworth"
+  },
+  {
+    "id": 437,
+    "category": "Film",
+    "question": "Ile statuetek Oscara zdobył pierwszy film „Shrek” (2001)?",
+    "answer": 1,
+    "explanation": "Wygrał historycznego, pierwszego w dziejach Oscara za najlepszy pełnometrażowy film animowany.",
+    "source": "https://www.oscars.org/oscars/ceremonies/2002/S?qt-honorees=1"
+  },
+  {
+    "id": 438,
+    "category": "Seriale",
+    "question": "Ilu uczestników pierwszego sezonu koreańskiego serialu „Squid Game” (2021) przeżyło finałową grę i zgarnęło główną nagrodę?",
+    "answer": 1,
+    "explanation": "Wyłącznie Seong Gi-hun, czyli gracz z numerem 456.",
+    "source": "https://www.netflix.com/tudum/articles/squid-game-season-1-ending-explainer?inapp=true"
+  },
+  {
+    "id": 439,
+    "category": "Film",
+    "question": "Ile statuetek Oscara zdobył łącznie Quentin Tarantino do końca 2025 roku?",
+    "answer": 2,
+    "explanation": "Obie za najlepszy scenariusz oryginalny — w 1995 roku za „Pulp Fiction” i w 2013 roku za „Django”.",
+    "source": "https://www.romacinemafest.it/wp-content/uploads/2021/07/Comunicato-Press-Release-Prime-anticipazioni-Festa-del-Cinema-2021-Sneak-previews-of-the-Rome-Film-Fest-2021.pdf#page=4"
+  },
+  {
+    "id": 440,
+    "category": "Seriale",
+    "question": "Ile razy w całym oryginalnym serialu „Star Trek” (1966–1969) kapitan Kirk wypowiada dokładne zdanie „Beam me up, Scotty”?",
+    "answer": 0,
+    "explanation": "W serialu padają zbliżone komendy (np. „Scotty, beam us up”), ale ta najsłynniejsza wersja nie pojawia się w oryginale ani razu.",
+    "source": "https://www.tvline.com/2340416/william-shatner-never-said-star-trek-line-beam-me-up-scotty/"
+  },
+  {
+    "id": 441,
+    "category": "Film",
+    "question": "Ile słońc widać na niebie nad farmą młodego Luke’a Skywalkera na pustynnej planecie Tatooine?",
+    "answer": 2,
+    "explanation": "Luke ogląda podwójny zachód słońca. Tatooine krąży wokół pary gwiazd.",
+    "source": "https://www.starwars.com/databank/tatooine/"
+  },
+  {
+    "id": 442,
+    "category": "Film",
+    "question": "Ile Gwiazd Śmierci zniszczyła Rebelia w oryginalnej trylogii „Gwiezdnych wojen” (1977–1983)?",
+    "answer": 2,
+    "explanation": "Pierwszą w „Nowej nadziei” i drugą, jeszcze nieukończoną, w „Powrocie Jedi”.",
+    "source": "https://www.starwars.com/news/star-wars-echoes-wedge-antilles-and-poe-dameron"
+  },
+  {
+    "id": 443,
+    "category": "Film",
+    "question": "Ile zdrowych, pełnowymiarowych płetw piersiowych ma tytułowa rybka w filmie Pixara „Gdzie jest Nemo”?",
+    "answer": 1,
+    "explanation": "Nemo ma jedną pełnowymiarową płetwę piersiową. Drugą, mniejszą, nazywa swoją szczęśliwą płetwą.",
+    "source": "https://www.pixar.com/finding-nemo"
+  },
+  {
+    "id": 444,
+    "category": "Film",
+    "question": "Ile Oscarów zdobył film „Skazani na Shawshank” (1994)?",
+    "answer": 0,
+    "explanation": "Film otrzymał siedem nominacji. W żadnej z tych kategorii nie wygrał.",
+    "source": "https://www.oscars.org/es/oscars/ceremonies/1995"
+  },
+  {
+    "id": 445,
+    "category": "Film",
+    "question": "Ilu członków dziewięcioosobowej Drużyny Pierścienia nie ma już wśród żywych w chwili koronacji Aragorna w filmie „Powrót króla”?",
+    "answer": 1,
+    "explanation": "Wyłącznie Boromir. Gandalf zginął wcześniej w walce z Balrogiem, ale został odesłany z powrotem jako Gandalf Biały.",
+    "source": "https://earlygame.com/news/shows-movies/lord-of-the-rings-what-happened-to-every-member-of-the-fellowship-in-the-books"
+  },
+  {
+    "id": 446,
+    "category": "Muzyka i film",
+    "question": "Ile statuetek Oscara zdobyła disneyowska animacja „Kraina lodu” (Frozen) z 2013 roku?",
+    "answer": 2,
+    "explanation": "Wygrała za najlepszy film animowany oraz za piosenkę „Let It Go” („Mam tę moc”).",
+    "source": "https://www.oscars.org/he/oscars/ceremonies/2014/H"
+  },
+  {
+    "id": 447,
+    "category": "Seriale",
+    "question": "Ile spośród trzech smoków Daenerys Targaryen przeżyło finał całego serialu „Gra o tron” (2011–2019)?",
+    "answer": 1,
+    "explanation": "Tylko Drogon. Viseriona zabił Nocny Król, a Rhaegala zastrzelono z balisty na statku floty Eurona Greyjoya.",
+    "source": "https://www.gamesradar.com/where-is-drogon-game-of-thrones-season-8-finale/"
+  },
+  {
+    "id": 448,
+    "category": "Film",
+    "question": "Ile razy w całej kinowej trylogii „Władca Pierścieni” Petera Jacksona elf Legolas zwraca się bezpośrednio słowami do Froda Bagginsa?",
+    "answer": 1,
+    "explanation": "Tylko raz, podczas Narady u Elronda, kiedy mówi: „A ty masz mój łuk”. Przez resztę dziewięciu godzin nie zamieniają już ani słowa.",
+    "source": "https://www.gamesradar.com/lord-of-the-rings-hidden-detail-return-of-the-king-theory-legolas-name-debunked/"
+  },
+  {
+    "id": 449,
+    "category": "Film",
+    "question": "Ile zwycięskich scenariuszy zobaczył Doktor Strange, gdy w filmie „Avengers: Wojna bez granic” sprawdził 14 000 605 możliwych przyszłości?",
+    "answer": 1,
+    "explanation": "Jeden jedyny — o czym przypomniał Tony’emu Starkowi w finale „Końca gry”, podnosząc bez słowa jeden palec.",
+    "source": "https://comicbook.com/marvel/news/avengers-4-theory-doctor-strange-14-million-futures-reason/"
+  },
+  {
+    "id": 450,
+    "category": "Film",
+    "question": "Ile medali otrzymał Chewbacca podczas finałowej ceremonii nagrodzenia bohaterów na końcu pierwszych „Gwiezdnych wojen” („Nowa nadzieja”, 1977)?",
+    "answer": 0,
+    "explanation": "Leia wręcza medale Luke’owi i Hanowi. Chewbacca stoi obok nich, ale podczas tej ceremonii nie dostaje medalu.",
+    "source": "https://www.starwars.com/databank/medal-of-yavin"
+  },
+  {
+    "id": 451,
+    "category": "Film",
+    "question": "Ile z dwóch dinozaurów znanych z „Parku Jurajskiego” — Tyrannosaurus rex i Velociraptor — żyło w okresie jury?",
+    "answer": 0,
+    "explanation": "Oba gatunki żyły dopiero w późnej kredzie, dziesiątki milionów lat po zakończeniu okresu jurajskiego.",
+    "source": "https://news.yale.edu/2015/06/18/yale-s-legacy-jurassic-world"
+  },
+  {
+    "id": 452,
+    "category": "Popkultura",
+    "question": "Ile spośród trzech Insygniów Śmierci znajdowało się w posiadaniu Harry’ego Pottera już na jego pierwszym roku nauki w Hogwarcie?",
+    "answer": 1,
+    "explanation": "Peleryna Niewidka, którą odziedziczył po ojcu i dostał pod choinkę — nie wiedząc jeszcze, że to jedno z mitycznych Insygniów.",
+    "source": "https://www.harrypotter.com/fact-file/objects/the-invisibility-cloak"
+  },
+  {
+    "id": 453,
+    "category": "Film",
+    "question": "Ilu z sześciu oryginalnych Avengersów z filmu z 2012 roku zginęło w trakcie wydarzeń filmu „Avengers: Koniec gry” (2019)?",
+    "answer": 2,
+    "explanation": "Czarna Wdowa poświęciła się na Vormirze, a Iron Man zginął po pstryknięciu rękawicą z Kamieniami Nieskończoności.",
+    "source": "https://ew.com/mcu-characters-who-died-and-came-back-12379540"
+  },
+  {
+    "id": 454,
+    "category": "Film",
+    "question": "Ile z sześciu Kamieni Nieskończoności miał już w rękawicy Thanos na samym początku filmu „Avengers: Wojna bez granic” (2018), jeszcze zanim odebrał Tesserakt Lokiemu?",
+    "answer": 1,
+    "explanation": "W rękawicy tkwi już fioletowy Kamień Mocy, który Thanos zdobył wcześniej na Xandarze.",
+    "source": "https://www.radiotimes.com/tv/sci-fi/avengers-endgame-thanos-infinity-stones-powers-explained/"
+  },
+  {
+    "id": 455,
+    "category": "Film",
+    "question": "Ile razy w pierwszym filmie „Matrix” (1999) Morfeusz wypowiada słynną z internetowych memów frazę „What if I told you...” („A co, jeśli ci powiem...”)?",
+    "answer": 0,
+    "explanation": "Nigdy. Ten tekst narodził się dopiero w internetowych memach, choć brzmi dokładnie jak jego styl.",
+    "source": "https://knowyourmeme.com/memes/matrix-morpheus"
+  },
+  {
+    "id": 456,
+    "category": "Film",
+    "question": "Ilu aktorów grało dorosłego Bruce’a Bannera w aktorskich filmach kinowych MCU w latach 2008–2025?",
+    "answer": 2,
+    "explanation": "Edward Norton w „Incredible Hulk” z 2008 r., a od pierwszych „Avengersów” już stale Mark Ruffalo (wcześniejszy film z Erikiem Baną nie należy do MCU).",
+    "source": "https://ew.com/avengers-doomsday-characters-every-superhero-explained-11704340"
+  },
+  {
+    "id": 457,
+    "category": "Film",
+    "question": "Ile spośród pierwszych dwóch zasad Podziemnego Kręgu w filmie „Podziemny krąg” (Fight Club, 1999) zakazuje mówienia o Podziemnym Kręgu?",
+    "answer": 2,
+    "explanation": "Tyler Durden powtarza ten sam zakaz w dwóch pierwszych punktach regulaminu.",
+    "source": "https://msimdb.com/media/tt0137523"
+  },
+  {
+    "id": 458,
+    "category": "Film",
+    "question": "Ilu aktorów wcieliło się w starszego profesora Albusa Dumbledore’a (dyrektora Hogwartu) w ośmiu filmach głównej serii o Harrym Potterze (2001–2011)?",
+    "answer": 2,
+    "explanation": "Richard Harris w dwóch pierwszych częściach, a po jego śmierci Michael Gambon w pozostałych sześciu.",
+    "source": "https://en.wikipedia.org/wiki/Michael_Gambon"
+  },
+  {
+    "id": 459,
+    "category": "Film",
+    "question": "Ile części głównej serii filmowej o Harrym Potterze wyreżyserował Chris Columbus?",
+    "answer": 2,
+    "explanation": "Columbus wyreżyserował „Kamień Filozoficzny” i „Komnatę Tajemnic”. Trzeci film nakręcił Alfonso Cuarón.",
+    "source": "https://en.wikipedia.org/wiki/Chris_Columbus_%28filmmaker%29"
+  },
+  {
+    "id": 460,
+    "category": "Seriale",
+    "question": "Ile dzieci mieli Jim i Pam Halpertowie pod koniec finałowego sezonu amerykańskiego serialu „Biuro” (The Office)?",
+    "answer": 2,
+    "explanation": "Mają córkę Cece i młodszego syna Philipa.",
+    "source": "https://en.wikipedia.org/wiki/List_of_The_Office_%28American_TV_series%29_characters"
   }
 ]

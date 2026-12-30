@@ -1,0 +1,882 @@
+[
+  {
+    "id": 1,
+    "category": "Geografia",
+    "question": "Z iloma królestwami Kanada uzgodniła w 2022 roku podział wyspy Hans?",
+    "answer": 1,
+    "explanation": "Z Królestwem Danii. Przez wyspę przebiega granica między Kanadą a Grenlandią.",
+    "source": "https://www.canada.ca/en/global-affairs/news/2022/06/boundary-dispute.html"
+  },
+  {
+    "id": 2,
+    "category": "Film",
+    "question": "Ile konkursowych Oscarów za najlepszą reżyserię zdobył w swojej karierze Alfred Hitchcock?",
+    "answer": 0,
+    "explanation": "Akademia nominowała Hitchcocka za reżyserię pięć razy. Ani jednej wygranej.",
+    "source": "https://awardsdatabase.oscars.org/Help/Statistics?file=Dir-4ormorenoms.pdf#page=1"
+  },
+  {
+    "id": 3,
+    "category": "Muzyka",
+    "question": "Ile oper skomponował węgierski kompozytor Béla Bartók?",
+    "answer": 1,
+    "explanation": "Jego jedyna opera to jednoaktowy „Zamek Sinobrodego”.",
+    "source": "https://www.metopera.org/globalassets/user-information/nightly-opera-streams/week-13/playbills/feb-14-iolanta-bluebeard.pdf#page=8"
+  },
+  {
+    "id": 4,
+    "category": "Nauka",
+    "question": "Ile pierwiastków chemicznych w temperaturze pokojowej (20°C) i pod normalnym ciśnieniem ma postać ciekłą?",
+    "answer": 2,
+    "explanation": "Są to wyłącznie rtęć (Hg) i brom (Br); gal czy cez topnieją dopiero w temperaturze ok. 28–30°C.",
+    "source": "https://edu.rsc.org/download?ac=533042#page=2"
+  },
+  {
+    "id": 5,
+    "category": "Historia",
+    "question": "Ile nocy George Washington spędził jako prezydent w ukończonym Białym Domu?",
+    "answer": 0,
+    "explanation": "Pierwszy prezydent USA nigdy tam nie zamieszkał. Budowę ukończono po jego śmierci.",
+    "source": "https://www.whitehousehistory.org/a-mirror-on-america"
+  },
+  {
+    "id": 6,
+    "category": "Geografia",
+    "question": "Ile niepodległych państw jest ze wszystkich stron otoczonych terytorium RPA?",
+    "answer": 1,
+    "explanation": "Tylko Lesotho — leżące w pobliżu Eswatini (dawniej Suazi) graniczy oprócz RPA także z Mozambikiem.",
+    "source": "https://www.dffe.gov.za/sites/default/files/reports/saBTR1biennialtransparencyreport_unfccc_draft.pdf#page=137"
+  },
+  {
+    "id": 7,
+    "category": "Muzyka",
+    "question": "Ile oper ukończył Johannes Brahms?",
+    "answer": 0,
+    "explanation": "Mimo potężnego dorobku symfonicznego i kameralnego oraz kilku rozważanych librett, Brahms nigdy nie skomponował opery.",
+    "source": "https://repository.sungshin.ac.kr/bitstream/2025.oak/1598/2/J.%20Brahms%20%EC%9D%98%20Viola%20Sonata%20Op.120%2C%20No.2%20%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC%EB%B6%84%EC%84%9D.pdf#page=66"
+  },
+  {
+    "id": 8,
+    "category": "Historia",
+    "question": "Ile spośród siedmiu cudów świata starożytnego znajdowało się na terenie dzisiejszego Egiptu?",
+    "answer": 2,
+    "explanation": "Były to Piramida Cheopsa w Gizie oraz Latarnia morska na Faros w Aleksandrii.",
+    "source": "https://blog.education.nationalgeographic.org/2018/06/17/ready_for_new_wonders/"
+  },
+  {
+    "id": 9,
+    "category": "Literatura",
+    "question": "Ile powieści napisała Emily Brontë?",
+    "answer": 1,
+    "explanation": "Jej jedyną powieścią są „Wichrowe Wzgórza”, wydane w 1847 r. pod męskim pseudonimem Ellis Bell.",
+    "source": "https://www.penguinrandomhouse.com/books/292674/wuthering-heights-by-emily-bronte/9780451531797/"
+  },
+  {
+    "id": 10,
+    "category": "Geografia",
+    "question": "Ile śluz żeglugowych znajduje się na Kanale Sueskim?",
+    "answer": 0,
+    "explanation": "W przeciwieństwie do Kanału Panamskiego jest to kanał na poziomie morza — między Morzem Śródziemnym a Czerwonym nie ma różnic wysokości wymagających śluz.",
+    "source": "https://www.aap.com.au/factcheck/flat-earthers-stuck-in-a-rut-over-suez-canals-lack-of-locks/"
+  },
+  {
+    "id": 11,
+    "category": "Muzyka",
+    "question": "Ile oper skomponował Ignacy Jan Paderewski?",
+    "answer": 1,
+    "explanation": "Jedyną operą Paderewskiego jest „Manru”.",
+    "source": "https://teatrwielki.pl/en/the-theatre/news-view/?cHash=5f3d6675eac504a95d3c2ff5b5381c84&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=1098"
+  },
+  {
+    "id": 12,
+    "category": "Biologia",
+    "question": "Ile komór (nie licząc przedsionków) ma serce dorosłej żaby?",
+    "answer": 1,
+    "explanation": "Serce dorosłej żaby ma dwa przedsionki i jedną wspólną komorę.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5696137/"
+  },
+  {
+    "id": 13,
+    "category": "Nauka",
+    "question": "Ile razy w oficjalnym uzasadnieniu Nobla dla Einsteina wymieniono teorię względności?",
+    "answer": 0,
+    "explanation": "Komitet wyróżnił jego zasługi dla fizyki teoretycznej, szczególnie odkrycie prawa zjawiska fotoelektrycznego.",
+    "source": "https://www.nobelprize.org/uploads/2023/10/advanced-physicsprize2023-2.pdf#page=6"
+  },
+  {
+    "id": 14,
+    "category": "Film",
+    "question": "Ile filmów pełnometrażowych wyreżyserował w swojej karierze aktor Marlon Brando?",
+    "answer": 1,
+    "explanation": "Jego jedynym filmem w roli reżysera był western „Dwa oblicza zemsty”.",
+    "source": "https://www.bfi.org.uk/film/852478a0-1f56-5f29-a915-36d30dbe25d1/one-eyed-jacks"
+  },
+  {
+    "id": 15,
+    "category": "Muzyka",
+    "question": "Ile ukończonych koncertów fortepianowych skomponował Fryderyk Chopin?",
+    "answer": 2,
+    "explanation": "To koncerty e-moll op. 11 i f-moll op. 21.",
+    "source": "https://chopin.nifc.pl/en/chopin/gatunki/21_utwory-na-fortepian-i-orkiestre-poza-koncertami"
+  },
+  {
+    "id": 16,
+    "category": "Historia",
+    "question": "Ilu prezydentów Stanów Zjednoczonych w XX wieku podało się do dymisji przed końcem kadencji?",
+    "answer": 1,
+    "explanation": "Jedynym był Richard Nixon, który ustąpił ze stanowiska w sierpniu 1974 r. w następstwie afery Watergate.",
+    "source": "https://www.archives.gov/calendar/event/the-resurrection-of-richard-nixon-our-elder-statesman"
+  },
+  {
+    "id": 17,
+    "category": "Astronomia",
+    "question": "Ile naturalnych księżyców krąży wokół planety Wenus?",
+    "answer": 0,
+    "explanation": "Obok Merkurego to jedyna planeta Układu Słonecznego całkowicie pozbawiona naturalnych satelitów.",
+    "source": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/a/AnnularSolarEclipseTraining.pdf?emrc=689a657f70a13#page=41"
+  },
+  {
+    "id": 18,
+    "category": "Sport",
+    "question": "Ile edycji zimowych igrzysk olimpijskich odwołano z powodu II wojny światowej?",
+    "answer": 2,
+    "explanation": "Nie odbyły się igrzyska zaplanowane na 1940 i 1944 rok.",
+    "source": "https://www.olympedia.org/editions/56"
+  },
+  {
+    "id": 19,
+    "category": "Film",
+    "question": "Ile filmów z oryginalnej trylogii „Gwiezdnych wojen” (1977–1983) wyreżyserował osobiście George Lucas?",
+    "answer": 1,
+    "explanation": "Wyłącznie pierwszą część („Nowa nadzieja”, 1977); „Imperium kontratakuje” wyreżyserował Irvin Kershner, a „Powrót Jedi” — Richard Marquand.",
+    "source": "https://en.wikipedia.org/wiki/Star_Wars_original_trilogy"
+  },
+  {
+    "id": 20,
+    "category": "Muzyka",
+    "question": "Ile oficjalnych koncertów w Europie zagrał w całej swojej karierze Elvis Presley?",
+    "answer": 0,
+    "explanation": "Mimo odbywania służby wojskowej w RFN nigdy nie zagrał koncertu w Europie — w całej karierze występował wyłącznie w USA oraz na kilku koncertach w Kanadzie w 1957 r.",
+    "source": "https://www.graceland.com/blog/posts/elvis-presley-in-canada"
+  },
+  {
+    "id": 21,
+    "category": "Astronomia",
+    "question": "Ile naturalnych księżyców ma Mars?",
+    "answer": 2,
+    "explanation": "Fobos i Deimos. Oba mają bardzo nieregularne kształty.",
+    "source": "https://science.nasa.gov/mars/moons/"
+  },
+  {
+    "id": 22,
+    "category": "Gry",
+    "question": "Ile dolarów tantiem ze sprzedaży gry „Tetris” otrzymał jej twórca, Aleksiej Pażytnow, w pierwszych dziesięciu latach od jej powstania (1984–1994)?",
+    "answer": 0,
+    "explanation": "Pażytnow wspominał, że zaczął otrzymywać tantiemy dopiero w 1996 roku.",
+    "source": "https://media.gdcvault.com/GD_Mag_Archives/GDM_September_2006.pdf#page=14"
+  },
+  {
+    "id": 23,
+    "category": "Muzyka",
+    "question": "Ile solowych albumów studyjnych rapera The Notorious B.I.G. ukazało się przed jego śmiercią?",
+    "answer": 1,
+    "explanation": "Wyłącznie „Ready to Die” z 1994 r.; drugi album, „Life After Death”, miał premierę 25 marca 1997 r. — 16 dni po zabójstwie artysty.",
+    "source": "https://www.tracksandfields.com/blog/2016/06/21/8-iconic-artists-only-released-one-album/"
+  },
+  {
+    "id": 24,
+    "category": "Seriale",
+    "question": "Ile sezonów liczy kultowy brytyjski serial komediowy „Hotel Zacisze” (Fawlty Towers) z Johnem Cleese’em?",
+    "answer": 2,
+    "explanation": "Powstały zaledwie dwa sezony po 6 odcinków (wyemitowane w 1975 i 1979 r.) — łącznie tylko 12 odcinków.",
+    "source": "https://www.comedy.co.uk/tv/fawlty_towers/episodes/2/"
+  },
+  {
+    "id": 25,
+    "category": "Film",
+    "question": "Ile Oscarów za role aktorskie zdobył „Władca Pierścieni. Powrót króla”?",
+    "answer": 0,
+    "explanation": "Na gali w 2004 roku film triumfował m.in. w kategorii najlepszego filmu. Żadna z nagród aktorskich nie przypadła jego obsadzie.",
+    "source": "https://www.oscars.org/oscars/ceremonies/2004"
+  },
+  {
+    "id": 26,
+    "category": "Muzyka",
+    "question": "Ile dużych tras koncertowych odbył duet Daft Punk według australijskiego radia ABC?",
+    "answer": 2,
+    "explanation": "Daftendirektour w 1997 roku i Alive w latach 2006–2007.",
+    "source": "https://www.abc.net.au/listen/doublej/music-reads/features/daft-punk-feature/13182412"
+  },
+  {
+    "id": 27,
+    "category": "Gry",
+    "question": "Ile kobiecych postaci było grywalnych w pierwszej, automatowej wersji gry „Mortal Kombat” z 1992 roku?",
+    "answer": 1,
+    "explanation": "Wyłącznie Sonya Blade; Kitana i Mileena dołączyły do serii dopiero w „Mortal Kombat II” w 1993 r.",
+    "source": "https://www.watchmojo.com/articles/top-10-female-fighting-game-characters"
+  },
+  {
+    "id": 28,
+    "category": "Ciało człowieka",
+    "question": "Ile żon miał Charles Osborne, rekordzista Guinnessa w długości ataku czkawki?",
+    "answer": 2,
+    "explanation": "Był dwukrotnie żonaty i miał ośmioro dzieci. Czkawka męczyła go od 1922 do 1990 roku.",
+    "source": "https://www.guinnessworldrecords.com/world-records/67619-longest-attack-of-hiccups"
+  },
+  {
+    "id": 29,
+    "category": "Film",
+    "question": "Ile spośród trzech słynnych filmów z Jamesem Deanem w roli głównej („Na wschód od Edenu”, „Buntownik bez powodu”, „Olbrzym”) miało premierę kinową przed jego śmiercią?",
+    "answer": 1,
+    "explanation": "Tylko „Na wschód od Edenu” (wiosna 1955 r.); Dean zginął 30 września 1955 r., niemal miesiąc przed premierą „Buntownika bez powodu” i rok przed „Olbrzymem”.",
+    "source": "https://en.wikipedia.org/wiki/East_of_Eden_%28film%29"
+  },
+  {
+    "id": 30,
+    "category": "Film",
+    "question": "W ilu oficjalnych filmach o Jamesie Bondzie (produkcji Eon Productions) w rolę agenta 007 wcielił się Timothy Dalton?",
+    "answer": 2,
+    "explanation": "Zagrał w „W obliczu śmierci” (1987) i „Licencji na zabijanie” (1989), pomiędzy erami Rogera Moore’a i Pierce’a Brosnana.",
+    "source": "https://www.007.com/007-first-and-last"
+  },
+  {
+    "id": 31,
+    "category": "Popkultura",
+    "question": "Ile razy Sherlock Holmes mówi dokładnie „Elementary, my dear Watson” w oryginalnych tekstach Arthura Conan Doyle’a?",
+    "answer": 0,
+    "explanation": "Holmes używał poszczególnych części tego powiedzenia. W tej postaci cytat nie występuje w kanonie.",
+    "source": "https://quoteinvestigator.com/2016/07/14/watson/"
+  },
+  {
+    "id": 32,
+    "category": "Anime i manga",
+    "question": "Ile córek Gyūmaō staje do walki z Goku w pierwszej rundzie 23. Tenkaichi Budōkai?",
+    "answer": 1,
+    "explanation": "Jego przeciwniczką jest Chi-Chi, która wcześniej ukrywała swoją tożsamość.",
+    "source": "https://en.dragon-ball-official.com/news/01_2564.html"
+  },
+  {
+    "id": 33,
+    "category": "Muzyka",
+    "question": "Ile albumów studyjnych wydała za swojego życia Amy Winehouse?",
+    "answer": 2,
+    "explanation": "Debiutancki „Frank” (2003) oraz „Back to Black” (2006); wydana w 2011 r. płyta „Lioness: Hidden Treasures” była już pośmiertną kompilacją.",
+    "source": "https://www.udiscovermusic.com/artist/amy-winehouse/"
+  },
+  {
+    "id": 34,
+    "category": "Muzyka",
+    "question": "Ile białych wiązek światła wpada do pryzmatu na froncie „The Dark Side of the Moon” Pink Floyd?",
+    "answer": 1,
+    "explanation": "Z lewej wchodzi jedna biała wiązka. Po prawej rozszczepia się na kolory.",
+    "source": "https://memory.loc.gov/static/programs/national-recording-preservation-board/documents/dark-side-of-the-moon.pdf#page=1"
+  },
+  {
+    "id": 35,
+    "category": "Muzyka i film",
+    "question": "Ilu reżyserów o nazwisku Scorsese nakręciło teledysk Michaela Jacksona do „Bad”?",
+    "answer": 1,
+    "explanation": "Za kamerą stanął Martin Scorsese. W klipie wystąpił też Wesley Snipes.",
+    "source": "https://www.filmweb.pl/film/Bad-1987-151986"
+  },
+  {
+    "id": 36,
+    "category": "Film",
+    "question": "Ilu aktorów zdobyło Oscara za zagranie postaci Vito Corleone w filmowej trylogii „Ojciec chrzestny” Francisa Forda Coppoli?",
+    "answer": 2,
+    "explanation": "Marlon Brando (za pierwszą część w 1973 r.) oraz Robert De Niro (za młodszą wersję bohatera w części drugiej w 1975 r.).",
+    "source": "https://www.guinnessworldrecords.com/world-records/71745-most-oscars-awarded-for-portrayal-of-same-character"
+  },
+  {
+    "id": 37,
+    "category": "Moda",
+    "question": "Ile guzików w klasycznym męskim fraku zapina się zgodnie z zasadami etykiety (dress code white tie)?",
+    "answer": 0,
+    "explanation": "Frak jest skrojony tak, aby jego poły nigdy się nie stykały — guziki z przodu pełnią wyłącznie funkcję ozdobną, a zapina się jedynie kamizelkę pod spodem.",
+    "source": "https://www.gentlemansgazette.com/tuxedo-black-tie-guide/white-tie-guide/white-tie-tailcoat-trousers/"
+  },
+  {
+    "id": 38,
+    "category": "Kuchnia",
+    "question": "Ile wołowych kotletów ma standardowy Big Mac w brytyjskim McDonald’s?",
+    "answer": 2,
+    "explanation": "W kanapce są dwa kotlety wołowe.",
+    "source": "https://www.mcdonalds.com/gb/en-gb/help/faq/how-do-you-make-a-big-mac.html"
+  },
+  {
+    "id": 39,
+    "category": "Sztuka",
+    "question": "Ile razy w latach 1990–2010 skradziono z muzeów Oslo którąś z wersji „Krzyku” Muncha?",
+    "answer": 2,
+    "explanation": "W 1994 roku okradziono Galerię Narodową, a w 2004 roku Muzeum Muncha.",
+    "source": "https://www.munch.no/en/our-collection/a-scream-through-culture/"
+  },
+  {
+    "id": 40,
+    "category": "Moda",
+    "question": "Ile tylnych kieszeni miały pierwsze nitowane dżinsy Levi’s z 1873 roku?",
+    "answer": 1,
+    "explanation": "Pierwszy model miał z tyłu tylko jedną kieszeń.",
+    "source": "https://levistrauss.com/wp-content/uploads/2014/01/History-of-Levis-501-Jeans.pdf#page=1"
+  },
+  {
+    "id": 41,
+    "category": "Kuchnia",
+    "question": "Ile spośród fistaszków, migdałów i nerkowców to w sensie botanicznym prawdziwe orzechy?",
+    "answer": 0,
+    "explanation": "Fistaszek to nasiono rośliny strączkowej. W migdałach i nerkowcach też zjadamy nasiona, a ich owoce nie są orzechami.",
+    "source": "https://www.mcgill.ca/oss/article/nutrition-did-you-know/cashews-and-almonds-arent-technically-nuts-so-what-are-they"
+  },
+  {
+    "id": 42,
+    "category": "Moda",
+    "question": "Ile małych, metalowych otworów wentylacyjnych znajduje się z boku (po wewnętrznej stronie stopy, tuż nad podeszwą) klasycznego trampka Converse Chuck Taylor All Star?",
+    "answer": 2,
+    "explanation": "Tuż nad podeszwą są dwa dodatkowe metalowe oczka.",
+    "source": "https://www.mentalfloss.com/culture/fashion-beauty/why-converse-sneakers-have-extra-holes-on-side"
+  },
+  {
+    "id": 43,
+    "category": "Sztuka",
+    "question": "Ile razy w całym swoim życiu Pablo Picasso odwiedził Stany Zjednoczone?",
+    "answer": 0,
+    "explanation": "Picasso nigdy nie wybrał się do Stanów Zjednoczonych, choć zdobył tam ogromną popularność.",
+    "source": "https://www.mplus.org.hk/en/magazine/recontextualising-a-modern-master-doryun-chong-on-the-hong-kong-jockey-club-series-picasso-for-asiaa-conversation/"
+  },
+  {
+    "id": 44,
+    "category": "Kuchnia",
+    "question": "Na ilu wyspach Wielkiej Brytanii ziele angielskie występuje jako gatunek rodzimy?",
+    "answer": 0,
+    "explanation": "Mimo nazwy jego ojczyzną są rejony Ameryki Środkowej, Meksyku i Karaibów.",
+    "source": "https://powo.science.kew.org/taxon/196799-2"
+  },
+  {
+    "id": 45,
+    "category": "Sztuka",
+    "question": "Ile znanych obrazów Botticellego nosi jednocześnie podpis artysty i datę?",
+    "answer": 1,
+    "explanation": "Chodzi o „Mistyczne Narodzenie” z londyńskiej National Gallery.",
+    "source": "https://www.finestresullarte.info/en/ab-art-base/sandro-botticelli-life-and-works-of-the-iconic-renaissance-artist?set_dark_mode=1"
+  },
+  {
+    "id": 46,
+    "category": "Moda",
+    "question": "Ile kufrów lub torebek ze słynnym wzorem monogramu „LV” powstało za życia założyciela marki, Louisa Vuittona?",
+    "answer": 0,
+    "explanation": "Louis Vuitton zmarł w 1892 roku, a słynny wzór monogramu „LV” zaprojektował dopiero cztery lata później (w 1896 r.) jego syn Georges w hołdzie ojcu.",
+    "source": "https://www.lvmh.com/en/news-lvmh/louis-vuitton-celebrates-130-years-of-its-monogram-a-universal-symbol-of-creativity"
+  },
+  {
+    "id": 47,
+    "category": "Kuchnia",
+    "question": "Ile pełnych lat musi dojrzewać Parmigiano Reggiano, żeby osiągnąć wymagane minimum?",
+    "answer": 1,
+    "explanation": "Minimum wynosi 12 miesięcy, czyli dokładnie rok.",
+    "source": "https://www.parmigianoreggiano.com/product-art-of-making"
+  },
+  {
+    "id": 48,
+    "category": "Sztuka",
+    "question": "Ile razy meksykańska malarka Frida Kahlo brała ślub z malarzem Diego Riverą?",
+    "answer": 2,
+    "explanation": "Po raz pierwszy pobrali się w 1929 roku, rozwiedli w listopadzie 1939 roku, a już w grudniu 1940 roku wzięli drugi ślub w San Francisco.",
+    "source": "https://www.fridakahlo.org/"
+  },
+  {
+    "id": 49,
+    "category": "Kuchnia",
+    "question": "Ile maksymalnie gwiazdek mogła otrzymać najlepsza restauracja w pierwszym wydaniu słynnego Przewodnika Michelin z 1900 roku?",
+    "answer": 0,
+    "explanation": "Pierwsze wydanie z 1900 r. było darmowym informatorem dla kierowców bez ocen kulinarnych; system pojedynczej gwiazdki wprowadzono dopiero w 1926 r., a trzygwiazdkowy w 1931 r.",
+    "source": "https://guide.michelin.com/ie/en/article/features/the-michelin-guide-101"
+  },
+  {
+    "id": 50,
+    "category": "Moda",
+    "question": "Ile spośród tzw. Wielkiej Czwórki światowych tygodni mody (Big Four Fashion Weeks) odbywa się poza Europą?",
+    "answer": 1,
+    "explanation": "Wyłącznie Nowy Jork — pozostałe trzy wydarzenia z Wielkiej Czwórki odbywają się w Europie: w Londynie, Mediolanie i Paryżu.",
+    "source": "https://www.highsnobiety.com/tag/fashion-week/"
+  },
+  {
+    "id": 51,
+    "category": "Sztuka",
+    "question": "Ilu spośród czterech prezydentów USA wyrzeźbionych na górze Mount Rushmore nosi na tym pomniku wyrzeźbione w skale okulary?",
+    "answer": 1,
+    "explanation": "Rzeźbiarz Gutzon Borglum wykuł w granicie charakterystyczne binokle wyłącznie u Theodore’a Roosevelta.",
+    "source": "https://www.uscis.gov/sites/default/files/files/nativedocuments/M-618_a.pdf#page=88"
+  },
+  {
+    "id": 52,
+    "category": "Moda",
+    "question": "Z iloma włoskimi domami mody z pary Chanel i Fendi Karl Lagerfeld współpracował już w 1965 roku?",
+    "answer": 1,
+    "explanation": "Z włoskim Fendi. Chanel to francuski dom mody.",
+    "source": "https://fidmmuseum.org/learn/articles/legacy-karl-lagerfeld"
+  },
+  {
+    "id": 53,
+    "category": "Sztuka",
+    "question": "Ile razy przyjęto Rodina do paryskiej École des Beaux-Arts, choć zdawał tam trzykrotnie?",
+    "answer": 0,
+    "explanation": "Trzy próby i trzy odmowy.",
+    "source": "https://www.musee-rodin.fr/en/resources/rodin-life/1840-2015"
+  },
+  {
+    "id": 54,
+    "category": "Kuchnia",
+    "question": "Ile warstw konfitury morelowej kryje się w oryginalnym wiedeńskim torcie Sachera według zastrzeżonej receptury Hotelu Sacher?",
+    "answer": 2,
+    "explanation": "Jedna warstwa przekłada ciasto w środku, a druga leży tuż pod polewą czekoladową — spór o liczbę warstw z cukiernią Demel (która dawała tylko jedną) trafił w Wiedniu do sądu.",
+    "source": "https://shop.sacher.com/en/domande-frequenti"
+  },
+  {
+    "id": 55,
+    "category": "Architektura",
+    "question": "Ile wież wznosi się na fasadzie Bazyliki Mariackiej przy Rynku Głównym w Krakowie?",
+    "answer": 2,
+    "explanation": "Są to dwie wieże o różnej wysokości: wyższa, 82-metrowa wieża hejnałowa (Hejnalica) oraz niższa, 69-metrowa dzwonnica.",
+    "source": "https://mariacki.com/bazylika/wieze-mariackie/"
+  },
+  {
+    "id": 56,
+    "category": "Kuchnia polska",
+    "question": "Ile gramów twarogu potrzeba na ziemniaczane kopytka z przepisu Kwestii Smaku?",
+    "answer": 0,
+    "explanation": "Na liście są ziemniaki, mąka i jajko. Twaróg przyda się do leniwych.",
+    "source": "https://www.kwestiasmaku.com/node/36475"
+  },
+  {
+    "id": 57,
+    "category": "Budownictwo",
+    "question": "Ile połaci dachowych ma dach pulpitowy?",
+    "answer": 1,
+    "explanation": "Dach pulpitowy to inaczej dach jednospadowy.",
+    "source": "https://www.viessmann.edu.pl/wp-content/uploads/RT3__Zalacznik___Slownik_budowlany__wersja_01_2020.pdf#page=9"
+  },
+  {
+    "id": 58,
+    "category": "Architektura",
+    "question": "Ile wind osobowych znajduje się wewnątrz Krzywej Wieży w Pizie?",
+    "answer": 0,
+    "explanation": "Na wieżę wchodzi się po schodach.",
+    "source": "https://towerofpisatickets.com/accessibility"
+  },
+  {
+    "id": 59,
+    "category": "Kuchnia polska",
+    "question": "Ile wgłębień („dziurek”) robi się palcem w jednej tradycyjnej klusce śląskiej?",
+    "answer": 1,
+    "explanation": "Każda kluska ma pojedyncze wgłębienie pośrodku spłaszczonej kulki z ziemniaków i mąki ziemniaczanej — służy ono do zbierania sosu.",
+    "source": "https://www.gov.pl/web/rolnictwo/kluski-slaskie-tzw-biole-kluski"
+  },
+  {
+    "id": 60,
+    "category": "Budownictwo",
+    "question": "Ile szczelnych komór (przestrzeni wypełnionych gazem) znajduje się pomiędzy szybami w standardowym oknie trzyszybowym?",
+    "answer": 2,
+    "explanation": "Trzy tafle szkła tworzą między sobą dokładnie dwie komory izolacyjne (w oknie dwuszybowym komora jest tylko jedna).",
+    "source": "https://szybazespolona.pl/szyba-jednokomorowa-czy-dwukomorowa"
+  },
+  {
+    "id": 61,
+    "category": "Architektura",
+    "question": "Ile głównych pylonów (wież podtrzymujących liny) ma Most Świętokrzyski w Warszawie?",
+    "answer": 1,
+    "explanation": "Wszystkie wanty zbiegają się przy jednym pylonie o wysokości 90 metrów.",
+    "source": "https://www.mostostal.waw.pl/realizacje/infrastrukturalne/most-swietokrzyski-w-warszawie"
+  },
+  {
+    "id": 62,
+    "category": "Budownictwo",
+    "question": "Która cyfra oznacza parter w windzie opisanej przez małopolski oddział PFRON?",
+    "answer": 0,
+    "explanation": "Przycisk parteru oznaczono zerem.",
+    "source": "https://www.pfron.gov.pl/deklaracja-dostepnosci/informacja-o-rozmieszczeniu-pomieszczen-biura-i-oddzialow-pfron/oddzial-malopolski/"
+  },
+  {
+    "id": 63,
+    "category": "Kuchnia polska",
+    "question": "Ile blatów ciasta parzonego ma karpatka z przepisu Kwestii Smaku?",
+    "answer": 2,
+    "explanation": "Ciasto składa się z dwóch pofalowanych blatów z ciasta parzonego, pomiędzy którymi znajduje się warstwa kremu budyniowego.",
+    "source": "https://www.kwestiasmaku.com/blog-kulinarny/karpatka-0"
+  },
+  {
+    "id": 64,
+    "category": "Budownictwo",
+    "question": "Ile bolców uziemiających wystaje ze standardowego polskiego gniazdka elektrycznego z uziemieniem (typu E)?",
+    "answer": 1,
+    "explanation": "Oprócz dwóch okrągłych otworów na wtyczkę gniazdko typu E ma dokładnie jeden wystający metalowy bolec ochronny.",
+    "source": "https://www.worldstandards.eu/electricity/plugs-and-sockets/e/"
+  },
+  {
+    "id": 65,
+    "category": "Architektura",
+    "question": "Ile okien znajduje się w ścianach bocznych starożytnego Panteonu w Rzymie?",
+    "answer": 0,
+    "explanation": "Wnętrze rotundy jest całkowicie pozbawione okien w ścianach — jedynym źródłem dziennego światła poza wejściem jest otwarty otwór w kopule, czyli oculus.",
+    "source": "https://web.astronomicalheritage.org/images/astronomicalheritage.org/thematic-study/ch09cs3.pdf#page=2"
+  },
+  {
+    "id": 66,
+    "category": "Kuchnia polska",
+    "question": "Ile ryb znajduje się w tradycyjnej wielkopolskiej zupie o nazwie „ślepe ryby”?",
+    "answer": 0,
+    "explanation": "Pod tą nazwą w ministerialnym wykazie tradycyjnych potraw kryje się wielkopolska zupa ziemniaczana.",
+    "source": "https://www.gov.pl/web/rolnictwo/slepe-ryby"
+  },
+  {
+    "id": 67,
+    "category": "Architektura",
+    "question": "Ile poziomów komunikacyjnych ma stalowy Most Gdański w Warszawie?",
+    "answer": 2,
+    "explanation": "To most dwupoziomowy: górnym poziomem biegną pasy jezdni i chodniki, a dolnym poziomem poruszają się tramwaje.",
+    "source": "https://mwfc.pl/lokacja/most-gdanski-warszawa/"
+  },
+  {
+    "id": 68,
+    "category": "Budownictwo",
+    "question": "Ile ścian zewnętrznych środkowego segmentu domu w zabudowie szeregowej przylega bezpośrednio do budynków sąsiadów?",
+    "answer": 2,
+    "explanation": "Środkowy segment styka się z sąsiadami dwiema ścianami bocznymi (dla porównania: bliźniak ma 1 taką ścianę, a dom wolnostojący 0).",
+    "source": "https://www.ade.niaiu.pl/files/2022-03/edukacja-architektoniczna.pdf#page=75"
+  },
+  {
+    "id": 69,
+    "category": "Kuchnia polska",
+    "question": "Ile żółtek trafia na jedną porcję tatara wołowego w przepisie Kotliny Natury?",
+    "answer": 1,
+    "explanation": "W zagłębieniu każdej porcji ląduje jedno żółtko.",
+    "source": "https://kotlinanatury.pl/przepisy/tatar-wolowy/"
+  },
+  {
+    "id": 70,
+    "category": "Architektura",
+    "question": "Ile zer jest w numerze piętra, na którym mieści się słynny taras widokowy warszawskiego PKiN? Liczymy w zapisie arabskim.",
+    "answer": 1,
+    "explanation": "Taras mieści się na 30. piętrze. W zapisie rzymskim to XXX.",
+    "source": "https://pkin.pl/o-tarasie-widokowym/"
+  },
+  {
+    "id": 71,
+    "category": "Budownictwo",
+    "question": "Ile kilogramów cementu każe dosypać producent do worka tynku Knauf Rotband przy rozrabianiu?",
+    "answer": 0,
+    "explanation": "Według karty produktu do suchej mieszanki dodaje się tylko wodę.",
+    "source": "https://knauf.com/api/download-center/v1/assets/cff5ca18-0bdb-4333-8ce7-bc3f8e7a06c8?download=true#page=2"
+  },
+  {
+    "id": 72,
+    "category": "Kuchnia polska",
+    "question": "Z mleka ilu gatunków zwierząt maksymalnie może powstać oryginalny oscypek (zgodnie z unijną specyfikacją ChNP)?",
+    "answer": 2,
+    "explanation": "Specyfikacja wymaga co najmniej 60% mleka polskiej owcy górskiej i dopuszcza maksymalnie 40% domieszki mleka polskiej krowy czerwonej.",
+    "source": "https://www.gov.pl/attachment/93496761-0e6e-40ed-8a12-161c7990a0b9#page=2"
+  },
+  {
+    "id": 73,
+    "category": "Codzienność",
+    "question": "Ile liter przypisano cyfrze 1 w międzynarodowym układzie klawiatury telefonicznej ITU E.161?",
+    "answer": 0,
+    "explanation": "Litery na standardowej klawiaturze telefonicznej zaczynają się dopiero od cyfry „2” (ABC), podczas gdy klawisz „1” pozostaje bez liter.",
+    "source": "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/4.257.43.en.1004.pdf#page=50"
+  },
+  {
+    "id": 74,
+    "category": "Ciało człowieka",
+    "question": "Ile płatów ma lewe płuco zdrowego człowieka?",
+    "answer": 2,
+    "explanation": "Lewe płuco ma dwa płaty (górny i dolny), ponieważ część miejsca po lewej stronie klatki piersiowej zajmuje serce; prawe płuco ma trzy płaty.",
+    "source": "https://my.clevelandclinic.org/departments/transplant/programs/lung/process"
+  },
+  {
+    "id": 75,
+    "category": "Zwierzęta",
+    "question": "Ile garbów na grzbiecie ma wielbłąd dromader?",
+    "answer": 1,
+    "explanation": "Dromader (wielbłąd arabski) ma jeden garb; dwa garby ma wielbłąd dwugarbny, czyli baktrian.",
+    "source": "https://www.nationalgeographic.com/animals/mammals/facts/arabian-camel"
+  },
+  {
+    "id": 76,
+    "category": "Przyroda",
+    "question": "Ile razy w ciągu roku kalendarzowego występuje na Ziemi równonoc?",
+    "answer": 2,
+    "explanation": "Równonoc przypada dwa razy w roku — w marcu (wiosenna na półkuli północnej) oraz we wrześniu (jesienna).",
+    "source": "https://www.weather.gov/twc/Astronomical_Seasons"
+  },
+  {
+    "id": 77,
+    "category": "Zwierzęta",
+    "question": "Ile niedźwiedzi polarnych żyje naturalnie na wolności na Antarktydzie?",
+    "answer": 0,
+    "explanation": "Niedźwiedzie polarne występują wyłącznie na półkuli północnej (w Arktyce) i w naturze nigdy nie spotykają się z antarktycznymi pingwinami.",
+    "source": "https://polarbearsinternational.org/news-media/articles/can-polar-bears-move-to-antarctica"
+  },
+  {
+    "id": 78,
+    "category": "Codzienność",
+    "question": "Ile klawiszy Caps Lock ma klasyczna 104-klawiszowa klawiatura amerykańska?",
+    "answer": 1,
+    "explanation": "W przeciwieństwie do klawiszy Shift, Ctrl czy Alt, które występują po obu stronach klawiatury, Caps Lock jest tylko jeden — po lewej stronie.",
+    "source": "https://assets.corsair.com/image/upload/corsairmedia/sys_master/productcontent/Double_Shot_Keycaps_QSG.pdf#page=4"
+  },
+  {
+    "id": 79,
+    "category": "Ciało człowieka",
+    "question": "Ile receptorów bólu znajduje się wewnątrz samej tkanki mózgowej człowieka?",
+    "answer": 0,
+    "explanation": "Mózg przetwarza sygnały bólowe z całego ciała, ale sam nie ma receptorów bólu — ból głowy pochodzi z opon mózgowych, naczyń krwionośnych i otaczających go tkanek.",
+    "source": "https://braintumorcenter.ucsf.edu/about-brain-tumors/treatment/surgery/awake-brain-mapping-faq"
+  },
+  {
+    "id": 80,
+    "category": "Przyroda",
+    "question": "Ile gatunków niedźwiedzi występuje obecnie dziko na terenie Polski?",
+    "answer": 1,
+    "explanation": "Jedynym dziko żyjącym gatunkiem niedźwiedzia w Polsce jest objęty ścisłą ochroną niedźwiedź brunatny, zamieszkujący głównie Karpaty.",
+    "source": "https://lesneplemiona.zhp.pl/materialy/lesne-plemiona/"
+  },
+  {
+    "id": 81,
+    "category": "Zwierzęta",
+    "question": "Ile palców u każdej stopy ma struś afrykański?",
+    "answer": 2,
+    "explanation": "Struś jest jedynym współczesnym ptakiem o dwupalczastych stopach — taka budowa ułatwia mu szybki bieg po otwartym terenie.",
+    "source": "https://animals.sandiegozoo.org/animals/ostrich"
+  },
+  {
+    "id": 82,
+    "category": "Codzienność",
+    "question": "Ile oczek znajduje się na ściance standardowej sześciennej kostki do gry leżącej dokładnie naprzeciwko ścianki z sześcioma oczkami?",
+    "answer": 1,
+    "explanation": "Na standardowej kostce suma oczek na przeciwległych ściankach zawsze wynosi 7, więc naprzeciwko „szóstki” leży „jedynka”.",
+    "source": "https://www.londonmuseum.org.uk/collections/v/object-117023/die-dice/"
+  },
+  {
+    "id": 83,
+    "category": "Przyroda",
+    "question": "Ile gatunków dziko żyjących węży występuje naturalnie na Islandii?",
+    "answer": 0,
+    "explanation": "Islandia nie ma rodzimych węży.",
+    "source": "https://www.icelandreview.com/ask-ir/snakes-spiders-iceland/"
+  },
+  {
+    "id": 84,
+    "category": "Ciało człowieka",
+    "question": "Ile długich kości tworzy szkielet ludzkiego przedramienia (odcinek ręki między łokciem a nadgarstkiem)?",
+    "answer": 2,
+    "explanation": "Przedramię tworzą dwie równoległe kości: łokciowa i promieniowa (dla porównania: w ramieniu powyżej łokcia znajduje się tylko jedna — kość ramienna).",
+    "source": "https://my.clevelandclinic.org/health/body/24520-ulna"
+  },
+  {
+    "id": 85,
+    "category": "Zwierzęta",
+    "question": "Ile kości tworzy szkielet rekina?",
+    "answer": 0,
+    "explanation": "Rekiny należą do ryb chrzęstnoszkieletowych — ich szkielet składa się wyłącznie z chrząstki, bez kości, co czyni je lżejszymi i bardziej zwrotnymi.",
+    "source": "https://cd2-www.fisheries.noaa.gov/feature-story/12-shark-facts-may-surprise-you"
+  },
+  {
+    "id": 86,
+    "category": "Codzienność",
+    "question": "Ile cyfr stoi przed myślnikiem w polskim kodzie pocztowym?",
+    "answer": 2,
+    "explanation": "Polski kod pocztowy składa się zawsze z pięciu cyfr zapisanych w formacie XX-XXX: dwie cyfry przed myślnikiem i trzy po nim.",
+    "source": "https://bip.poczta-polska.pl/bez-kategorii/system-pocztowych-numerow-adresowych-pna/"
+  },
+  {
+    "id": 87,
+    "category": "Ciało człowieka",
+    "question": "Ile chromosomów X ma typowa komórka somatyczna człowieka o kariotypie 46,XY?",
+    "answer": 1,
+    "explanation": "Para XY składa się z jednego chromosomu X i jednego Y.",
+    "source": "https://www.genome.gov/sites/default/files/media/files/2021-07/X_Chromosome_Infographic.pdf#page=1"
+  },
+  {
+    "id": 88,
+    "category": "Przyroda",
+    "question": "Ile w pełni wykształconych skrzydeł (nie licząc drobnych przezmianek) ma dorosła mucha domowa?",
+    "answer": 2,
+    "explanation": "Mucha należy do rzędu muchówek, które mają tylko jedną parę (dwa) skrzydeł — druga para zredukowała się do przezmianek pomagających utrzymać równowagę w locie.",
+    "source": "https://australian.museum/learn/species-identification/ask-an-expert/what-do-flies-look-like/"
+  },
+  {
+    "id": 89,
+    "category": "Ciało człowieka",
+    "question": "Ile zębów mądrości (ósemek) wyrasta człowiekowi w ramach uzębienia mlecznego?",
+    "answer": 0,
+    "explanation": "Pełne uzębienie mleczne dziecka liczy tylko 20 zębów — zęby mądrości pojawiają się wyłącznie w uzębieniu stałym.",
+    "source": "https://www.ada.org/-/media/project/ada-organization/ada/mouthhealthy/files/activity-sheets/adaprimarytoothdev_eng.pdf#page=1"
+  },
+  {
+    "id": 90,
+    "category": "Zwierzęta",
+    "question": "Ile nóg (tzw. stóp) posiada ślimak winniczek?",
+    "answer": 1,
+    "explanation": "Ślimaki należą do gromady brzuchonogów i poruszają się za pomocą jednej, szerokiej, umięśnionej nogi (stopy) na spodniej stronie ciała.",
+    "source": "https://static.zpe.gov.pl/portal/f/res/RRCoVwL0PRa4d/1/1o2kRpdjcH7hEfoLinabP1FLhZcXgynb/elementarz_wiosna.pdf#page=7"
+  },
+  {
+    "id": 91,
+    "category": "Gry",
+    "question": "Ile razy w trakcie regulaminowej partii szachów król może zostać legalnie zbity i zdjęty z szachownicy?",
+    "answer": 0,
+    "explanation": "Zgodnie z przepisami szachowymi król nigdy nie jest zbijany — partia kończy się szach-matem w momencie, gdy król jest atakowany i nie ma żadnego legalnego ruchu.",
+    "source": "https://handbook.fide.com/chapter/e012023"
+  },
+  {
+    "id": 92,
+    "category": "Transport",
+    "question": "Ile lotów kosmicznych odbył w historii radziecki wahadłowiec Buran?",
+    "answer": 1,
+    "explanation": "Buran poleciał w kosmos tylko raz — 15 listopada 1988 roku wykonał bezzałogowy lot orbitalny, okrążył Ziemię dwukrotnie i automatycznie wylądował.",
+    "source": "https://www.esa.int/ESA_Multimedia/Images/2002/05/Buran"
+  },
+  {
+    "id": 93,
+    "category": "Sport",
+    "question": "Na ile minut nakłada się standardową karę mniejszą w hokeju na lodzie?",
+    "answer": 2,
+    "explanation": "Jej nominalny wymiar to dwie minuty. Kara może się zakończyć wcześniej.",
+    "source": "https://cdn.hockeycanada.ca/hockey-canada/Hockey-Programs/Officiating/Downloads/2024-26-hc-rulebook-e.pdf#page=49"
+  },
+  {
+    "id": 94,
+    "category": "Muzyka",
+    "question": "Ile czarnych klawiszy znajduje się na standardowej klawiaturze fortepianu pomiędzy białymi klawiszami E i F?",
+    "answer": 0,
+    "explanation": "Pomiędzy dźwiękami E i F (podobnie jak między H i C) występuje naturalny półton, dlatego na klawiaturze nie ma między nimi czarnego klawisza.",
+    "source": "https://mrbovell.ca/docs/KeyboardDiagramTonesSemi.pdf#page=1"
+  },
+  {
+    "id": 95,
+    "category": "Codzienność",
+    "question": "Ile kropek stawia się na końcu zdania oznajmującego kończącego się skrótem z kropką (np. „itd.”) według zasad polskiej interpunkcji?",
+    "answer": 1,
+    "explanation": "W poprawnej polszczyźnie kropka zamykająca skrót pełni na końcu zdania oznajmującego jednocześnie funkcję kropki kończącej zdanie — nigdy nie stawia się dwóch kropek obok siebie.",
+    "source": "https://nck.pl/projekty-kulturalne/projekty/ojczysty-dodaj-do-ulubionych/ciekawostki-jezykowe/kropka-wielokropek-i-wykropkowanie%2Ccltt%2Ck"
+  },
+  {
+    "id": 96,
+    "category": "Transport",
+    "question": "Ile śmigieł napędzało pierwszy samolot silnikowy braci Wright (Wright Flyer z 1903 roku)?",
+    "answer": 2,
+    "explanation": "Pojedynczy silnik spalinowy napędzał za pomocą łańcuchów rowerowych dwa przeciwbieżne śmigła pchające umieszczone z tyłu skrzydeł.",
+    "source": "https://howthingsfly.si.edu/media/wright-1903-flyer-0"
+  },
+  {
+    "id": 97,
+    "category": "Historia",
+    "question": "Ile kobiet złożyło swój podpis jako sygnatariuszka pod amerykańską Deklaracją Niepodległości z 1776 roku?",
+    "answer": 0,
+    "explanation": "Wszystkich 56 sygnatariuszy Deklaracji Niepodległości było mężczyznami (nazwisko Mary Katherine Goddard pojawiło się później wyłącznie jako wydawczyni oficjalnego druku).",
+    "source": "https://home.nps.gov/inde/learn/historyculture/stories-theroadtoindependence.htm"
+  },
+  {
+    "id": 98,
+    "category": "Sport",
+    "question": "Ile razy maksymalnie piłka może odbić się od kortu między uderzeniami rywali w zwykłym tenisie ziemnym, poza grą na wózkach?",
+    "answer": 1,
+    "explanation": "W klasycznym tenisie piłka może odbić się od podłoża tylko raz przed odbiciem jej rakietą — drugie odbicie oznacza natychmiastową stratę punktu.",
+    "source": "https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf#page=13"
+  },
+  {
+    "id": 99,
+    "category": "Gry",
+    "question": "Ile spośród czterech kolorów w standardowej 52-kartowej talii kart francuskich ma barwę czerwoną?",
+    "answer": 2,
+    "explanation": "Czerwone są kier i karo. Czarne są pik i trefl.",
+    "source": "https://universalium.en-academic.com/172992/playing_card"
+  },
+  {
+    "id": 100,
+    "category": "Gry",
+    "question": "Ile rodzajów bierek w klasycznych szachach potrafi przeskakiwać nad innymi bierkami (nie licząc specjalnego ruchu roszady)?",
+    "answer": 1,
+    "explanation": "Jedyną bierką poruszającą się z przeskakiwaniem nad innymi figurami i pionami jest skoczek (ruch w kształcie litery „L”).",
+    "source": "https://www.chess.com/blog/ZAchess14/how-to-play-chess-lesson-1-the-board-and-the-pieces"
+  },
+  {
+    "id": 101,
+    "source": "https://www.guinnessworldrecords.com/news/2024/2/the-unbelievable-tale-of-the-chicken-that-lived-headless-for-over-a-year-764825",
+    "answer": 1,
+    "question": "Ile pełnych lat przeżył kogut Mike po utracie głowy?",
+    "explanation": "Mike żył bez głowy jeszcze 18 miesięcy. Trafił do Księgi rekordów Guinnessa.",
+    "category": "Zwierzęta"
+  },
+  {
+    "id": 102,
+    "source": "https://science.nasa.gov/uranus/facts/?fact=5541749c",
+    "answer": 2,
+    "question": "Ile planet Układu Słonecznego astronomowie zaliczają do lodowych olbrzymów?",
+    "explanation": "Uran i Neptun. Jowisz i Saturn to gazowe olbrzymy.",
+    "category": "Astronomia"
+  },
+  {
+    "id": 103,
+    "source": "https://blogs.loc.gov/law/2020/07/birthday-of-first-us-patent/",
+    "answer": 1,
+    "question": "Ilu prezydentów USA do końca XX wieku uzyskało amerykański patent na własny wynalazek?",
+    "explanation": "Jedynym był Abraham Lincoln. Jego wynalazek miał pomagać łodziom pokonywać mielizny.",
+    "category": "Historia"
+  },
+  {
+    "id": 104,
+    "source": "https://www.guinnessworldrecords.com/news/2023/4/pocket-sized-chihuahua-certified-as-worlds-shortest-dog-743720",
+    "answer": 0,
+    "question": "Ile pełnych dziesiątek centymetrów miała w kłębie rekordowo mała suczka Pearl w pomiarze Guinnessa?",
+    "explanation": "Zaledwie 9,14 cm. Na długość mierzyła 12,7 cm.",
+    "category": "Zwierzęta"
+  },
+  {
+    "id": 105,
+    "source": "https://www.chess.com/blog/tabi2005/bishop",
+    "answer": 2,
+    "question": "Ile gońców ma na starcie jeden gracz w klasycznych szachach?",
+    "explanation": "Jeden zaczyna na białym polu, drugi na czarnym. W zwykłym ruchu żaden nie zmieni koloru pól.",
+    "category": "Gry"
+  },
+  {
+    "id": 106,
+    "source": "https://memorials.iwm.org.uk/memorial/78065",
+    "answer": 1,
+    "question": "Ile pocisków artyleryjskich trzyma niedźwiedź Wojtek na tablicy pamiątkowej w londyńskim Imperial War Museum?",
+    "explanation": "Trzyma jeden pocisk. Wojtek był maskotką polskiej 22. Kompanii Zaopatrywania Artylerii.",
+    "category": "Historia"
+  },
+  {
+    "id": 107,
+    "source": "https://www.toureiffel.paris/en/news/visit/eiffel-towers-wildest-experiences",
+    "answer": 1,
+    "question": "Ile prywatnych mieszkań miał Gustave Eiffel na szczycie swojej paryskiej wieży?",
+    "explanation": "Na wysokości 276 metrów mieściło się jego prywatne mieszkanie.",
+    "category": "Architektura"
+  },
+  {
+    "id": 108,
+    "source": "https://www.guinnessworldrecords.com/world-records/most-lightning-strikes-survived",
+    "answer": 2,
+    "question": "Ile razy, według opisu Guinnessa, piorun podpalił włosy Roya Sullivana?",
+    "explanation": "W 1972 roku zapaliły mu się włosy. Odrosły i w 1973 roku znów się zapaliły. W sumie przeżył siedem trafień.",
+    "category": "Przyroda"
+  },
+  {
+    "id": 109,
+    "source": "https://science.nasa.gov/mission/voyager/mission-overview/",
+    "answer": 2,
+    "question": "Ile sond z serii Voyager wystrzelono w 1977 roku?",
+    "explanation": "Voyager 1 i Voyager 2. Obie niosą w kosmos pozdrowienia dla ewentualnych znalazców.",
+    "category": "Transport"
+  },
+  {
+    "id": 110,
+    "source": "https://www.oscars.org/oscars/ceremonies/2020",
+    "answer": 2,
+    "question": "W ilu z dwóch kategorii oscarowych wygrał „Parasite” w 2020 roku – najlepszy film i najlepszy film międzynarodowy?",
+    "explanation": "Zgarnął obie statuetki.",
+    "category": "Film"
+  }
+]

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#ffda50">
+<title>Ludzie kontra Kamienie</title>
+<style>
+*{box-sizing:border-box}body{--ink:#191720;--cream:#fffbed;--red:#ff593d;--violet:#a69afa;color:var(--ink);background:#ffda50;margin:0;font:17px/1.35 Arial,sans-serif;min-height:100svh;display:grid;grid-template-rows:auto 1fr}
+body:before{content:'';position:fixed;inset:0;pointer-events:none;background:radial-gradient(#38210022 1px,transparent 1.4px) 0 0/7px 7px;mask-image:linear-gradient(90deg,black,transparent 34%,transparent 66%,black)}
+header,main{position:relative;width:min(92%,680px);margin:auto;text-align:center}header{width:min(92%,1100px);display:flex;align-items:center;justify-content:space-between;padding:20px 0}main{padding:10px 0 34px}
+button,dialog,article{font:inherit;color:inherit;background:var(--cream);border:3px solid var(--ink);border-radius:17px;box-shadow:0 5px var(--ink)}button{cursor:pointer;touch-action:manipulation;font-weight:800;padding:13px 20px;transition:transform .12s}button:hover{transform:translateY(-2px)}button:active{transform:translateY(3px);box-shadow:none}button:focus-visible,a:focus-visible{outline:4px solid #0064c3;outline-offset:3px}
+.small{font-size:14px;padding:8px 14px;border-radius:28px;box-shadow:0 3px}b,label,.cap{font-weight:1000;font-size:13px;letter-spacing:1.6px;text-transform:uppercase}
+.logo{display:flex;gap:4px;transform:rotate(-5deg)}.logo i{font:1000 21px Arial;border:3px solid;border-radius:50%;width:34px;height:34px;background:var(--red);display:grid;place-items:center}.logo i+i{background:var(--cream);transform:translateY(-4px)}.logo i:last-child{background:var(--violet);transform:none}
+img{display:block;width:85%;max-height:29svh;margin:0 auto}
+h1,h2,p{margin:0}h1{font:1000 clamp(56px,12vw,94px)/.87 'Arial Black',Arial,sans-serif;letter-spacing:-.063em;-webkit-text-stroke:.035em;transform:rotate(-3deg);text-transform:uppercase;margin:-8px 0 22px}
+h1 span{display:inline-block;background:var(--ink);color:var(--cream);letter-spacing:.015em;-webkit-text-stroke:0;font-size:.29em;vertical-align:middle;padding:.28em .44em;transform:rotate(8deg) translateY(-.26em)}
+h2{font-size:clamp(23px,4.7vw,35px);line-height:1.13;letter-spacing:-.035em;text-wrap:balance}
+.controls{margin:26px auto 0;max-width:430px}.pair,.options,.score{display:flex;gap:12px;justify-content:center;align-items:center}.pair{border:3px solid;border-radius:16px;background:var(--cream);padding:4px;margin:9px 0 16px;gap:4px}.pair button{flex:1;box-shadow:none;padding:11px 0;border-radius:10px;font-size:16px;border:0;background:transparent}.pair [aria-pressed=true]{background:var(--ink);color:white}.primary{background:var(--red);font-size:21px;width:100%;padding:16px}.primary span{float:right}
+dialog{max-width:min(92%,480px);padding:25px}dialog::backdrop{background:#19172088}dialog p{margin:15px 0}dialog button{width:100%}
+.score{justify-content:space-between;margin-bottom:22px;font-weight:900}.score div,.tag{padding:8px 14px;border:3px solid;border-radius:30px;background:var(--red)}.score div:last-child{background:var(--violet)}
+article{padding:clamp(22px,5vw,41px) 5%;margin-bottom:26px}.tag{display:inline-block;background:#ffda50;margin-bottom:18px;font-size:13px;padding:5px 13px}.options{margin:10px 0 20px}.options button{flex:1;padding:10px 0;font-size:40px}.options [aria-pressed=true]{background:var(--red)}.stone [aria-pressed=true]{background:var(--violet)}
+button:disabled{opacity:.55;cursor:default;transform:none}.answer{font:bold 60px Arial}.result{margin:18px 0;font-weight:800}a{color:#443595;font-weight:bold;font-size:15px}.line{display:grid;grid-template-columns:1fr 2fr 1fr;padding:9px 0;border-top:1px solid #0003;font-weight:bold}.line span{font-size:15px}.sub{font-size:15px;margin-top:12px}.good{color:#00643c}.sub button{border:0;box-shadow:none;background:none;text-decoration:underline;font-size:15px}.lead{font-weight:bold;text-wrap:balance}
+@media(max-width:520px){header{padding:14px 0}.score{gap:4px;font-size:14px}.score div{padding:7px 10px}.score b{font-size:11px;letter-spacing:.4px}img{width:100%}.lead{font-size:16px}article{padding:22px 15px}.controls{margin-top:20px}.options button{font-size:32px}.pair button{font-size:15px}h1{margin-top:1px;font-size:15vw}}
+</style>
+<header><div class="logo" aria-label="Zero, jeden, dwa"><i>0</i><i>1</i><i>2</i></div><button class="small" onclick="rules.showModal()">Jak grać?　?</button></header>
+<main id="app" aria-live="polite">Tasowanie pytań…</main>
+<dialog id="rules"><h2>Jak pokonać kamienie?</h2><p>Gracie razem na jednym ekranie. Po naradzie wybierzcie 0, 1 albo 2. Potem wpiszcie wynik kamieni lub pozwólcie grze go wylosować.</p>
+<p><strong>Rzut ręczny</strong><br>Wyciągnijcie z woreczka jeden z trzech identycznych w dotyku kamieni oznaczonych 0, 1 i 2. Włóżcie go z powrotem przed kolejną turą.</p>
+<p><strong>Macie dwie monety?</strong><br>Ustalcie ich kolejność. Orzeł–orzeł daje 0, orzeł–reszka 1, reszka–orzeł 2. Dwie reszki? Rzućcie ponownie. Każdy wynik ma równe szanse.</p>
+<p>Za trafienie każda strona dostaje punkt. Możecie trafić razem. Po pięciu pytaniach wygrywa strona z większą liczbą punktów. Remis też się liczy!</p><button onclick="rules.close()">Jasne!</button></dialog>
+<script src="game.js"></script></html>

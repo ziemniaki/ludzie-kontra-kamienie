@@ -5,11 +5,12 @@ for(const q of data)assert([0,1,2].includes(q.answer)&&q.explanation&&new URL(q.
 const app={}
 vm.runInNewContext(fs.readFileSync('game.js','utf8').split("fetch('questions")[0]+`
 bank=data
+ids=new Set(bank.map(q=>q.id))
 for(let test=0;test<Math.floor(data.length/5);test++){
  auto=test%2===1
  start()
- assert.equal(new Set(deck).size,5)
- for(let q of deck){
+ for(let i=0;i<5;i++){
+   const q=deck[i]
    assert(!app.innerHTML.includes('href='))
    select('human',test===2?(q.answer+1)%3:q.answer)
    if(!auto){
@@ -22,11 +23,40 @@ for(let test=0;test<Math.floor(data.length/5);test++){
    if(q.extra)assert(app.innerHTML.includes(q.extra))
    next()
  }
+ assert.equal(new Set(deck).size,5)
  assert.equal(points('human'),test===2?0:5)
  if(!auto)assert(app.innerHTML.includes(test===0?'Ludzie górą!':test===2?'Kamienie wygrały!':'Remis!'))
 }
 assert.equal(new Set(seen).size,Math.floor(data.length/5)*5)
 `,{data,assert,URL,crypto,document:{querySelector:()=>app,querySelectorAll:()=>[]},window:{scrollTo(){}}})
+
+// Two tabs, interrupted matches, reloads and new questions.
+let history=JSON.stringify(data.slice(0,7).map(q=>q.id))
+const storage={getItem:()=>history,setItem:(key,value)=>{assert.equal(key,'kamienie1');history=value}}
+function browser(localStorage=storage){
+ const context=vm.createContext({navigator:{locks:{request:(name,fn)=>fn()}},localStorage,data,URL,crypto,confirm:()=>true,document:{querySelector:()=>({})},window:{scrollTo(){}}})
+ const run=code=>vm.runInContext(code,context)
+ run(fs.readFileSync('game.js','utf8').split("fetch('questions")[0]+"bank=data;ids=new Set(data.map(q=>q.id));home()")
+ return run
+}
+const tabs=[browser(),browser()]
+const shown=new Set(JSON.parse(history))
+while(shown.size<data.length){
+ const run=shown.size%11===0?browser():tabs[shown.size%2]
+ const id=run('start();leave();deck[0].id')
+ assert(!shown.has(id))
+ shown.add(id)
+ assert.deepEqual(JSON.parse(history),[...shown])
+}
+const run=browser()
+assert(![...shown].slice(-5).includes(run('start();deck[0].id')))
+assert.equal(JSON.parse(history).length,1)
+history=JSON.stringify(data.slice(0,-2).map(q=>q.id))
+run('start();next();next();next();next()')
+assert.equal(run('new Set(deck).size'),5)
+assert.equal(JSON.parse(history).length,3)
+const blocked=browser({getItem(){throw Error()}})
+assert.equal(blocked('start();leave();start();new Set(seen).size'),2)
 
 // Seria 2 obejmuje po cztery pytania we wszystkich kategoriach pierwszej talii.
 const series=data.filter(q=>q.id>=111 && q.id<=210)

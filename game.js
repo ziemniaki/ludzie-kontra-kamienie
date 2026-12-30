@@ -11,13 +11,28 @@ function show(html){
   app.innerHTML=html
   window.scrollTo(0,0)
 }
+let persistent=true
+function readHistory(){
+  if(!persistent)return
+  try{
+    const raw=localStorage.getItem('kamienie1')
+    const saved=raw?JSON.parse(raw):[]
+    seen=Array.isArray(saved)?[...new Set(saved.filter(id=>ids.has(id)))]:[]
+  }catch(error){
+    if(error instanceof SyntaxError)seen=[]
+    else persistent=false
+  }
+}
+let ids
 function home(){
+  readHistory()
   show(`<img src="duel.svg" alt=""><h1>Ludzie <span>kontra</span><br>Kamienie</h1>
    <p class="lead">Cała impreza przeciwko ślepemu trafowi.<br>5 pytań. 3 odpowiedzi. Kto wygra?</p>
    <section class="controls"><label>Kto losuje za kamienie?</label><div class="pair">
    <button onclick="mode(false)" aria-pressed="${!auto}">My ręcznie</button>
    <button onclick="mode(true)" aria-pressed="${auto}">Gra losuje</button></div>
-   <button class="primary" onclick="start()">Zaczynamy! <span>➜</span></button></section>`)
+   <button class="primary" onclick="start()">Zaczynamy! <span>➜</span></button>
+   <small>Wyświetlone pytania: ${seen.length} z ${bank.length}.<br>${persistent?'Powtórki dopiero po wyczerpaniu talii.':'Historia działa tylko do zamknięcia lub odświeżenia strony.'}</small></section>`)
 }
 function mode(value){
   auto=value
@@ -26,24 +41,40 @@ function mode(value){
 function start(){
   rounds=[]
   deck=[]
-  for(let i=0;i<5;i++){
-    let pool=bank.filter(x=>!seen.includes(x.id))
-    if(!pool.length){
-      seen=deck.map(x=>x.id)
-      pool=bank.filter(x=>!seen.includes(x.id))
-    }
-    const fresh=pool.filter(x=>!deck.some(y=>y.category===x.category))
-    if(fresh.length)pool=fresh
-    const q=pool[random(pool.length)]
-    seen.push(q.id)
-    deck.push(q)
-  }
   next()
+}
+function draw(){
+  readHistory()
+  const used=new Set(seen)
+  let pool=bank.filter(q=>!used.has(q.id))
+  if(!pool.length){
+    const recent=new Set(seen.slice(-5))
+    seen=[]
+    pool=bank.filter(q=>!recent.has(q.id))
+    if(!pool.length)pool=bank
+  }
+  const other=pool.filter(q=>!deck.some(d=>d.id===q.id))
+  if(other.length)pool=other
+  const fresh=pool.filter(q=>!deck.some(d=>d.category===q.category))
+  if(fresh.length)pool=fresh
+  const q=pool[random(pool.length)]
+  deck.push(q)
+  seen.push(q.id)
+  if(persistent){
+    try{localStorage.setItem('kamienie1',JSON.stringify(seen))}
+    catch{persistent=false}
+  }
+  human=stone=null
+  paint()
 }
 function next(){
   if(rounds.length===5)return finish()
-  human=stone=null
-  paint()
+  // Serialize draws across tabs sharing the same browser storage.
+  if(globalThis.navigator?.locks){
+    app.innerHTML=''
+    return navigator.locks.request('kamienie1',draw)
+  }
+  draw()
 }
 function points(side){
   return rounds.filter(r=>r[side]===r.q.answer).length
@@ -71,7 +102,6 @@ function paint(){
 }
 function leave(){
   if(confirm('Przerwać rozgrywkę i wrócić na start?')){
-    seen=seen.filter(id=>!deck.slice(rounds.length).some(q=>q.id===id))
     home()
   }
 }
@@ -83,7 +113,6 @@ function reveal(){
   const q=deck[rounds.length]
   if(auto)stone=random(3)
   rounds.push({human,stone,q})
-  try{localStorage.setItem('kamienie1',JSON.stringify(seen.filter(id=>!deck.slice(rounds.length).some(x=>x.id===id))))}catch{}
   const h=human===q.answer,s=stone===q.answer
   show(score(`Tura ${rounds.length} / 5`)+card(q,`
    <div class="answer">${q.answer}</div><p>${q.explanation}</p>
@@ -101,6 +130,6 @@ function finish(){
 }
 fetch('questions.json').then(r=>r.json()).then(data=>{
   bank=data
-  try{const saved=JSON.parse(localStorage.getItem('kamienie1'));if(Array.isArray(saved))seen=saved}catch{}
+  ids=new Set(bank.map(q=>q.id))
   home()
 }).catch(()=>show('<button onclick="location.reload()">Nie udało się pobrać pytań. Spróbuj ponownie.</button>'))

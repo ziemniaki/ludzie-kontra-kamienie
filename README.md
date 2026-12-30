@@ -4,7 +4,7 @@
 
 Jedna drużyna, pięć pytań, trzy możliwości. Każda strona dostaje punkt za poprawną odpowiedź. Remis kończy mecz. Domyślnie sami losujecie i wpisujecie wynik kamieni. W trybie automatycznym aplikacja losuje niezależnie z równym prawdopodobieństwem 1/3. Przy dwóch uporządkowanych monetach użyjcie OO = 0, OR = 1, RO = 2 i powtórzcie RR.
 
-Gra działa jako statyczna strona. Lokalnie uruchom `python3 -m http.server 8000` i otwórz http://localhost:8000. Przeglądarka zapamiętuje identyfikatory odsłoniętych pytań do wyczerpania talii. Kolejne pytania z innych kategorii mają pierwszeństwo.
+Gra działa jako statyczna strona. Lokalnie uruchom `python3 -m http.server 8000` i otwórz http://localhost:8000. Gra zapamiętuje każde pytanie przy wyświetleniu, także w przerwanym meczu. Historia jest wspólna dla osób korzystających z tego samego profilu przeglądarki. Po wyczerpaniu talii zaczyna się nowy cykl. Wyczyszczenie danych witryny usuwa historię. Kolejne pytania z innych kategorii mają pierwszeństwo.
 
 ## Talia
 

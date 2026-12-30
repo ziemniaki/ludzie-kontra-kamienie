@@ -19,6 +19,7 @@ for(let test=0;test<Math.floor(data.length/5);test++){
    assert(!app.disabled)
    reveal()
    assert(app.innerHTML.includes(q.source)&&digits.includes(stone))
+   if(q.extra)assert(app.innerHTML.includes(q.extra))
    next()
  }
  assert.equal(points('human'),test===2?0:5)
@@ -26,4 +27,17 @@ for(let test=0;test<Math.floor(data.length/5);test++){
 }
 assert.equal(new Set(seen).size,Math.floor(data.length/5)*5)
 `,{data,assert,URL,crypto,document:{querySelector:()=>app,querySelectorAll:()=>[]},window:{scrollTo(){}}})
-console.log('OK')
+
+// Seria 2 obejmuje po cztery pytania we wszystkich kategoriach pierwszej talii.
+const series=data.filter(q=>q.id>=111 && q.id<=210)
+const categories=new Set(data.filter(q=>q.id<=110).map(q=>q.category))
+assert.equal(categories.size,25)
+assert.equal(series.length,100)
+for(const name of categories)assert.equal(series.filter(q=>q.category===name).length,4,name)
+for(const q of series){
+  assert(Number.isInteger(q.id)&&q.question.endsWith('?')&&q.explanation.trim())
+  assert.equal(new URL(q.extra).protocol,'https:')
+  assert.notEqual(new URL(q.source).hostname+new URL(q.source).pathname+new URL(q.source).search,new URL(q.extra).hostname+new URL(q.extra).pathname+new URL(q.extra).search,q.id+' sources')
+}
+for(const n of [0,1,2])assert.equal(data.filter(q=>q.id<=210&&q.answer===n).length,70)
+console.log('OK',data.length,'pytań,',categories.size,'kategorii')

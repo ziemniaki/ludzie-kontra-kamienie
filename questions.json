@@ -881,5 +881,905 @@
     "question": "W ilu z dwóch kategorii oscarowych wygrał „Parasite” w 2020 roku – najlepszy film i najlepszy film międzynarodowy?",
     "explanation": "Zgarnął obie statuetki.",
     "category": "Film"
+  },
+  {
+    "id": 111,
+    "category": "Geografia",
+    "question": "Ile państw świata nie ma dostępu do otwartego morza i graniczy wyłącznie z krajami, które też go nie mają?",
+    "answer": 2,
+    "explanation": "Liechtenstein i Uzbekistan. Każdy z ich sąsiadów też jest państwem śródlądowym.",
+    "source": "https://www.un.org/ohrlls/sites/www.un.org.ohrlls/files/tashkent_opening_statament_-_5_september_2024_as_delivered.pdf#page=3",
+    "extra": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-auswaertige-angelegenheiten/umwelt-und-nachhaltigkeit/vnr2023-sdg-bericht-en.pdf#page=59"
+  },
+  {
+    "id": 112,
+    "category": "Geografia",
+    "question": "Z iloma państwami Portugalia ma granicę lądową?",
+    "answer": 1,
+    "explanation": "Tylko z Hiszpanią. Z pozostałych stron kontynentalną Portugalię otacza Atlantyk.",
+    "source": "https://cdn.who.int/media/docs/default-source/documents/emergencies/uhpr-national-report_portugal_final.pdf#page=12",
+    "extra": "https://assets.publishing.service.gov.uk/media/6ab67f0f997a4b2950ccef43/Portugal_Toponymic_Factfile.pdf#page=1"
+  },
+  {
+    "id": 113,
+    "category": "Geografia",
+    "question": "Nad iloma oceanami leży Canberra, stolica Australii?",
+    "answer": 0,
+    "explanation": "Canberra leży w głębi lądu, około 150 km od wschodniego wybrzeża.",
+    "source": "https://www.canberra.edu.au/content/dam/uc/documents/research/hri/mhpu/gohsc-2025-canberra-australia-2024-english-10jan25-v2.pdf#page=3",
+    "extra": "https://peo.gov.au/assets/documents/classroom-activities_units-of-work/Negotiate-in-National-Cabinet/State-and-territory-fact-sheets.pdf#page=8"
+  },
+  {
+    "id": 114,
+    "category": "Geografia",
+    "question": "Ile państw należących do Unii Europejskiej ma wspólną granicę lądową z Brazylią?",
+    "answer": 1,
+    "explanation": "Francja. Po drugiej stronie rzeki Oyapock leży Gujana Francuska.",
+    "source": "https://www.espaces-transfrontaliers.org/wp-content/uploads/2025/07/Obstacles_to_CBC_LU_EU_presidency.pdf#page=21",
+    "extra": "https://webdoc.france24.com/reporters-borders/"
+  },
+  {
+    "id": 115,
+    "category": "Film",
+    "question": "Ile z jedenastu Oscarów „Titanica” przyznano za grę aktorską?",
+    "answer": 0,
+    "explanation": "Kate Winslet i Gloria Stuart dostały nominacje za dwie wersje Rose. Wygrały Helen Hunt i Kim Basinger.",
+    "source": "https://www.oscars.org/oscars/ceremonies/1998/memorable-moments",
+    "extra": "https://www.oscars.org/oscars/ceremonies/1998"
+  },
+  {
+    "id": 116,
+    "category": "Film",
+    "question": "Ilu aktorom przyznano Oscara za rolę w pierwszej części „Ojca chrzestnego”?",
+    "answer": 1,
+    "explanation": "Wygrał tylko Marlon Brando. Trzej nominowani za role drugoplanowe przegrali z Joelem Greyem z „Kabaretu”.",
+    "source": "https://www.oscars.org/oscars/ceremonies/1973/E",
+    "extra": "https://www.oscars.org/oscars/ceremonies/1973/A"
+  },
+  {
+    "id": 117,
+    "category": "Film",
+    "question": "Ile Oscarów za role drugoplanowe zdobył film „Wszystko wszędzie naraz”?",
+    "answer": 2,
+    "explanation": "Oba. Wygrali Ke Huy Quan i Jamie Lee Curtis.",
+    "source": "https://www.oscars.org/oscars/ceremonies/2023/U--Z",
+    "extra": "https://www.oscars.org/oscars/ceremonies/2023/A--E"
+  },
+  {
+    "id": 118,
+    "category": "Film",
+    "question": "Ile pełnowymiarowych statuetek dostał Walt Disney w ramach specjalnego Oscara za „Królewnę Śnieżkę i siedmiu krasnoludków”?",
+    "answer": 1,
+    "explanation": "Jedną dużą. Na schodkach obok stało jeszcze siedem miniaturek.",
+    "source": "https://awardsdatabase.oscars.org/search/getresults?query=%7B%22Nominee%22%3A%22Walt+Disney%22%2C%22Sort%22%3A%221-Nominee-Alpha%22%2C%22AwardShowNumberFrom%22%3A0%2C%22AwardShowNumberTo%22%3A0%2C%22Search%22%3A30%7D",
+    "extra": "https://www.guinnessworldrecords.com/world-records/69841-most-oscars-won-lifetime"
+  },
+  {
+    "id": 119,
+    "category": "Muzyka",
+    "question": "Ile oper ukończył Beethoven, jeśli kolejnych wersji tego samego dzieła nie liczymy osobno?",
+    "answer": 1,
+    "explanation": "„Fidelio”. Beethoven wielokrotnie poprawiał tę operę, początkowo znaną jako „Leonora”.",
+    "source": "https://www.metopera.org/learn/education/fidelio-fun-facts/",
+    "extra": "https://www.opera.hu/en/programme/2025-2026/fidelio/"
+  },
+  {
+    "id": 120,
+    "category": "Muzyka",
+    "question": "Ile symfonii skomponował Fryderyk Chopin?",
+    "answer": 0,
+    "explanation": "Chopin pisał na fortepian z orkiestrą, ale w jego dorobku nie ma symfonii.",
+    "source": "https://www.classicfm.com/composers/chopin/guides/chopin-life/",
+    "extra": "https://www.rmfclassic.pl/mistrzowska-kolekcja/plyta%2CFryderyk-Chopin%2C56.html"
+  },
+  {
+    "id": 121,
+    "category": "Muzyka",
+    "question": "Ile oper skomponował Maurice Ravel, autor „Bolera”?",
+    "answer": 2,
+    "explanation": "„Godzina hiszpańska” i „Dziecko i czary”. Obie mieszczą się w jednym wieczorze operowym.",
+    "source": "https://www.theguardian.com/music/2012/aug/17/ravels-parents-at-heart-of-his-operas",
+    "extra": "https://www.opera-online.com/en/items/productions/lenfant-et-les-sortileges-teatro-alla-scala-2016-2016"
+  },
+  {
+    "id": 122,
+    "category": "Muzyka",
+    "question": "Ile konkursowych nagród Grammy zdobył zespół Queen do końca 2025 roku?",
+    "answer": 0,
+    "explanation": "Cztery nominacje, zero wygranych. Wyróżnienia honorowe to osobna sprawa.",
+    "source": "https://www.grammy.com/artists/queen/16364/",
+    "extra": "https://www.independent.co.uk/arts-entertainment/music/news/grammys-2022-miley-cyrus-machine-gun-kelly-b1963297.html"
+  },
+  {
+    "id": 123,
+    "category": "Nauka",
+    "question": "Ile neutronów ma w jądrze atom trytu, radioaktywnej odmiany wodoru?",
+    "answer": 2,
+    "explanation": "Jeden proton i dwa neutrony. Stąd oznaczenie wodór-3.",
+    "source": "https://periodic-table.rsc.org/podcast/1/hydrogen",
+    "extra": "https://www.chem.ucla.edu/~harding/IGOC/T/tritium.html"
+  },
+  {
+    "id": 124,
+    "category": "Nauka",
+    "question": "W ilu różnych dziedzinach Maria Skłodowska-Curie dostała Nagrodę Nobla?",
+    "answer": 2,
+    "explanation": "W 1903 roku w dziedzinie fizyki, w 1911 roku w dziedzinie chemii.",
+    "source": "https://www.nobelprize.org/uploads/sites/2/2025/05/Curie-Curie-1903-Radioaktiv-stralning.pdf#page=1",
+    "extra": "https://www.history.com/articles/who-were-the-first-women-to-win-nobel-prizes"
+  },
+  {
+    "id": 125,
+    "category": "Nauka",
+    "question": "O ile sekund dłużej od zwykłej minuty trwa ta, w której zegar UTC pokazuje 23:59:60?",
+    "answer": 1,
+    "explanation": "Zanim wybije północ, po 23:59:59 pojawia się dodatkowa sekunda przestępna.",
+    "source": "https://www.nist.gov/pml/time-and-frequency-division/leap-seconds-faqs",
+    "extra": "https://www.timeanddate.com/time/leapseconds.html"
+  },
+  {
+    "id": 126,
+    "category": "Nauka",
+    "question": "Ile kilometrów przez idealną próżnię przebędzie huk kosmicznej eksplozji?",
+    "answer": 0,
+    "explanation": "Fala dźwiękowa potrzebuje ośrodka. W idealnej próżni nie pokona nawet milimetra.",
+    "source": "https://www.nasa.gov/wp-content/uploads/2018/07/speed_of_sound_9-12.pdf#page=3",
+    "extra": "https://kids.esa.int/what_is_space/"
+  },
+  {
+    "id": 127,
+    "category": "Historia",
+    "question": "Ilu innych prezydentów USA urzędowało pomiędzy dwiema kadencjami Grovera Clevelanda?",
+    "answer": 1,
+    "explanation": "Jeden, Benjamin Harrison. Cleveland zajmuje na liście prezydentów miejsca 22 i 24.",
+    "source": "https://georgewbush-whitehouse.archives.gov/interactive/text/index.html",
+    "extra": "https://www.whitehousehistory.org/bios/grover-cleveland"
+  },
+  {
+    "id": 128,
+    "category": "Historia",
+    "question": "Ile razy koronowano Edwarda VIII na króla Wielkiej Brytanii?",
+    "answer": 0,
+    "explanation": "Panował przez 325 dni. Zdążył abdykować przed koronacją.",
+    "source": "https://www.royal.uk/edward-viii?page=1",
+    "extra": "https://www.westminster-abbey.org/media/pslniukd/coronation-service-guide-reading-list.pdf#page=1"
+  },
+  {
+    "id": 129,
+    "category": "Historia",
+    "question": "Ile pełnych tygodni minęło od zaprzysiężenia Gabriela Narutowicza na prezydenta do jego śmierci?",
+    "answer": 0,
+    "explanation": "Zaprzysiężono go 11 grudnia 1922 roku. Zginął pięć dni później w warszawskiej Zachęcie.",
+    "source": "https://t.prezydent.pl/kancelaria/archiwum/andrzej-duda/aktualnosci/wydarzenia/prezydent-upamietnil-gabriela-narutowicza%2C62492",
+    "extra": "https://dzieje.pl/wiadomosci/100-lat-temu-zostal-zamordowany-prezydent-gabriel-narutowicz"
+  },
+  {
+    "id": 130,
+    "category": "Historia",
+    "question": "Ile razy George Washington zdobył komplet głosów elektorów w wyborach na prezydenta USA?",
+    "answer": 2,
+    "explanation": "Był jednomyślnym wyborem elektorów zarówno w pierwszych wyborach, jak i przy reelekcji.",
+    "source": "https://www.mountvernon.org/george-washington/george-washington-key-facts",
+    "extra": "https://www.archives.gov/electoral-college/1792"
+  },
+  {
+    "id": 131,
+    "category": "Literatura",
+    "question": "Ile różnych map umieszczono na wyklejkach pierwszego brytyjskiego wydania „Hobbita”?",
+    "answer": 2,
+    "explanation": "Z przodu była mapa Throra, z tyłu mapa Dzikich Krajów.",
+    "source": "https://tolkienbooks.net/php/details2.php?id=127",
+    "extra": "https://d303mpzt4ljo2z.cloudfront.net/uploads/2024/10/DCRB_FictionalMaps.pdf#page=79"
+  },
+  {
+    "id": 132,
+    "category": "Literatura",
+    "question": "Ile powieści Harper Lee ukazało się za jej życia?",
+    "answer": 2,
+    "explanation": "„Zabić drozda” i „Idź, postaw wartownika”. Ich premiery dzieliło 55 lat.",
+    "source": "https://www.abc.net.au/news/2016-02-20/harper-lee-dies-aged-89/7186058",
+    "extra": "https://shop.penguin.co.uk/products/the-land-of-sweet-forever-by-harper-lee-casey-cep-introducer"
+  },
+  {
+    "id": 133,
+    "category": "Literatura",
+    "question": "Ile ukończonych powieści wydał Edgar Allan Poe?",
+    "answer": 1,
+    "explanation": "Jedyną była opowieść o morskich przygodach Artura Gordona Pyma z Nantucket.",
+    "source": "https://www.penguinrandomhouse.com/books/132016/the-narrative-of-arthur-gordon-pym-of-nantucket-by-edgar-allan-poe/",
+    "extra": "https://www.arts.gov/sites/default/files/Reader-Reources-EdgarAllanPoe.pdf#page=7"
+  },
+  {
+    "id": 134,
+    "category": "Literatura",
+    "question": "Ile imion nadaje swojemu stworzeniu Wiktor Frankenstein w powieści Mary Shelley?",
+    "answer": 0,
+    "explanation": "Stworzenie pozostaje bezimienne. Frankenstein to nazwisko jego twórcy.",
+    "source": "https://home.dartmouth.edu/news/2016/10/study-sheds-new-light-old-tale-horror",
+    "extra": "https://www.guinnessworldrecords.com/news/2014/1/frankenstein-dracula-godzilla-which-movie-monster-owns-the-best-record-54631"
+  },
+  {
+    "id": 135,
+    "category": "Biologia",
+    "question": "Z ilu zapłodnionych komórek jajowych rozwija się para bliźniąt jednojajowych?",
+    "answer": 1,
+    "explanation": "Jedną komórkę jajową zapładnia jeden plemnik. Dopiero potem zarodek rozdziela się na dwa.",
+    "source": "https://www.genome.gov/genetics-glossary/identical-twins",
+    "extra": "https://my.clevelandclinic.org/health/articles/9710-expecting-twins-or-triplets"
+  },
+  {
+    "id": 136,
+    "category": "Biologia",
+    "question": "Ile jąder komórkowych ma dojrzała ludzka krwinka czerwona?",
+    "answer": 0,
+    "explanation": "W trakcie dojrzewania traci jądro. Dzięki temu w środku mieści się więcej hemoglobiny.",
+    "source": "https://www.ncbi.nlm.nih.gov/books/NBK2263/",
+    "extra": "https://texas4-h.tamu.edu/wp-content/uploads/AcroBrwEx_Lesson-7-Red-Blood-Cells-PowerPoint_ADW690.tmp_.pdf#page=3"
+  },
+  {
+    "id": 137,
+    "category": "Biologia",
+    "question": "Ile nici DNA nawija się wokół wspólnej osi w klasycznym modelu podwójnej helisy?",
+    "answer": 2,
+    "explanation": "Dwie nici biegną w przeciwnych kierunkach. Pary zasad tworzą między nimi szczeble skręconej drabiny.",
+    "source": "https://www.genome.gov/genetics-glossary/Double-Helix?id=53",
+    "extra": "https://admixgenomics.ucsd.edu/personal-genomics-textbook/intro/genome/structure_DNA.html"
+  },
+  {
+    "id": 138,
+    "category": "Biologia",
+    "question": "Ile jąder komórkowych ma bakteria, choć ma własne DNA?",
+    "answer": 0,
+    "explanation": "Materiał genetyczny bakterii nie jest zamknięty w jądrze otoczonym błoną.",
+    "source": "https://openstax.org/books/microbiology/pages/4-summary",
+    "extra": "https://cm.jefferson.edu/learn/the-basics/"
+  },
+  {
+    "id": 139,
+    "category": "Astronomia",
+    "question": "Ile spośród czterech planet skalistych Układu Słonecznego ma naturalne pierścienie podobne do tych wokół Saturna?",
+    "answer": 0,
+    "explanation": "Ani Merkury, ani Wenus, ani Ziemia, ani Mars nie mają takich pierścieni.",
+    "source": "https://science.nasa.gov/learn/basics-of-space-flight/chapter1-2/",
+    "extra": "https://www.gi.alaska.edu/node/4012"
+  },
+  {
+    "id": 140,
+    "category": "Astronomia",
+    "question": "Ile wschodów Charona zobaczysz w ciągu doby na Plutonie, stojąc w miejscu, z którego widać ten księżyc?",
+    "answer": 0,
+    "explanation": "Charon wisi stale nad tym samym miejscem na Plutonie. Oba ciała są zwrócone ku sobie ciągle tymi samymi stronami.",
+    "source": "https://science.nasa.gov/dwarf-planets/pluto/moons/charon/",
+    "extra": "https://science.nasa.gov/dwarf-planets/pluto/facts/"
+  },
+  {
+    "id": 141,
+    "category": "Astronomia",
+    "question": "Ilu członków załogi Apollo 11 dotarło na orbitę Księżyca, ale nigdy nie stanęło na jego powierzchni?",
+    "answer": 1,
+    "explanation": "Michael Collins czekał na orbicie. Neil Armstrong i Buzz Aldrin zeszli na powierzchnię.",
+    "source": "https://www.nasa.gov/image-article/apollo-11-returning-from-moon/",
+    "extra": "https://science.nasa.gov/resource/apollo-11-buzz-aldrin/"
+  },
+  {
+    "id": 142,
+    "category": "Astronomia",
+    "question": "Ile uznanych planet karłowatych krąży w głównym pasie planetoid między Marsem a Jowiszem?",
+    "answer": 1,
+    "explanation": "Ceres. Pozostałe oficjalnie uznane planety karłowate krążą daleko za orbitą Marsa.",
+    "source": "https://science.nasa.gov/dwarf-planets/ceres/facts/",
+    "extra": "https://www.esa.int/ga/articles/about-us/directorates/science/asteroids"
+  },
+  {
+    "id": 143,
+    "category": "Sport",
+    "question": "Wrzucasz piłkę z autu prosto do bramki rywala. Nikt jej nie dotknął. Ile goli doliczy wam sędzia?",
+    "answer": 0,
+    "explanation": "Z wrzutu z autu nie można zdobyć bramki bezpośrednio. Rywale zaczną od rzutu od bramki.",
+    "source": "https://theifab.com/laws/2025-26/the-throw-in/",
+    "extra": "https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-15---the-throw-in"
+  },
+  {
+    "id": 144,
+    "category": "Sport",
+    "question": "Pod iloma pseudonimami naraz Pierre de Coubertin zgłosił „Odę do sportu” na igrzyska w Sztokholmie w 1912 roku?",
+    "answer": 2,
+    "explanation": "Jeden autor podpisał się dwoma nazwiskami. Jego fikcyjny duet zdobył olimpijskie złoto w literaturze.",
+    "source": "https://www.olympics.com/ioc/news/art-and-sport-pierre-de-coubertin-s-vision-is-just-as-relevant-today",
+    "extra": "https://www.olympedia.org/results/920001"
+  },
+  {
+    "id": 145,
+    "category": "Sport",
+    "question": "Ile punktów dostaje drużyna w rugby union za celne podwyższenie po przyłożeniu?",
+    "answer": 2,
+    "explanation": "Kop między słupy i nad poprzeczką dokłada dwa punkty do pięciu za przyłożenie.",
+    "source": "https://www.world.rugby/the-game/beginners-guide/points?lang=es",
+    "extra": "https://passport.world.rugby/laws-of-the-game/laws-by-number/8-scoring"
+  },
+  {
+    "id": 146,
+    "category": "Sport",
+    "question": "Ile punktów wart jest celny rzut wolny w koszykówce, jeśli faul nastąpił przy próbie rzutu za trzy?",
+    "answer": 1,
+    "explanation": "Każdy celny wolny jest wart jeden punkt. Miejsce faulu może wpłynąć na liczbę prób.",
+    "source": "https://assets.fiba.basketball/image/upload/documents-corporate-wabc-start-coaching-eng-coach-workbook.pdf#page=60",
+    "extra": "https://cdn.nba.com/manage/2026/01/Official-2025-26-NBA-Playing-Rules.pdf#page=19"
+  },
+  {
+    "id": 147,
+    "category": "Gry",
+    "question": "Ile dolarów według oficjalnych zasad klasycznego amerykańskiego Monopoly dostajesz za postój na bezpłatnym parkingu?",
+    "answer": 0,
+    "explanation": "Parking służy do odpoczynku. Zgarnianie pieniędzy ze środka planszy to reguła domowa.",
+    "source": "https://www.hasbro.com/common/instruct/Monopoly.pdf#page=4",
+    "extra": "https://www.hasbro.com/common/instruct/Monopoly_%281999%29.pdf#page=5"
+  },
+  {
+    "id": 148,
+    "category": "Gry",
+    "question": "Ile punktów za samą płytkę dostaniesz w Scrabble, gdy blank zastąpi najdroższą literę i położysz go na potrójnej premii literowej?",
+    "answer": 0,
+    "explanation": "Blank ma wartość zero, niezależnie od litery. Nawet potrojenie mu nie pomoże.",
+    "source": "https://www.hasbro.com/common/instruct/scrabble.pdf#page=2",
+    "extra": "https://www.hasbro.com/common/instruct/Scrabble_%282003%29.pdf#page=1"
+  },
+  {
+    "id": 149,
+    "category": "Gry",
+    "question": "O ile pól przesuwa się król podczas długiej roszady w klasycznych szachach?",
+    "answer": 2,
+    "explanation": "Z e1 na c1 albo z e8 na c8. Nazwa „długa” bywa myląca, bo przy krótkiej roszadzie król pokonuje tę samą odległość.",
+    "source": "https://handbook.fide.com/chapter/e012023",
+    "extra": "https://www.chess.com/blog/4_divided_by_13_Studios/castling"
+  },
+  {
+    "id": 150,
+    "category": "Gry",
+    "question": "Ile kart narzędzi zbrodni trafia do tajnej koperty na początku klasycznej partii Cluedo?",
+    "answer": 1,
+    "explanation": "Do koperty trafiają trzy karty. Jedna wskazuje podejrzanego, druga narzędzie zbrodni, trzecia pomieszczenie.",
+    "source": "https://www.hasbro.com/common/documents/dad2885d1c4311ddbd0b0800200c9a66/2BFAEC9E5056900B102C3859E9AC6332.pdf#page=4",
+    "extra": "https://www.buffalolib.org/sites/default/files/gaming-unplugged/inst/Clue%20Instructions.pdf#page=3"
+  },
+  {
+    "id": 151,
+    "category": "Seriale",
+    "question": "W ilu odcinkach pierwszego sezonu „Breaking Bad” pojawia się prawnik Saul Goodman?",
+    "answer": 0,
+    "explanation": "Saul wkracza do akcji dopiero w drugim sezonie. Później dostał własny serial.",
+    "source": "https://abcnews.com/Entertainment/bob-odenkirk-teases-breaking-bad-cameos-season-call/story?id=45631226",
+    "extra": "https://www.independent.co.uk/arts-entertainment/tv/news/breaking-bad-better-call-saul-goodman-b2690445.html"
+  },
+  {
+    "id": 152,
+    "category": "Seriale",
+    "question": "Ile dłoni zobaczymy w kadrze, jeśli pokażemy wyłącznie Rączkę z „Wednesday” w całej okazałości?",
+    "answer": 1,
+    "explanation": "Jedną. Aktor wciela się w samodzielnie poruszającą się dłoń.",
+    "source": "https://www.netflix.com/tudum/articles/wednesday-thing-clip",
+    "extra": "https://au.variety.com/2026/tv/global/wednesday-season-3-first-look-jenna-ortega-paris-35690/"
+  },
+  {
+    "id": 153,
+    "category": "Seriale",
+    "question": "Ile osób podpisało się pod reżyserią ostatniego odcinka „Gry o tron”?",
+    "answer": 2,
+    "explanation": "Finał „Żelazny Tron” wyreżyserowali wspólnie David Benioff i D.B. Weiss.",
+    "source": "https://www.emmys.com/sites/default/files/ballots/directing-2019-v1-ballot.pdf#page=51",
+    "extra": "https://awoiaf.westeros.org/index.php/The_Iron_Throne_%28TV%29"
+  },
+  {
+    "id": 154,
+    "category": "Seriale",
+    "question": "Ilu scenarzystów napisało odcinek „Sherlocka”, w którym akcja przenosi się do Londynu z 1895 roku?",
+    "answer": 2,
+    "explanation": "Scenariusz „Upiornej panny młodej” stworzyli razem Steven Moffat i Mark Gatiss.",
+    "source": "https://www.pbs.org/about/about-pbs/blogs/news/bbc-worldwide-north-america-and-masterpiece-on-pbs-celebrate-sherlock-the-abominable-bride-in-theaters-for-the-very-first-time-on-january-5-6-2016-in-the-us/",
+    "extra": "https://www.pbs.org/video/masterpiece-sherlock-abominable-bride-modern-victorian/"
+  },
+  {
+    "id": 155,
+    "category": "Ciało człowieka",
+    "question": "Ile par żeber wolnych ma zazwyczaj człowiek?",
+    "answer": 2,
+    "explanation": "Dwie ostatnie pary, jedenasta i dwunasta. Z przodu nie łączą się z mostkiem.",
+    "source": "https://www.lonestar.edu/images/Bones_-_Vertebrae.pdf#page=19",
+    "extra": "https://prod.mycc.clevelandclinic.org/health/body/rib-cage"
+  },
+  {
+    "id": 156,
+    "category": "Ciało człowieka",
+    "question": "Z iloma innymi kośćmi łączy się stawem ludzka kość gnykowa?",
+    "answer": 0,
+    "explanation": "Wisi wśród mięśni i więzadeł szyi. Nie tworzy stawu z żadną inną kością.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6257470/",
+    "extra": "https://www.elsevier.com/resources/anatomy/skeletal-system/axial-skeleton/hyoid-bone/20872"
+  },
+  {
+    "id": 157,
+    "category": "Ciało człowieka",
+    "question": "Ile naczyń krwionośnych przebiega przez środek zdrowej ludzkiej rogówki?",
+    "answer": 0,
+    "explanation": "Rogówka jest przezroczysta i pozbawiona naczyń krwionośnych. Ma za to mnóstwo zakończeń nerwowych.",
+    "source": "https://www.nei.nih.gov/sites/default/files/health-pdfs/factsaboutdryeye.pdf#page=2",
+    "extra": "https://www.blackpoolteachinghospitals.nhs.uk/patients/patient-leaflets/PL171"
+  },
+  {
+    "id": 158,
+    "category": "Ciało człowieka",
+    "question": "Ile prawdziwych fałdów głosowych wprawiasz w drgania, śpiewając zwykłe „aaaa”?",
+    "answer": 2,
+    "explanation": "Prawy i lewy. W krtani jest też para fałdów przedsionkowych, zwanych rzekomymi.",
+    "source": "https://my.clevelandclinic.org/health/body/24456-vocal-cords",
+    "extra": "https://med.uth.edu/orl/2020/01/10/vocal-cord-fold-paralysis/"
+  },
+  {
+    "id": 159,
+    "category": "Popkultura",
+    "question": "Ile nosów nadrukowano na klasycznej uśmiechniętej buzi minifigurki LEGO z 1978 roku?",
+    "answer": 0,
+    "explanation": "Dwie kropki i uśmiech. Na nos projektant nie zużył ani odrobiny farby.",
+    "source": "https://www.lego.com/es-ar/aboutus/news/2019/october/minifigure-40",
+    "extra": "https://www.lego.com/uk-ua/categories/adults-welcome/article/history-of-lego-minifigures"
+  },
+  {
+    "id": 160,
+    "category": "Popkultura",
+    "question": "Ile imion kryje się między Barbarą a Roberts w pełnym imieniu i nazwisku lalki Barbie?",
+    "answer": 1,
+    "explanation": "Barbie to Barbara Millicent Roberts. Między Barbarą a Roberts kryje się tylko Millicent.",
+    "source": "https://www.guinnessworldrecords.com/news/icons/barbie-the-most-popular-doll",
+    "extra": "https://www.history.com/articles/barbie-friends-midge-alan"
+  },
+  {
+    "id": 161,
+    "category": "Popkultura",
+    "question": "Ile bananów wisi na ścianie w jednej instalacji „Comedian” Maurizia Cattelana?",
+    "answer": 1,
+    "explanation": "Jeden banan przyklejony do ściany srebrną taśmą. Owoc można wymieniać.",
+    "source": "https://www.sothebys.com/en/videos/the-banana-that-broke-the-internet-maurizio-cattelans-comedian-heads-to-auction",
+    "extra": "https://www.ngv.vic.gov.au/wp-content/uploads/2023/12/MR_NGV-Triennial-2023_Maurizio-Cattelan.pdf#page=1"
+  },
+  {
+    "id": 162,
+    "category": "Popkultura",
+    "question": "Ile słów wypowiada Gapcio w oryginalnym filmie Disneya o Królewnie Śnieżce z 1937 roku?",
+    "answer": 0,
+    "explanation": "Gapcio, po angielsku Dopey, przez cały film porozumiewa się bez słów.",
+    "source": "https://d23.com/a-to-z/dopey/",
+    "extra": "https://snowwhitemuseum.com/about-the-film/the-cast/dopey/"
+  },
+  {
+    "id": 163,
+    "category": "Anime i manga",
+    "question": "Ile nosów ma Kuririn z „Dragon Balla”, gdy staje do walki z potwornie cuchnącym Bacterianem?",
+    "answer": 0,
+    "explanation": "Goku musi mu przypomnieć, że nie ma nosa. Dopiero wtedy smród przestaje działać.",
+    "source": "https://en.dragon-ball-official.com/news/01_2303.html",
+    "extra": "https://comicbook.com/anime/news/5-things-to-know-about-krillin/"
+  },
+  {
+    "id": 164,
+    "category": "Anime i manga",
+    "question": "Ile ogonów z wcięciem w kształcie serca zobaczysz u pary zwykłych Pikachu, samca i samicy, w grach od IV generacji?",
+    "answer": 1,
+    "explanation": "Taki ogon ma samica. U samca koniec ogona jest prosty.",
+    "source": "https://www.pokemon.co.jp/goods/2021/01/210122_go01.html",
+    "extra": "https://bulbapedia.bulbagarden.net/wiki/Pikachu"
+  },
+  {
+    "id": 165,
+    "category": "Anime i manga",
+    "question": "Nad iloma oczami Zoro z „One Piece” widać pionową bliznę po dwuletnim przeskoku w czasie?",
+    "answer": 1,
+    "explanation": "Blizna przecina okolicę lewego oka. Zoro trzyma je zamknięte.",
+    "source": "https://one-piece.com/greg/o20210421_1225/index.html",
+    "extra": "https://one-piece.com/news/o20171218_6551/index.html"
+  },
+  {
+    "id": 166,
+    "category": "Anime i manga",
+    "question": "Ile oczu podarował Kakashiemu Obito z okazji awansu na jōnina w „Naruto”?",
+    "answer": 1,
+    "explanation": "Jedno. To właśnie w lewym oku Kakashiego znalazł się Sharingan Obito.",
+    "source": "https://naruto-official.com/en/anime/naruto2/list/01_917",
+    "extra": "https://naruto-wiki.com/wiki/side-story-5-gift/"
+  },
+  {
+    "id": 167,
+    "category": "Muzyka i film",
+    "question": "Ilu autorów tekstu widnieje w oscarowym wpisie piosenki „Lose Yourself” z filmu „8 Mila”?",
+    "answer": 1,
+    "explanation": "Tekst przypisano Eminemowi. Przy muzyce widnieją jeszcze Jeff Bass i Luis Resto.",
+    "source": "https://www.oscars.org/oscars/ceremonies/2003/U--Z",
+    "extra": "https://www.oscars.org/oscars/ceremonies/2003/0--9"
+  },
+  {
+    "id": 168,
+    "category": "Muzyka i film",
+    "question": "Ile Oscarów w kategoriach muzycznych zgarnął animowany „Król Lew” na gali w 1995 roku?",
+    "answer": 2,
+    "explanation": "Hans Zimmer wygrał za muzykę, a Elton John i Tim Rice za piosenkę „Can You Feel the Love Tonight”.",
+    "source": "https://www.oscars.org/oscars/ceremonies/1995/F",
+    "extra": "https://disney.go.com/disneyrecords/history/"
+  },
+  {
+    "id": 169,
+    "category": "Muzyka i film",
+    "question": "Ile Oscarów za napisanie „My Heart Will Go On” dostała Céline Dion?",
+    "answer": 0,
+    "explanation": "Dion zaśpiewała utwór. Oscar za piosenkę trafił do kompozytora Jamesa Hornera i autora słów Willa Jenningsa.",
+    "source": "https://www.oscars.org/es/oscars/ceremonies/1998/K--O",
+    "extra": "https://www.oscars.org/oscars/ceremonies/1998/memorable-moments"
+  },
+  {
+    "id": 170,
+    "category": "Muzyka i film",
+    "question": "Ile osób zdobyło Oscara za napisanie bondowskiej piosenki „Skyfall”?",
+    "answer": 2,
+    "explanation": "Adele Adkins i Paul Epworth. Oboje podpisali się pod muzyką i tekstem.",
+    "source": "https://www.oscars.org/ar/oscars/ceremonies/2013/L",
+    "extra": "https://www.theguardian.com/film/2013/feb/25/oscars-2013-adele-best-song-skyfall"
+  },
+  {
+    "id": 171,
+    "category": "Moda",
+    "question": "Ile koni próbuje rozerwać spodnie na słynnej naszywce dżinsów Levi’s?",
+    "answer": 2,
+    "explanation": "Dwa konie ciągną w przeciwnych kierunkach. Ten pokaz wytrzymałości trafił na znak marki w 1886 roku.",
+    "source": "https://www.levistrauss.com/2014/08/04/lsco-logo-named-5th-oldest-in-the-world/",
+    "extra": "https://www.b2bportal.levistrauss.com/_files/ugd/e7354f_5d06f2d326774610928d0e4ca28deaa0.pdf#page=13"
+  },
+  {
+    "id": 172,
+    "category": "Moda",
+    "question": "Ile liter C tworzy spleciony monogram Chanel?",
+    "answer": 2,
+    "explanation": "Dwie. Jedna jest skierowana w prawo, druga w lewo.",
+    "source": "https://ttabvue.uspto.gov/ttabvue/ttabvue-91296866-OPP-1.pdf#page=5",
+    "extra": "https://www.chanel.com/puls-img/1730293768476-downloadthe2023genderpaygapreportinpdfformatukpdf.pdf#page=14"
+  },
+  {
+    "id": 173,
+    "category": "Moda",
+    "question": "Ile krokodyli wyszyto na piersi klasycznej jednobarwnej koszulki polo Lacoste L.12.12?",
+    "answer": 1,
+    "explanation": "Na piersi siedzi jeden zielony krokodyl. Według marki potrzeba na niego 2367 ściegów.",
+    "source": "https://www.lacoste.com/us/lacoste/men/clothing/polos/L1212-51-AFK.html",
+    "extra": "https://www.lacoste.com/us/lacoste/men/clothing/polos/PH5465-51-ADY.html"
+  },
+  {
+    "id": 174,
+    "category": "Moda",
+    "question": "Ile pasków z osobnych kawałków skóry naszyto na bok białych adidasów Stan Smith w klasycznym modelu M20327?",
+    "answer": 0,
+    "explanation": "Trzy paski powstają z rzędów dziurek w cholewce.",
+    "source": "https://www.adidas.com/us/stan-smith-shoes/M20327.html",
+    "extra": "https://en.wikipedia.org/wiki/Adidas_Stan_Smith"
+  },
+  {
+    "id": 175,
+    "category": "Kuchnia",
+    "question": "Ile konserwantów dodaje się do Parmigiano Reggiano poza solą?",
+    "answer": 0,
+    "explanation": "Lista składników kończy się na mleku, soli i podpuszczce.",
+    "source": "https://www.parmigianoreggiano.com/en-US/product-guide-glossary",
+    "extra": "https://www.turismo.mantova.it/en_GB/cosa-mangiare/127/parmigiano-reggiano-dop"
+  },
+  {
+    "id": 176,
+    "category": "Kuchnia",
+    "question": "Ile podłużnych tuneli biegnie przez pojedynczą nitkę włoskiego makaronu bucatini?",
+    "answer": 1,
+    "explanation": "W środku biegnie jeden kanalik. Włoskie „buco” oznacza dziurę.",
+    "source": "https://www.barilla.com/en-gb/products/pasta/collezione/bucatini",
+    "extra": "https://sharethepasta.org/pasta-shapes/bucatini/"
+  },
+  {
+    "id": 177,
+    "category": "Kuchnia",
+    "question": "Ile składników potrzeba do produkcji prawdziwej szynki parmeńskiej, jeśli liczymy także sól?",
+    "answer": 2,
+    "explanation": "Udziec wieprzowy i sól morska. Resztę pracy wykonuje czas.",
+    "source": "https://www.prosciuttodiparma.com/wp-content/uploads/2024/10/0872-EN_Scheda_tecnica_Prosciutto_di_Parma_22_06_2023.pdf#page=1",
+    "extra": "https://www.golfera.us/prosciutto-di-parma/"
+  },
+  {
+    "id": 178,
+    "category": "Kuchnia",
+    "question": "Ile żółtek trafia do amerykańskiego Angel Food Cake w przepisie King Arthur Baking, choć potrzeba do niego około tuzina jaj?",
+    "answer": 0,
+    "explanation": "Do ciasta idą same białka. Żółtka zostają na inną okazję.",
+    "source": "https://www.kingarthurbaking.com/recipes/traditional-angel-food-cake-recipe",
+    "extra": "https://www.kingarthurbaking.com/blog/2017/04/28/cake-mixing-methods"
+  },
+  {
+    "id": 179,
+    "category": "Sztuka",
+    "question": "Ile kompletnych rąk od barku po palce zachowała Wenus z Milo wystawiona w Luwrze?",
+    "answer": 0,
+    "explanation": "Brakuje lewej ręki i dużej części prawej. Obie dłonie zaginęły.",
+    "source": "https://collections.louvre.fr/en/ark%3A/53355/cl010277627",
+    "extra": "https://www.history.com/articles/what-happened-to-the-venus-de-milos-arms"
+  },
+  {
+    "id": 180,
+    "category": "Sztuka",
+    "question": "Na ilu dłoniach podpiera brodę „Myśliciel” Rodina?",
+    "answer": 1,
+    "explanation": "Na prawej. Spróbuj przyjąć tę pozę – prawy łokieć trzeba oprzeć na lewym kolanie.",
+    "source": "https://www.nga.gov/artworks/1005-thinker-le-penseur",
+    "extra": "https://www.clevelandart.org/art/1979.138"
+  },
+  {
+    "id": 181,
+    "category": "Sztuka",
+    "question": "Ile razy van Gogh zranił się w prawe ucho podczas słynnego incydentu w Arles w grudniu 1888 roku?",
+    "answer": 0,
+    "explanation": "Zranił lewe. Autoportret z zabandażowanym uchem pokazuje odbicie lustrzane.",
+    "source": "https://www.vangoghmuseum.nl/en/art-and-stories/vincent-van-gogh-faq/why-did-vincent-van-gogh-cut-off-his-ear",
+    "extra": "https://www.vangoghmuseum.nl/en/art-and-stories/vincent-van-gogh-faq/was-van-gogh-left-or-right-handed"
+  },
+  {
+    "id": 182,
+    "category": "Sztuka",
+    "question": "Ile z dwóch białych odblasków na perle „Dziewczyny z perłą” okazało się przyklejonym odpryskiem farby?",
+    "answer": 1,
+    "explanation": "Jeden. W 1994 roku konserwatorzy ustalili, że mniejszy „odblask” to przemieszczony fragment farby.",
+    "source": "https://www.mauritshuis.nl/en/our-collection/restoration-and-research/closer-to-vermeer-and-the-girl/girl-with-a-blog/vermeer-illuminated",
+    "extra": "https://www.researchgate.net/profile/Klaas-Jan-Van-Den-Berg/publication/298055957_Scientific_examination_of_Vermeer%27s_%27Girl_with_a_Pearl_Earring%27_Dutch_portraiture/links/575d82c508ae414b8e4f4039/Scientific-examination-of-Vermeers-Girl-with-a-Pearl-Earring-Dutch-portraiture.pdf#page=4"
+  },
+  {
+    "id": 183,
+    "category": "Architektura",
+    "question": "Z ilu różnych kul trzeba wyciąć fragmenty powierzchni, żeby odtworzyć geometrię wszystkich betonowych „żagli” dachu opery w Sydney?",
+    "answer": 1,
+    "explanation": "Jørn Utzon znalazł sposób, by kształty wszystkich powłok wyprowadzić z jednej kuli.",
+    "source": "https://www.sydneyoperahouse.com/our-story/the-spherical-solution",
+    "extra": "https://www.sydneyoperahouse.com/sites/default/files/collaborodam_assets/2025%20Teacher%20Resource_Dissecting%20Geometry.pdf#page=9"
+  },
+  {
+    "id": 184,
+    "category": "Architektura",
+    "question": "Ile wież bazyliki Sagrada Família w Barcelonie ukończono za życia Antoniego Gaudíego?",
+    "answer": 1,
+    "explanation": "Architekt zaprojektował osiemnaście. Doczekał ukończenia pierwszej z nich.",
+    "source": "https://sagradafamilia2026.org/en/event/el-despertar-de-la-torre-de-bernabe-acte-dhomenatge-a-antoni-gaudi-2/",
+    "extra": "https://sagradafamilia.org/en/agenda?_com_liferay_calendar_web_portlet_CalendarPortlet_calendarBookingDetail=true&_com_liferay_calendar_web_portlet_CalendarPortlet_calendarBookingId=1608495&_com_liferay_calendar_web_portlet_CalendarPortlet_mvcPath=%2Fdetail_calendar_booking.jsp&colorBooking=dc0526&p_p_id=com_liferay_calendar_web_portlet_CalendarPortlet&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal&timestampStartBooking=1764523800000"
+  },
+  {
+    "id": 185,
+    "category": "Architektura",
+    "question": "Ile wolnych dłoni ma nowojorska Statua Wolności, gdyby ktoś chciał jej wręczyć kwiaty?",
+    "answer": 0,
+    "explanation": "W prawej trzyma pochodnię, w lewej tablicę. Kwiaty trzeba położyć u stóp.",
+    "source": "https://www.statueofliberty.org/wp-content/uploads/2021/12/Tips-Tricks-Guide.pdf#page=1",
+    "extra": "https://home.nps.gov/common/uploads/teachers/lessonplans/Teacher%27s%20Guide%20Grades%201%20and%202%28508%29.pdf#page=6"
+  },
+  {
+    "id": 186,
+    "category": "Architektura",
+    "question": "Ile londyńskich dzwonów w Wieży Elżbiety nosi przydomek Big Ben?",
+    "answer": 1,
+    "explanation": "Tylko największy, wybijający godziny. Pozostałe cztery dzwony wygrywają melodię co kwadrans.",
+    "source": "https://www.parliament.uk/visiting/online-tours/virtualtours/bigben-tour/big-ben-podcast/",
+    "extra": "https://www.visitlondon.com/blog/facts-about-london"
+  },
+  {
+    "id": 187,
+    "category": "Kuchnia polska",
+    "question": "Ile gramów niebieskiego maku przewiduje specyfikacja nadzienia rogala świętomarcińskiego?",
+    "answer": 0,
+    "explanation": "Charakterystyczna masa powstaje z białego maku.",
+    "source": "https://eur-lex.europa.eu/legal-content/PL/ALL/?uri=CELEX%3A32013R0597",
+    "extra": "https://www.gov.pl/web/ijhars/rogal-swietomarcinski--slodycz-zakorzeniona-w-tradycji-poznania"
+  },
+  {
+    "id": 188,
+    "category": "Kuchnia polska",
+    "question": "Ile otworów ma pośrodku prawidłowo uformowany obwarzanek krakowski?",
+    "answer": 1,
+    "explanation": "Wałeczki ciasta splata się i łączy w pierścień. W środku zostaje jeden otwór.",
+    "source": "https://www.gov.pl/web/ijhars/obwarzanek-krakowski-chog--czyli-chrupanie-na-okraglo",
+    "extra": "https://www.gov.pl/web/rolnictwo/obwarzanek-krakowski"
+  },
+  {
+    "id": 189,
+    "category": "Kuchnia polska",
+    "question": "W ile rulonów zwija się razem sześć warstw ciasta na jeden tradycyjny pierekaczewnik?",
+    "answer": 1,
+    "explanation": "Powstaje jeden długi rulon. Następnie skręca się go spiralnie, aż przypomina muszlę ślimaka.",
+    "source": "https://www.gov.pl/attachment/d281c0f7-ca05-43f8-adfb-556fa598a0e3#page=20",
+    "extra": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ%3AC%3A2008%3A269%3A0011%3A0015%3AEN%3APDF#page=2"
+  },
+  {
+    "id": 190,
+    "category": "Kuchnia polska",
+    "question": "Ile jajek potrzeba na tradycyjne andruty kaliskie według receptury z ministerialnego opisu?",
+    "answer": 0,
+    "explanation": "Woda, cukier, mąka pszenna i olej rzepakowy. Na tym lista się kończy.",
+    "source": "https://www.gov.pl/attachment/7a305ac5-842b-4492-aa56-fe747a162218#page=9",
+    "extra": "https://andruty.eu/produkcja-3/"
+  },
+  {
+    "id": 191,
+    "category": "Budownictwo",
+    "question": "Ile połaci spotyka się w kalenicy najprostszego dachu siodłowego?",
+    "answer": 2,
+    "explanation": "To klasyczny dach dwuspadowy. Dwie pochyłe płaszczyzny stykają się u góry.",
+    "source": "https://zpe.gov.pl/a/zlacza-ciesielskie/Dh8oTwFX5",
+    "extra": "https://www.muratorplus.pl/encyklopedia-architektury/dach-dwuspadowy-siodlowy-aa-kAxD-J5kD-Uwp7.html"
+  },
+  {
+    "id": 192,
+    "category": "Budownictwo",
+    "question": "Ile pośrednich spoczników mija się między piętrami na prostych schodach jednobiegowych?",
+    "answer": 0,
+    "explanation": "Stopnie tworzą jeden nieprzerwany bieg. Podest po drodze rozdzieliłby go na dwa.",
+    "source": "https://budujemydom.pl/irbj/wykanczanie-i-urzadzanie/schody-i-balustrady/",
+    "extra": "https://www.drzewna.com/htm/a/cku/materiay-dla-suchaczy/ciesla/Deskowanie-schodow.pdf#page=12"
+  },
+  {
+    "id": 193,
+    "category": "Budownictwo",
+    "question": "Ile osobnych warstw wełny lub styropianu przykleja się do muru w technologii jednowarstwowej ściany zewnętrznej?",
+    "answer": 0,
+    "explanation": "W tej technologii sam mur ma zapewnić nośność i izolacyjność cieplną.",
+    "source": "https://budujemydom.pl/files/fqy/15392-porotherm_dryfix_wytyczne_projektowe.pdf#page=38",
+    "extra": "https://termalica.pl/oferta/sciany-zewnetrzne-jednowarstwowe/"
+  },
+  {
+    "id": 194,
+    "category": "Budownictwo",
+    "question": "Ile odcinków o różnym nachyleniu zobaczysz w przekroju jednej strony klasycznego dachu mansardowego?",
+    "answer": 2,
+    "explanation": "Górny odcinek jest łagodniejszy, dolny bardziej stromy. Dzięki załamaniu na poddaszu jest więcej miejsca.",
+    "source": "https://zpe.gov.pl/a/rodzaje-dachow/DNFOenOWT",
+    "extra": "https://wsjp.pl/haslo/podglad/71162/dach-mansardowy"
+  },
+  {
+    "id": 195,
+    "category": "Codzienność",
+    "question": "Ile punktów kodowych Unicode składa się na jedno emoji polskiej flagi 🇵🇱?",
+    "answer": 2,
+    "explanation": "To para specjalnych znaków odpowiadających literom P i L. Telefon może pokazać je jako jedną flagę.",
+    "source": "https://www.unicode.org/L2/L2024/24197-uts51-26-update-pri496.pdf#page=9",
+    "extra": "https://www.unicode.org/L2/L2015/15145r-add-regional-ind.pdf#page=1"
+  },
+  {
+    "id": 196,
+    "category": "Codzienność",
+    "question": "Ile całych kartek A4 potrzeba, żeby bez zakładek i przycinania przykryć dokładnie jedną kartkę A3?",
+    "answer": 2,
+    "explanation": "Dwa arkusze 210 × 297 mm ułożone obok siebie dają 420 × 297 mm.",
+    "source": "https://www.adobe.com/uk/creativecloud/design/discover/a3-format.html",
+    "extra": "https://www.papersizes.org/sp/a/a3"
+  },
+  {
+    "id": 197,
+    "category": "Codzienność",
+    "question": "Ile z trzynastu cyfr numeru GTIN-13 pod sklepowym kodem kreskowym pełni funkcję cyfry kontrolnej?",
+    "answer": 1,
+    "explanation": "Ostatnią cyfrę oblicza się z dwunastu poprzednich. Służy do wykrywania błędów.",
+    "source": "https://support.gs1.org/support/solutions/articles/43000734400-what-to-consider-when-numbering-a-trade-item-",
+    "extra": "https://ref.gs1.org/standards/genspecs/15.0.0/#page=236"
+  },
+  {
+    "id": 198,
+    "category": "Codzienność",
+    "question": "Z ilu różnych stopów metali zrobiono polską pięciozłotówkę z poznańskim ratuszem z 2015 roku?",
+    "answer": 2,
+    "explanation": "Pierścień jest z miedzioniklu, a złocisty rdzeń z brązalu. To dwa różne stopy.",
+    "source": "https://nbp.pl/wp-content/uploads/2022/11/2015_12___ratusz_poznan_pl.pdf#page=2",
+    "extra": "https://eli.gov.pl/api/acts/MP/2015/1067/text.pdf#page=2"
+  },
+  {
+    "id": 199,
+    "category": "Zwierzęta",
+    "question": "Ile kolan ma pingwin, chociaż chodzi tak, jakby nie miał żadnego?",
+    "answer": 2,
+    "explanation": "Po jednym w każdej nodze. Spora część nogi kryje się pod obrysem tułowia.",
+    "source": "https://seaworld.org/animals/ask-shamu/faq/",
+    "extra": "https://www.discoverwildlife.com/animal-facts/birds/facts-about-penguins"
+  },
+  {
+    "id": 200,
+    "category": "Zwierzęta",
+    "question": "O ile więcej kręgów szyjnych ma typowa żyrafa niż typowy człowiek?",
+    "answer": 0,
+    "explanation": "I człowiek, i żyrafa mają zwykle po siedem. Żyrafa nadrabia długością poszczególnych kręgów.",
+    "source": "https://www.clevelandzoosociety.org/z/2021/03/02/truth-or-tail-giraffe-have-more-neck-bones-than-a-human",
+    "extra": "https://www.nature.com/articles/s41467-025-63606-9"
+  },
+  {
+    "id": 201,
+    "category": "Zwierzęta",
+    "question": "Ile serc ośmiornicy pompuje krew do skrzeli?",
+    "answer": 2,
+    "explanation": "Dwa serca skrzelowe. Trzecie rozprowadza natlenowaną krew po reszcie ciała.",
+    "source": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html",
+    "extra": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives"
+  },
+  {
+    "id": 202,
+    "category": "Zwierzęta",
+    "question": "Ile chwytnych „palców” ma na końcu trąby słoń azjatycki?",
+    "answer": 1,
+    "explanation": "Jeden. Słoń afrykański ma dwa takie wyrostki i może nimi chwytać jak pęsetą.",
+    "source": "https://www.wwf.org.uk/learn/fascinating-facts/elephants",
+    "extra": "https://www.ifaw.org/uk/journal/difference-african-asian-elephants"
+  },
+  {
+    "id": 203,
+    "category": "Przyroda",
+    "question": "Ile rodzimych gatunków roślin kwiatowych rośnie na Antarktydzie?",
+    "answer": 2,
+    "explanation": "To jeden gatunek trawy i jeden gatunek z rodziny goździkowatych. Rosną tam też mchy, ale one nie kwitną.",
+    "source": "https://www.bas.ac.uk/news/antarcticas-tiny-plant-life-gets-a-conservation-boost/",
+    "extra": "https://www.umweltbundesamt.de/en/flora-of-the-antarctic"
+  },
+  {
+    "id": 204,
+    "category": "Przyroda",
+    "question": "Ile razy światło odbija się wewnątrz kropli wody, zanim utworzy słabszy, zewnętrzny łuk podwójnej tęczy?",
+    "answer": 2,
+    "explanation": "Dwa odbicia dają tęczę wtórną. Dlatego kolejność barw jest w niej odwrócona.",
+    "source": "https://courses.physics.ucsd.edu/2011/Fall/physics1c/Lectures/F11Physics1CLec25B.pdf#page=20",
+    "extra": "https://epod.usra.edu/blog/2012/11/multiple-rainbow-orders.html"
+  },
+  {
+    "id": 205,
+    "category": "Przyroda",
+    "question": "Jaką wartość ma parametr Coriolisa dokładnie na równiku?",
+    "answer": 0,
+    "explanation": "Zero. Wzór zawiera sinus szerokości geograficznej, a na równiku ta szerokość wynosi zero stopni.",
+    "source": "https://pordlabs.ucsd.edu/pcessi/theory2017/VallisBook2017.pdf#page=884",
+    "extra": "https://www.weather.gov/media/zhu/ZHU_Training_Page/winds/pressure_winds/pressure_winds2.pdf#page=12"
+  },
+  {
+    "id": 206,
+    "category": "Przyroda",
+    "question": "Ile wielkich erupcji tworzących kaldery w Yellowstone wydarzyło się w ciągu ostatniego miliona lat?",
+    "answer": 1,
+    "explanation": "Ostatnia nastąpiła około 630 tysięcy lat temu. Poprzednia około 1,3 miliona lat temu, więc wypada poza przedział.",
+    "source": "https://home.nps.gov/yell/learn/upload/4_RI_2025_Geology_web.pdf#page=5",
+    "extra": "https://www.usgs.gov/volcanoes/yellowstone/science/pyroclastic-flows-yellowstone"
+  },
+  {
+    "id": 207,
+    "category": "Transport",
+    "question": "Ile silników tłokowych napędza pasażerskiego Boeinga 777 w wersji z napędem GE90?",
+    "answer": 0,
+    "explanation": "Samolot napędzają dwa silniki turbowentylatorowe. Żaden nie jest tłokowy.",
+    "source": "https://www.ge.com/history-ge-aerospace",
+    "extra": "https://www.ge.com/news/reports/tall-order-11-foot-jet-engine-worlds-largest"
+  },
+  {
+    "id": 208,
+    "category": "Transport",
+    "question": "Ile pokładów pasażerskich biegnie przez całą długość kabiny Airbusa A380?",
+    "answer": 2,
+    "explanation": "Górny i dolny. Oba mieszczą pasażerów na całej długości kabiny.",
+    "source": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft",
+    "extra": "https://www.govinfo.gov/content/pkg/FR-2019-05-03/pdf/FR-2019-05-03.pdf#page=35"
+  },
+  {
+    "id": 209,
+    "category": "Transport",
+    "question": "Ile peryskopów zamontowano w samolocie, którym Charles Lindbergh przeleciał samotnie z Nowego Jorku do Paryża?",
+    "answer": 1,
+    "explanation": "Jeden, z lewej strony kabiny. Z fotela pilota nie było bezpośredniego widoku na wprost.",
+    "source": "https://postalmuseum.si.edu/object/nasm_A19280021000",
+    "extra": "https://collections.readingmuseum.org.uk/pdfs/H182.pdf#page=2"
+  },
+  {
+    "id": 210,
+    "category": "Transport",
+    "question": "Ile silników dawało wahadłowcowi NASA ciąg podczas końcowego podejścia do pasa?",
+    "answer": 0,
+    "explanation": "Orbiter lądował lotem ślizgowym. Pilot miał jedną próbę, bez możliwości dodania gazu i odejścia na drugi krąg.",
+    "source": "https://www.nasa.gov/history/sts1/pages/how.html",
+    "extra": "https://www.esa.int/ESA_Multimedia/Images/2006/06/STS-121_Commander_Steven_Lindsey_seated_in_the_cockpit_of_the_Shuttle_Training_Aircraft_STA"
   }
 ]

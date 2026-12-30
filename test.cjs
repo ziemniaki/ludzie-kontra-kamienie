@@ -48,4 +48,8 @@ for(const q of third){
  assert.equal(new URL(q.extra).protocol,'https:')
  assert.notEqual(q.source.split('#')[0],q.extra.split('#')[0])
 }
+const fourth=data.filter(q=>q.id>=311 && q.id<=360)
+assert.deepEqual(fourth.map(q=>q.id),Array.from({length:50},(_,i)=>311+i))
+assert(fourth.every(q=>categories.has(q.category)&&q.question.endsWith("?")))
+for(const n of [0,1,2])assert.equal(data.filter(q=>q.id<=360&&q.answer===n).length,120)
 console.log('OK',data.length,'pytań,',categories.size,'kategorii')

@@ -2681,5 +2681,413 @@
     "explanation": "Bundy znalazł się na niej w 1978 roku. Shipmana osądzono w Anglii.",
     "source": "https://www.fbi.gov/news/stories/serial-killers-part-3-ted-bundys-campaign-of-terror1",
     "extra": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/264137/695.pdf#page=15"
+  },
+  {
+    "id": 311,
+    "category": "Geografia",
+    "question": "Ile stałych rzek (płynących nieprzerwanie przez cały rok) znajduje się na terytorium Arabii Saudyjskiej?",
+    "answer": 0,
+    "explanation": "Arabia Saudyjska nie ma stałych rzek. Po deszczach woda płynie okresowo dolinami zwanymi wadi.",
+    "source": "https://saudipedia.com/en/are-there-rivers-in-saudi-arabia"
+  },
+  {
+    "id": 312,
+    "category": "Geografia",
+    "question": "Ile stanów USA ma granicę lądową z więcej niż jednym obcym państwem?",
+    "answer": 0,
+    "explanation": "Żaden. Stany przygraniczne sąsiadują lądowo wyłącznie z Kanadą albo wyłącznie z Meksykiem.",
+    "source": "https://www.uscis.gov/sites/default/files/document/lesson-plans/Intermediate_US_geography_handouts.pdf#page=3"
+  },
+  {
+    "id": 313,
+    "category": "Geografia",
+    "question": "Ile niepodległych państw jest ze wszystkich stron otoczonych terytorium Włoch?",
+    "answer": 2,
+    "explanation": "Watykan i San Marino. Oba są pełnymi enklawami wewnątrz Włoch.",
+    "source": "https://assets.publishing.service.gov.uk/media/6a5a125f5ca06bf11ccb43c9/Italy_Toponymic_Factfile.pdf#page=1"
+  },
+  {
+    "id": 314,
+    "category": "Geografia",
+    "question": "Ile stanów USA nie graniczy lądowo z żadnym innym stanem USA?",
+    "answer": 2,
+    "explanation": "Hawaje i Alaska. Alaska ma długą granicę lądową, ale wyłącznie z Kanadą.",
+    "source": "https://help.randmcnally.com/images/edu-downloads/TG-Classroom_Atlas.pdf#page=9"
+  },
+  {
+    "id": 315,
+    "category": "Geografia",
+    "question": "Ile niepodległych państw Ameryki Południowej nie ma własnego wybrzeża morskiego?",
+    "answer": 2,
+    "explanation": "Boliwia i Paragwaj. Boliwia straciła wybrzeże Pacyfiku w XIX-wiecznej wojnie z Chile.",
+    "source": "https://www.worldatlas.com/articles/how-many-countries-in-south-america-are-landlocked.html"
+  },
+  {
+    "id": 316,
+    "category": "Nauka",
+    "question": "Ile stopni Celsjusza wynosi różnica między temperaturą −40°C a −40°F?",
+    "answer": 0,
+    "explanation": "Dokładnie zero. Minus czterdzieści to jedyny punkt, w którym skale Celsjusza i Fahrenheita wskazują tę samą liczbę.",
+    "source": "https://dot.state.wy.us/files/live/sites/wydot/files/shared/Highway_Development/Surveys/Survey%20Manual/Appendix%20G%20-%20Units%20of%20Measure.pdf#page=5"
+  },
+  {
+    "id": 317,
+    "category": "Nauka",
+    "question": "Ile parzystych liczb pierwszych istnieje w matematyce?",
+    "answer": 1,
+    "explanation": "Tylko dwójka. Każda większa liczba parzysta dzieli się przez 2, więc odpada.",
+    "source": "https://mathworld.wolfram.com/EvenPrime.html"
+  },
+  {
+    "id": 318,
+    "category": "Nauka",
+    "question": "Ile osobnych stron (powierzchni możliwych do zamalowania bez przekraczania krawędzi) ma wstęga Möbiusa?",
+    "answer": 1,
+    "explanation": "Jedną. Pomalujesz całą wstęgę bez odrywania pędzla i bez przechodzenia przez krawędź.",
+    "source": "https://mathworld.wolfram.com/MoebiusStrip.html"
+  },
+  {
+    "id": 319,
+    "category": "Nauka",
+    "question": "Ile atomów tlenu znajduje się w jednej cząsteczce śmiertelnie trującego czadu (tlenku węgla)?",
+    "answer": 1,
+    "explanation": "Jeden — wzór czadu to CO. Dwa atomy tlenu ma dwutlenek węgla (CO₂).",
+    "source": "https://www.cdc.gov/carbon-monoxide/about/"
+  },
+  {
+    "id": 320,
+    "category": "Nauka",
+    "question": "Ile Nagród Nobla w dziedzinie fizyki zdobył w swojej karierze amerykański fizyk John Bardeen?",
+    "answer": 2,
+    "explanation": "Jako jedyny człowiek w historii dostał dwa Noble z fizyki: w 1956 r. za tranzystor i w 1972 r. za teorię nadprzewodnictwa.",
+    "source": "https://data.nobelprize.org/resource/laureate/66"
+  },
+  {
+    "id": 321,
+    "category": "Sport",
+    "question": "W piłce nożnej podajesz z rzutu rożnego prosto do kolegi za linią obrony rywali. Ile rzutów wolnych za spalonego może odgwizdać sędzia za samo przyjęcie tego podania?",
+    "answer": 0,
+    "explanation": "Przepisy gry w piłkę nożną wykluczają spalonego, gdy piłka trafia do zawodnika bezpośrednio z rzutu rożnego, autu lub rzutu od bramki.",
+    "source": "https://www.theifab.com/laws/latest/offside/"
+  },
+  {
+    "id": 322,
+    "category": "Sport",
+    "question": "Ile razy w XX wieku finał piłkarskich mistrzostw świata mężczyzn wygrała reprezentacja spoza Europy i Ameryki Południowej?",
+    "answer": 0,
+    "explanation": "Ani razu. W XX wieku puchar trafiał wyłącznie do drużyn z tych dwóch kontynentów.",
+    "source": "https://www.fifa.com/en/articles/world-cup-champions-1930-1978-uruguay-italy-germany-brazil-england-argentina",
+    "extra": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-champions-1982-2026-italy-argentina-germany-brazil-france-spain"
+  },
+  {
+    "id": 323,
+    "category": "Sport",
+    "question": "Ile punktów oznacza w tenisie ziemnym słowo „love” wywoływane przez sędziego?",
+    "answer": 0,
+    "explanation": "Zero. Według popularnej hipotezy określenie pochodzi od francuskiego „l’œuf” (jajko), przypominającego kształtem cyfrę zero.",
+    "source": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-scoring-rules.html"
+  },
+  {
+    "id": 324,
+    "category": "Sport",
+    "question": "Ile razy w XX wieku męska reprezentacja Anglii zdobyła tytuł mistrza świata w piłce nożnej?",
+    "answer": 1,
+    "explanation": "Tylko w 1966 roku, gdy była gospodarzem turnieju i pokonała w finale RFN 4:2.",
+    "source": "https://www.fifa.com/en/articles/england-team-profile-history"
+  },
+  {
+    "id": 325,
+    "category": "Sport",
+    "question": "Ile razy z rzędu ten sam siatkarz może odbić piłkę osobnymi ruchami, jeśli nie blokuje i nikt inny nie dotyka piłki?",
+    "answer": 1,
+    "explanation": "Tylko raz. Przy pierwszym odbiciu drużyny piłka może jednak dotknąć kolejno kilku części ciała w ramach jednego ruchu. Tak stanowią przepisy FIVB 9.1.1 i 9.2.3.2.",
+    "source": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf#page=30"
+  },
+  {
+    "id": 326,
+    "category": "Literatura",
+    "question": "Ile liter „e” zawiera francuski tekst powieści „La Disparition” Georges’a Pereca?",
+    "answer": 0,
+    "explanation": "Ani jednej. To najsłynniejszy lipogram w historii literatury — autor świadomie wykluczył najczęstszą literę języka francuskiego.",
+    "source": "https://oulipo.net/Oulipiens/GP"
+  },
+  {
+    "id": 327,
+    "category": "Literatura",
+    "question": "Ile Literackich Nagród Nobla otrzymał w swoim życiu Lew Tołstoj?",
+    "answer": 0,
+    "explanation": "Choć nominowano go wielokrotnie w pierwszych latach istnienia nagrody, Akademia Szwedzka nigdy go nie uhonorowała.",
+    "source": "https://dzieje.pl/kultura-i-sztuka/wielcy-pominieci-czyli-pisarze-bez-nobla"
+  },
+  {
+    "id": 328,
+    "category": "Literatura",
+    "question": "Ile ukończonych powieści opublikował w swojej karierze Oscar Wilde?",
+    "answer": 1,
+    "explanation": "Tylko „Portret Doriana Graya”. Wilde pisał też m.in. sztuki teatralne, wiersze, baśnie i eseje.",
+    "source": "https://www.lboro.ac.uk/subjects/english/undergraduate/study-guides/the-picture-of-dorian-gray/"
+  },
+  {
+    "id": 329,
+    "category": "Literatura",
+    "question": "Ile powieści opublikował za swojego życia J.D. Salinger?",
+    "answer": 1,
+    "explanation": "Wyłącznie „Buszującego w zbożu” z 1951 roku. Pozostałe wydane przez niego książki to zbiory opowiadań i nowel.",
+    "source": "https://www.penguin.co.uk/authors/10691/j-d-salinger"
+  },
+  {
+    "id": 330,
+    "category": "Literatura",
+    "question": "Z ilu części składa się „Don Kichot” Miguela de Cervantesa?",
+    "answer": 2,
+    "explanation": "Pierwsza część ukazała się w 1605 roku, a druga dopiero dziesięć lat później — w 1615 roku.",
+    "source": "https://cervantes.bne.es/ficheros/exposicion/ESTUDIOS/02_Un_hombre_llamado_Miguel_de_Cervantes.pdf#page=48"
+  },
+  {
+    "id": 331,
+    "category": "Biologia",
+    "question": "Ile żołądków (w sensie narządu trawiennego wydzielającego kwas) posiada dziobak?",
+    "answer": 0,
+    "explanation": "Ani jednego w tym znaczeniu. U dziobaka w toku ewolucji zanikła zdolność wydzielania kwasu żołądkowego.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2441467/"
+  },
+  {
+    "id": 332,
+    "category": "Biologia",
+    "question": "Ile chromosomów płciowych Y znajduje się w prawidłowej ludzkiej komórce jajowej?",
+    "answer": 0,
+    "explanation": "Komórka jajowa przenosi wyłącznie chromosom X. O tym, czy powstanie para XX czy XY, decyduje plemnik.",
+    "source": "https://www.genome.gov/about-genomics/fact-sheets/X-Chromosome-facts"
+  },
+  {
+    "id": 333,
+    "category": "Biologia",
+    "question": "Ile żyjących współcześnie gatunków należy do rodzaju Homo (człowiek)?",
+    "answer": 1,
+    "explanation": "Wyłącznie Homo sapiens. Neandertalczycy czy denisowianie wymarli dziesiątki tysięcy lat temu.",
+    "source": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens"
+  },
+  {
+    "id": 334,
+    "category": "Biologia",
+    "question": "Ile par skrzydeł ma dorosła pszczoła miodna?",
+    "answer": 2,
+    "explanation": "Dwie pary, czyli łącznie cztery błoniaste skrzydła — w trakcie lotu potrafi je ze sobą spinać małymi haczykami.",
+    "source": "https://www.uaex.uada.edu/farm-ranch/special-programs/beekeeping/about-honey-bees.aspx"
+  },
+  {
+    "id": 335,
+    "category": "Biologia",
+    "question": "Z ilu skorupek (połówek) składa się muszla małża, na przykład ostrygi lub omułka?",
+    "answer": 2,
+    "explanation": "Z dwóch, połączonych więzadłem i mięśniami zwieraczami. Stąd łacińska nazwa gromady: Bivalvia.",
+    "source": "https://australian.museum/learn/animals/molluscs/clams-mussels-pipis-and-oysters-class-bivalvia/"
+  },
+  {
+    "id": 336,
+    "category": "Ciało człowieka",
+    "question": "Ile brzuśców mięśni poruszających palcami dłoni mieści się w samych palcach?",
+    "answer": 0,
+    "explanation": "Żaden. Palcami poruszają ścięgna ciągnięte przez mięśnie położone w śródręczu i przedramieniu.",
+    "source": "https://www.scienceabc.com/humans/hand-fingers-no-muscles-phalanges-bones-tendons"
+  },
+  {
+    "id": 337,
+    "category": "Ciało człowieka",
+    "question": "Ile kości tworzy szkielet ludzkiego uda (odcinek nogi między biodrem a kolanem)?",
+    "answer": 1,
+    "explanation": "Wyłącznie kość udowa — najdłuższa i najcięższa kość w ludzkim ciele. Dwie kości pojawiają się dopiero niżej, w podudziu.",
+    "source": "https://my.clevelandclinic.org/health/body/22503-femur"
+  },
+  {
+    "id": 338,
+    "category": "Ciało człowieka",
+    "question": "Ile ruchomych kości ma czaszka dorosłego człowieka (nie licząc drobnych kosteczek słuchowych w uchu)?",
+    "answer": 1,
+    "explanation": "Wyłącznie żuchwa. Pozostałe kości czaszki łączą się ze sobą nieruchomymi szwami.",
+    "source": "https://openstax.org/books/anatomy-and-physiology/pages/7-2-the-skull"
+  },
+  {
+    "id": 339,
+    "category": "Ciało człowieka",
+    "question": "Ile z czterech głównych grup krwi w układzie AB0 nie ma na powierzchni krwinek ani antygenu A, ani antygenu B?",
+    "answer": 1,
+    "explanation": "Tylko grupa 0. Krwinki grupy AB mają z kolei oba antygeny.",
+    "source": "https://www.redcrossblood.org/donate-blood/blood-types.html"
+  },
+  {
+    "id": 340,
+    "category": "Anime i manga",
+    "question": "Ile razy Naruto Uzumaki zdał egzamin na chūnina w pierwszej części oryginalnej serii „Naruto” (przed „Shippūden”)?",
+    "answer": 0,
+    "explanation": "Egzamin przerwano, a jedynym awansowanym uczestnikiem został Shikamaru. Naruto został Hokage, nigdy nie zdając egzaminu na chūnina.",
+    "source": "https://naruto-official.com/en/news/01_1910",
+    "extra": "https://en.wikipedia.org/wiki/Shikamaru_Nara"
+  },
+  {
+    "id": 341,
+    "category": "Anime i manga",
+    "question": "Ile konkursowych Oscarów za najlepszy pełnometrażowy film animowany zdobyły filmy wyreżyserowane przez Hayao Miyazakiego do końca 2025 roku?",
+    "answer": 2,
+    "explanation": "Wygrały „Spirited Away: W krainie bogów” oraz „Chłopiec i czapla”. W 2014 r. Miyazaki dostał ponadto Oscara honorowego.",
+    "source": "https://www.oscars.org/oscars/ceremonies/2024",
+    "extra": "https://www.oscars.org/oscars/ceremonies/2003"
+  },
+  {
+    "id": 342,
+    "category": "Anime i manga",
+    "question": "Ile naturalnych kończyn stracił Edward Elric w „Fullmetal Alchemist” w wyniku zakazanej alchemii?",
+    "answer": 2,
+    "explanation": "Lewą nogę podczas próby wskrzeszenia matki i prawą rękę za przywiązanie duszy brata do zbroi.",
+    "source": "https://fullmetalalchemistusa.com/character/"
+  },
+  {
+    "id": 343,
+    "category": "Anime i manga",
+    "question": "Ile sióstr jest głównymi bohaterkami filmu „Mój sąsiad Totoro” Hayao Miyazakiego?",
+    "answer": 2,
+    "explanation": "Starsza Satsuki i młodsza Mei, które przeprowadzają się z tatą na wieś.",
+    "source": "https://gkids.com/films/my-neighbor-totoro/"
+  },
+  {
+    "id": 344,
+    "category": "Seriale",
+    "question": "Ile statuetek Primetime Emmy zdobył łącznie przez wszystkie pięć sezonów serial „The Wire” („Prawo ulicy”)?",
+    "answer": 0,
+    "explanation": "Mimo statusu jednego z najlepszych seriali w historii, dostał tylko dwie nominacje za scenariusz i nie wygrał ani jednej statuetki.",
+    "source": "https://www.televisionacademy.com/shows/wire"
+  },
+  {
+    "id": 345,
+    "category": "Seriale",
+    "question": "Ile odcinków serialu „Alternatywy 4” Stanisława Barei wyemitowano w polskiej telewizji w 1983 roku?",
+    "answer": 0,
+    "explanation": "Cenzura wstrzymała emisję na trzy lata — serial trafił na ekrany dopiero jesienią 1986 roku.",
+    "source": "https://polonia.tvp.pl/kartka-z-kalendarza/40-lat-od-premiery-alternatywy-4-jak-bareja-obnazyl-prl%2C95664605"
+  },
+  {
+    "id": 346,
+    "category": "Seriale",
+    "question": "Ile osób z głównej szóstki bohaterów sitcomu „Przyjaciele” (Friends) nie wzięło ślubu ani razu przez wszystkie dziesięć sezonów?",
+    "answer": 1,
+    "explanation": "Tylko Joey Tribbiani. Ross, Rachel, Monica, Chandler i Phoebe stawali na ślubnym kobiercu przynajmniej raz.",
+    "source": "https://www.funtrivia.com/trivia-quiz/Television/All-About-Friends-350208.html",
+    "extra": "https://www.youtube.com/watch?v=N0N_p05lo1c"
+  },
+  {
+    "id": 347,
+    "category": "Muzyka i film",
+    "question": "Ile statuetek Oscara zdobył Ennio Morricone w XX wieku?",
+    "answer": 0,
+    "explanation": "Mimo pięciu nominacji w XX wieku, honorowego Oscara dostał dopiero w 2007 r., a konkursowego w 2016 r. za „Nienawistną ósemkę”.",
+    "source": "https://www.oscars.org/oscars/ceremonies/2016",
+    "extra": "https://filmitalia.org/en/release/39409/"
+  },
+  {
+    "id": 348,
+    "category": "Muzyka i film",
+    "question": "Ile konkursowych Oscarów za najlepszą piosenkę oryginalną zdobył Bob Dylan?",
+    "answer": 1,
+    "explanation": "Wygrał w 2001 roku za utwór „Things Have Changed” z filmu „Cudowni chłopcy”.",
+    "source": "https://www.oscars.org/oscars/ceremonies/2001",
+    "extra": "https://digital.abcaudio.com/news/day-march-25-2001-bob-dylan-wins-academy-award"
+  },
+  {
+    "id": 349,
+    "category": "Muzyka i film",
+    "question": "Ile konkursowych Oscarów zdobył w swojej karierze polski kompozytor muzyki filmowej Jan A.P. Kaczmarek?",
+    "answer": 1,
+    "explanation": "Statuetkę przyniosła mu w 2005 roku muzyka do filmu „Marzyciel” (Finding Neverland).",
+    "source": "https://www.oscars.org/oscars/ceremonies/2005",
+    "extra": "https://apnews.com/article/4e7de49e1fc35641c65ad6233dffeaef"
+  },
+  {
+    "id": 350,
+    "category": "Astronomia",
+    "question": "Ile sond kosmicznych przeleciało w bezpośrednim pobliżu planety Neptun do końca 2025 roku?",
+    "answer": 1,
+    "explanation": "Wyłącznie Voyager 2 w sierpniu 1989 roku. Żadna inna sonda nie odwiedziła jeszcze tej planety.",
+    "source": "https://science.nasa.gov/neptune/"
+  },
+  {
+    "id": 351,
+    "category": "Astronomia",
+    "question": "Ile planet Układu Słonecznego obraca się wokół własnej osi ruchem wstecznym (w kierunku przeciwnym niż Ziemia)?",
+    "answer": 2,
+    "explanation": "Wenus oraz Uran. W rezultacie na Wenus Słońce wschodzi na zachodzie, a zachodzi na wschodzie.",
+    "source": "https://science.nasa.gov/uranus/facts/"
+  },
+  {
+    "id": 352,
+    "category": "Astronomia",
+    "question": "Ile planet Układu Słonecznego krąży bliżej Słońca niż Ziemia?",
+    "answer": 2,
+    "explanation": "Merkury i Wenus. Astronomowie nazywają je planetami dolnymi.",
+    "source": "https://science.nasa.gov/solar-system/planets/"
+  },
+  {
+    "id": 353,
+    "category": "Kuchnia",
+    "question": "Z ilu gatunków roślin powstają prawdziwe herbaty biała, zielona, oolong i czarna?",
+    "answer": 1,
+    "explanation": "Wszystkie pochodzą z jednego gatunku — krzewu herbacianego Camellia sinensis. Różnią się sposobem obróbki i utleniania liści.",
+    "source": "https://teausa.org/teausa/images/Tea_Association_Fact_Sheet_2024.pdf#page=3"
+  },
+  {
+    "id": 354,
+    "category": "Kuchnia",
+    "question": "Ile nowych smaków podstawowych opisał japoński chemik Kikunae Ikeda w 1908 roku, badając bulion z wodorostów kombu?",
+    "answer": 1,
+    "explanation": "Jeden — umami. Ikeda powiązał ten smak z glutaminianem. Metodę produkcji przyprawy opatentował już w 1908 roku.",
+    "source": "https://www.umamiinfo.com/pdf/download/UMAMI_24p_A5_En_231005-2.pdf#page=7",
+    "extra": "https://www.ajinomoto.com/aboutus/history/ajinomoto-group-history"
+  },
+  {
+    "id": 355,
+    "category": "Kuchnia",
+    "question": "Ile razy piecze się w piekarniku klasyczne włoskie ciasteczka biscotti (cantuccini)?",
+    "answer": 2,
+    "explanation": "Dwa razy — najpierw w całości jako bochenek, a po pokrojeniu na kromki ponownie, aż staną się chrupiące. Sama nazwa „biscotti” znaczy „dwukrotnie pieczone”.",
+    "source": "https://www.finedininglovers.com/explore/articles/cantucci-italian-almond-cookies-what-are-they"
+  },
+  {
+    "id": 356,
+    "category": "Historia",
+    "question": "Ile bomb atomowych zrzucono w działaniach bojowych w całej historii wojen w XX wieku?",
+    "answer": 2,
+    "explanation": "Dwie — 6 sierpnia 1945 r. na Hiroszimę i trzy dni później na Nagasaki.",
+    "source": "https://www.un.org/en/observances/disarmament-week/background"
+  },
+  {
+    "id": 357,
+    "category": "Historia",
+    "question": "Ile spośród sześciu żon angielskiego króla Henryka VIII zostało ściętych z jego rozkazu?",
+    "answer": 2,
+    "explanation": "Anna Boleyn (1536) oraz Katarzyna Howard (1542). Pozostałe dwie rozstały się z nim po unieważnieniu małżeństwa, jedna zmarła po porodzie, a ostatnia go przeżyła.",
+    "source": "https://www.hrp.org.uk/hampton-court-palace/history-and-stories/henry-viii-s-wives-six-queens-six-women/"
+  },
+  {
+    "id": 358,
+    "category": "Historia",
+    "question": "Ile razy Napoleon Bonaparte abdykował jako cesarz Francuzów?",
+    "answer": 2,
+    "explanation": "Najpierw w kwietniu 1814 r. przed zesłaniem na Elbę, a drugi raz w czerwcu 1815 r. po klęsce pod Waterloo.",
+    "source": "https://www.napoleon.org/en/young-historians/napodoc/chrono-consulat-1er-empire/"
+  },
+  {
+    "id": 359,
+    "category": "Codzienność",
+    "question": "Ile razy w roku 2100 wypadnie w kalendarzu gregoriańskim data 29 lutego?",
+    "answer": 0,
+    "explanation": "Rok 2100 nie będzie przestępny. Lata pełnych stuleci są przestępne tylko wtedy, gdy dzielą się przez 400 — tak jak 2000, ale nie 1900 ani 2100.",
+    "source": "https://aa.usno.navy.mil/faq/leap_years"
+  },
+  {
+    "id": 360,
+    "category": "Codzienność",
+    "question": "Ile świąt wymienionych w polskiej ustawie o dniach wolnych od pracy w tekście jednolitym z 2025 roku przypada we wrześniu?",
+    "answer": 0,
+    "explanation": "Ani jednego. Najbliższe święta ustawowe to 15 sierpnia i dopiero 1 listopada.",
+    "source": "https://eli.gov.pl/api/acts/DU/2025/296/text/T/D20250296L.pdf#page=2"
   }
 ]

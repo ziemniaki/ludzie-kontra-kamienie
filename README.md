@@ -8,7 +8,9 @@ Gra działa jako statyczna strona. Lokalnie uruchom `python3 -m http.server 8000
 
 ## Talia
 
-Gra ma 310 kart w 25 kategoriach. W serii 211–310 są 33 zera, 33 jedynki i 34 dwójki. Tematy to Wenecja, Peggy Guggenheim, Frank Zappa, beton, polskie przepisy, teorie spiskowe, Batman i sprawy kryminalne. Karty prawne odnoszą się do tekstów podlinkowanych przy odpowiedziach. W całej talii są 103 zera, 103 jedynki i 104 dwójki.
+Gra ma 360 kart w 25 kategoriach, po 120 na każdą odpowiedź. Karty 311–360 pochodzą z nadesłanej paczki. Zawierają 17 zer, 17 jedynek i 16 dwójek.
+
+ W serii 211–310 są 33 zera, 33 jedynki i 34 dwójki. Tematy to Wenecja, Peggy Guggenheim, Frank Zappa, beton, polskie przepisy, teorie spiskowe, Batman i sprawy kryminalne. Karty prawne odnoszą się do tekstów podlinkowanych przy odpowiedziach.
 
 Pierwsze 210 kart zawiera po 70 odpowiedzi każdego rodzaju. W serii 111–210 są po cztery nowe karty na kategorię. Poprawne odpowiedzi w tej serii to 36 zer, 33 jedynki i 31 dwójek. Każda nowa karta ma dwa odnośniki. Czasem są to dwie publikacje tej samej instytucji lub dodatkowy kontekst dla wyjaśnienia. Nie należy traktować ich jako dwóch niezależnych ekspertyz.
 

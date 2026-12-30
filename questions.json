@@ -3089,5 +3089,405 @@
     "answer": 0,
     "explanation": "Ani jednego. Najbliższe święta ustawowe to 15 sierpnia i dopiero 1 listopada.",
     "source": "https://eli.gov.pl/api/acts/DU/2025/296/text/T/D20250296L.pdf#page=2"
+  },
+  {
+    "id": 361,
+    "category": "Biologia",
+    "question": "Ile razy owad musi w krótkim odstępie (ok. 20 sekund) dotknąć włosków czuciowych wewnątrz liścia muchołówki amerykańskiej, żeby pułapka się zatrzasnęła?",
+    "answer": 2,
+    "explanation": "Roślina potrafi „liczyć” do dwóch. Pojedyncze dotknięcie ignoruje, żeby nie marnować energii na spadające krople deszczu.",
+    "source": "https://huntington.org/sites/default/files/volunteer-academy/cc2flytrapbkgrnd.pdf#page=1"
+  },
+  {
+    "id": 362,
+    "category": "Moda",
+    "question": "Ilu kopyt szewskich zwykle używano do wykonania pary butów według muzeum szwedzkiego okrętu „Vasa”?",
+    "answer": 1,
+    "explanation": "Oba buty w parze były identyczne i symetryczne — dopiero z czasem układały się do lewej lub prawej stopy.",
+    "source": "https://www.vasamuseet.se/en/explore/collections/find-in-focus/shoe-lasts"
+  },
+  {
+    "id": 363,
+    "category": "Sport",
+    "question": "Ilu uczestników maratonu olimpijskiego w St. Louis w 1904 roku zdyskwalifikowano za przejechanie części trasy samochodem?",
+    "answer": 1,
+    "explanation": "Fred Lorz pokonał samochodem około 18 kilometrów. Po awarii auta wrócił na trasę i pierwszy przekroczył metę.",
+    "source": "https://artsandculture.google.com/story/frederick-lorz-the-olympic-museum/sgUxAm5ib1H85A?hl=en"
+  },
+  {
+    "id": 364,
+    "category": "Architektura",
+    "question": "Ile londyńskich mostów dostarczyło kamiennej okładziny do budowy mostu w Lake Havasu City w Arizonie?",
+    "answer": 1,
+    "explanation": "Kamienie z dawnego London Bridge przewieziono przez Atlantyk. W Arizonie obłożono nimi nową konstrukcję.",
+    "source": "https://www.golakehavasu.com/london-bridge/faq/"
+  },
+  {
+    "id": 365,
+    "category": "Przyroda",
+    "question": "Ile genetycznie odrębnych osobników stanowi ponad 40 tysięcy pni osiki tworzących Pando w stanie Utah?",
+    "answer": 1,
+    "explanation": "Cały 43-hektarowy las jest jednym klonalnym organizmem i należy do najcięższych żywych istot na Ziemi.",
+    "source": "https://science.nasa.gov/earth/earth-observatory/saving-a-forest-of-one-151022/"
+  },
+  {
+    "id": 366,
+    "category": "Popkultura",
+    "question": "Ile par spodni nosi na sobie Kaczor Donald w swoim klasycznym marynarskim stroju?",
+    "answer": 0,
+    "explanation": "Chodzi bez spodni, co nie przeszkadza mu po wyjściu spod prysznica skromnie owijać się w pasie ręcznikiem.",
+    "source": "https://en.wikipedia.org/wiki/Donald_Duck"
+  },
+  {
+    "id": 367,
+    "category": "Codzienność",
+    "question": "Ile świnek morskich można zgodnie ze szwajcarskimi przepisami trzymać na stałe bez towarzystwa własnego gatunku?",
+    "answer": 0,
+    "explanation": "Szwajcarskie prawo uznaje świnki morskie za zwierzęta społeczne i zakazuje trzymania jednego osobnika. Gdy jedna umrze, można nawet „wypożyczyć” towarzyszkę.",
+    "source": "https://www.blv.admin.ch/de/nager"
+  },
+  {
+    "id": 368,
+    "category": "Film",
+    "question": "W ilu kategoriach Sandra Bullock dostała Złotą Malinę za „Wszystko o Stevenie” dzień przed zdobyciem Oscara?",
+    "answer": 2,
+    "explanation": "Wygrała jako najgorsza aktorka i najgorszy duet ekranowy. Przyszła na galę osobiście i przywiozła jurorom wózek z płytami DVD tego filmu.",
+    "source": "https://www.abc.net.au/news/2010-03-07/sandra-bullock-crowned-worst-actress/353368"
+  },
+  {
+    "id": 369,
+    "category": "Nauka",
+    "question": "Ilu z dwóch noblistów nagrodzonych w 2010 roku za grafen miało już na koncie Ig Nobla za lewitację żaby?",
+    "answer": 1,
+    "explanation": "Andre Geim dostał Ig Nobla w 2000 roku. Dziesięć lat później podzielił się Noblem z Konstantinem Nowosiołowem.",
+    "source": "https://www.guinnessworldrecords.com/world-records/first-individual-to-win-both-a-nobel-and-ig-nobel-prize"
+  },
+  {
+    "id": 370,
+    "category": "Muzyka",
+    "question": "Ile dźwięków ma zagrać na instrumencie wykonawca utworu „4′33″” Johna Cage’a?",
+    "answer": 0,
+    "explanation": "Wykonawca milczy przez wszystkie trzy części. Słuchacze słyszą za to odgłosy otoczenia.",
+    "source": "https://www.moma.org/collection/works/163616?page=1"
+  },
+  {
+    "id": 371,
+    "category": "Sztuka",
+    "question": "Ile żywych mrówkojadów olbrzymich wyprowadzał na smyczy Salvador Dalí na słynnym zdjęciu z paryskiej ulicy w 1969 roku?",
+    "answer": 1,
+    "explanation": "Artysta wyszedł ze stacji metra z jednym mrówkojadem na smyczy, jak na zwykły spacer z psem.",
+    "source": "https://imgur.com/salvador-dali-taking-his-anteaters-walk-paris-1969-HTVYKWW"
+  },
+  {
+    "id": 372,
+    "category": "Muzyka i film",
+    "question": "Ile liczb wyższych od 10 ma skala głośności na wzmacniaczu gitarowym Nigela Tufnela w kultowej komedii „Oto Spinal Tap”?",
+    "answer": 1,
+    "explanation": "Wzmacniacze idą aż do jedenastki — bo, jak tłumaczy gitarzysta, „jedenastka jest o jeden głośniejsza”.",
+    "source": "https://www.radiodesigngroup.com/blog/rf-in-film-this-is-spinal-tap-and-a-tribute-in-technology"
+  },
+  {
+    "id": 373,
+    "category": "Historia",
+    "question": "Ile pełnych godzin trwała wojna angielsko-zanzibarska z 1896 roku, uznawana za najkrótszą wojnę w historii?",
+    "answer": 0,
+    "explanation": "Zakończyła się po około 38–45 minutach ostrzału pałacu sułtana. Nawet jedna pełna godzina nie zdążyła minąć.",
+    "source": "https://www.guinnessworldrecords.com/world-records/65353-shortest-war"
+  },
+  {
+    "id": 374,
+    "category": "Muzyka",
+    "question": "Ile osobnych spiralnych rowków dźwiękowych znajduje się łącznie na całej standardowej dwustronnej płycie winylowej LP?",
+    "answer": 2,
+    "explanation": "Po jednym długim, nieprzerwanym rowku na każdą stronę. Przerwy między piosenkami to tylko szerszy odstęp tego samego rowka.",
+    "source": "https://public.websites.umich.edu/~mejn/tsom/chapters/chapter7.pdf#page=44"
+  },
+  {
+    "id": 375,
+    "category": "Muzyka",
+    "question": "Ile różnych słów zawiera cały tekst słynnego rock’n’rollowego przeboju „Tequila” zespołu The Champs z 1958 roku?",
+    "answer": 1,
+    "explanation": "Wyłącznie słowo „Tequila”, wypowiedziane trzy razy w przerwach między partiami saksofonu.",
+    "source": "https://www.karafun.com/pl-pl/karaoke/the-champs/tequila/"
+  },
+  {
+    "id": 376,
+    "category": "Geografia",
+    "question": "Ile państw członkowskich ONZ rości sobie prawa do pustynnego terytorium Bir Tawil leżącego między Egiptem a Sudanem?",
+    "answer": 0,
+    "explanation": "Żadne — to prawdziwa ziemia niczyja. Oba sąsiednie kraje wolą bogatszy trójkąt Halajb, a graniczne mapy wykluczają posiadanie obu terenów naraz.",
+    "source": "https://en.wikipedia.org/wiki/Bir_Tawil"
+  },
+  {
+    "id": 377,
+    "category": "Astronomia",
+    "question": "Ile żywych psów poleciało razem na pokładzie statku Sputnik 5 w 1960 roku, stając się pierwszymi psami, które bezpiecznie wróciły z orbity?",
+    "answer": 2,
+    "explanation": "Biełka i Striełka. Jeden ze szczeniaków Striełki trafił później w dyplomatycznym prezencie od Chruszczowa do rodziny prezydenta Kennedy’ego.",
+    "source": "https://www.smithsonianmag.com/air-space-magazine/belka-and-strelka-soviet-space-celebrities-180956299/"
+  },
+  {
+    "id": 378,
+    "category": "Muzyka",
+    "question": "Ile pełnych sekund trwa utwór „You Suffer” zespołu Napalm Death, wpisany do Księgi rekordów Guinnessa jako najkrótsza piosenka świata?",
+    "answer": 1,
+    "explanation": "Nagranie trwa około 1,3 sekundy. Do dwóch pełnych sekund zabrakło zespołowi prawie całej wieczności.",
+    "source": "https://www.loudersound.com/music/tracks-singles/napalm-death-story-behind-the-song-you-suffer"
+  },
+  {
+    "id": 379,
+    "category": "Anime i manga",
+    "question": "Ile razy Ash Ketchum skończył 11 lat przez całe 25 lat swojej głównej przygody w anime „Pokémon” (1997–2023)?",
+    "answer": 0,
+    "explanation": "Ani razu. Mimo podróży przez osiem regionów i niezliczonych przygód pozostał wiecznym dziesięciolatkiem.",
+    "source": "https://bulbapedia.bulbagarden.net/wiki/Age"
+  },
+  {
+    "id": 380,
+    "category": "Film",
+    "question": "Ile razy w dialogach całego pierwszego filmu „Ojciec chrzestny” (1972) pada słowo „mafia”?",
+    "answer": 0,
+    "explanation": "Ani razu. Po protestach Ligi Praw Obywatelskich Włoskich Amerykanów producent wykreślił to słowo ze scenariusza.",
+    "source": "https://freshairarchive.org/segments/godfather-author-late-mario-puzo"
+  },
+  {
+    "id": 381,
+    "category": "Gry",
+    "question": "Ile punktów obrażeń (HP) zadaje przeciwnikowi słynny ruch „Splash” (Plusk) Magikarpa w głównych grach z serii Pokémon?",
+    "answer": 0,
+    "explanation": "Zawsze zero — na ekranie pojawia się kultowy komunikat: „Ale nic się nie stało!”.",
+    "source": "https://bulbapedia.bulbagarden.net/wiki/Splash"
+  },
+  {
+    "id": 382,
+    "category": "Anime i manga",
+    "question": "Ile razy w oryginalnej mandze „Dragon Ball” Akiry Toriyamy zginął (umarł) Yamcha?",
+    "answer": 2,
+    "explanation": "Najpierw w kultowym wybuchu Saibaimana, a później, gdy Super Buu zamienił wszystkich w pałacu Kamiego w czekoladę i zjadł.",
+    "source": "https://dragonballdeath.com/en/characters/yamcha"
+  },
+  {
+    "id": 383,
+    "category": "Seriale",
+    "question": "Ile razy w dialogach całego serialu „Columbo” (1968–2003) pada z ust którejkolwiek postaci imię porucznika Columbo?",
+    "answer": 0,
+    "explanation": "Przez 69 odcinków nikt ani razu nie wymawia jego imienia. Dla widzów na zawsze pozostał po prostu porucznikiem Columbo.",
+    "source": "https://www.imdb.com/title/tt1466074/faq/"
+  },
+  {
+    "id": 384,
+    "category": "Architektura",
+    "question": "Ile warszawskich kościołów przesunięto w całości o 21 metrów w nocy z 30 listopada na 1 grudnia 1962 roku?",
+    "answer": 1,
+    "explanation": "W jedną noc z 30 listopada na 1 grudnia 1962 roku blisko 7000-tonową świątynię przesunięto w całości o 21 metrów do tyłu.",
+    "source": "https://polonia.tvp.pl/kartka-z-kalendarza/30-listopada-1962-roku-przesunieto-kosciol-narodzenia-nmp-w-warszawie%2C96787847"
+  },
+  {
+    "id": 385,
+    "category": "Zwierzęta",
+    "question": "Ile prąci (tzw. półprąci, hemipenisów) ma samiec węża, na przykład pytona albo zaskrońca?",
+    "answer": 2,
+    "explanation": "Samce węży i jaszczurek mają parę narządów kopulacyjnych, z których podczas godów korzystają naprzemiennie.",
+    "source": "https://cumuseum-archive.colorado.edu/Research/Objects/nov09_hemipenes.html"
+  },
+  {
+    "id": 386,
+    "category": "Kuchnia",
+    "question": "Larwy ilu gatunków muchówek odpowiadają za charakterystyczne dojrzewanie tradycyjnego sardyńskiego sera casu marzu według klasycznego opisu tego sera?",
+    "answer": 1,
+    "explanation": "Larwy muchówki serowej Piophila casei rozkładają tłuszcze w serze i potrafią skakać na kilkanaście centymetrów.",
+    "source": "https://www.europarl.europa.eu/doceo/document/PETI-CM-758761_EN.pdf#page=1"
+  },
+  {
+    "id": 387,
+    "category": "Literatura",
+    "question": "Ile psów odpowiadało za zniszczenie części rękopisu „Myszy i ludzi” Johna Steinbecka w 1936 roku?",
+    "answer": 1,
+    "explanation": "Seter Toby pogryzł sporą część rękopisu. Steinbeck żartował, że pies mógł się wykazać zmysłem krytycznym.",
+    "source": "https://www.mentalfloss.com/literature/authors/john-steinbeck-author-facts"
+  },
+  {
+    "id": 388,
+    "category": "Seriale",
+    "question": "Ile aktorek grało na zmianę rolę malutkiej Michelle Tanner w sitcomie „Pełna chata” (Full House)?",
+    "answer": 2,
+    "explanation": "Bliźniaczki Mary-Kate i Ashley Olsen zmieniały się przed kamerą, żeby obejść surowe limity godzin pracy dla niemowląt na planie.",
+    "source": "https://people.com/jodie-sweetin-opens-up-about-personal-reunions-the-olsen-twins-12427472"
+  },
+  {
+    "id": 389,
+    "category": "Astronomia",
+    "question": "Ile pełnych okrążeń wokół Słońca zdążył wykonać Pluton między swoim odkryciem w 1930 roku a degradacją do planety karłowatej w 2006 roku?",
+    "answer": 0,
+    "explanation": "Rok na Plutonie trwa 248 ziemskich lat. Przez całe 76 lat bycia „planetą” nie zdążył przelecieć nawet jednej trzeciej orbity.",
+    "source": "https://science.nasa.gov/mission/pluto-exploration/"
+  },
+  {
+    "id": 390,
+    "category": "Popkultura",
+    "question": "Ile głów miał Zaphod Beeblebrox, ekscentryczny prezydent Galaktyki z „Autostopem przez Galaktykę” Douglasa Adamsa?",
+    "answer": 2,
+    "explanation": "Miał dwie głowy i trzy ręce — jak sam uważał, w sam raz na stanowisko prezydenta Galaktyki.",
+    "source": "https://en.wikipedia.org/wiki/Zaphod_Beeblebrox"
+  },
+  {
+    "id": 391,
+    "category": "Muzyka i film",
+    "question": "Ile Oscarów miał na swoim koncie Martin Scorsese w dniu, gdy rapowa grupa Three 6 Mafia odbierała swojego pierwszego Oscara w marcu 2006 roku?",
+    "answer": 0,
+    "explanation": "Raperzy wygrali za piosenkę „It’s Hard Out Here for a Pimp” w 2006 roku. Scorsese doczekał się pierwszej statuetki dopiero rok później, za „Infiltrację”.",
+    "source": "https://www.praemiumimperiale.org/en/laureate/scorsese/"
+  },
+  {
+    "id": 392,
+    "category": "Transport",
+    "question": "Ile modeli naddźwiękowych samolotów pasażerskich weszło kiedykolwiek w historii lotnictwa do regularnej służby z pasażerami?",
+    "answer": 2,
+    "explanation": "Brytyjsko-francuski Concorde oraz radziecki Tu-144, nazywany na Zachodzie „Concordskim”.",
+    "source": "https://www.everycrsreport.com/files/2023-06-28_R47608_178645cd9619cc4c4d39881a9bec17a65402325e.pdf#page=26"
+  },
+  {
+    "id": 393,
+    "category": "Sztuka",
+    "question": "Ile fizycznych obiektów składa się na samą rzeźbę „Io Sono” Salvatore Garaua, sprzedaną w 2021 roku za około 15 tysięcy euro?",
+    "answer": 0,
+    "explanation": "Rzeźba jest całkowicie niematerialna. Nabywca dostał certyfikat autentyczności i instrukcję, by wyznaczyć na nią pusty kwadrat 150 × 150 cm.",
+    "source": "https://news.artnet.com/art-world/italian-artist-auctioned-off-invisible-sculpture-18300-literally-made-nothing-1976181"
+  },
+  {
+    "id": 394,
+    "category": "Historia",
+    "question": "Ilu australijskich żołnierzy zginęło w 1932 roku podczas słynnej „Wielkiej Wojny z Emu”, gdy wojsko z karabinami maszynowymi przegrało kampanię ze stadami ptaków?",
+    "answer": 0,
+    "explanation": "Żaden. Żołnierze wystrzelali tysiące nabojów, ale szybkie ptaki rozbiegały się w małych grupach i wojsko się wycofało.",
+    "source": "https://en.wikipedia.org/wiki/Emu_War"
+  },
+  {
+    "id": 395,
+    "category": "Biologia",
+    "question": "Ilu biologicznych ojców ma typowy haploidalny truteń pszczoły miodnej?",
+    "answer": 0,
+    "explanation": "Trutnie rozwijają się z niezapłodnionych jaj królowej. Mają więc matkę i dziadka, ale nigdy nie mają ojca.",
+    "source": "https://www.ars.usda.gov/ARSUserFiles/20220500/AtlasoftheHoneybee.pdf#page=46"
+  },
+  {
+    "id": 396,
+    "category": "Sport",
+    "question": "Ile bramek samobójczych strzeliła celowo reprezentacja Barbadosu w słynnym meczu z Grenadą w 1994 roku, żeby doprowadzić do dogrywki?",
+    "answer": 1,
+    "explanation": "Przez absurdalny regulamin „złoty gol” w dogrywce liczył się jak dwa. Po samobóju na 2:2 Barbados musiał bronić jednocześnie obu bramek.",
+    "source": "https://en.wikipedia.org/wiki/Barbados_4%E2%80%932_Grenada"
+  },
+  {
+    "id": 397,
+    "category": "Geografia",
+    "question": "Ile oficjalnych stref czasowych obowiązuje na całym terytorium Chin, mimo że geograficznie kraj rozciąga się na pięć stref?",
+    "answer": 1,
+    "explanation": "W całym kraju obowiązuje jeden czas pekiński. Przez to na zachodzie Chin słońce potrafi wschodzić zimą dopiero po dziesiątej rano.",
+    "source": "https://www.timeanddate.com/time/zone/china"
+  },
+  {
+    "id": 398,
+    "category": "Historia",
+    "question": "Ile wybuchów bomb atomowych w japońskich miastach przeżył w sierpniu 1945 roku Tsutomu Yamaguchi?",
+    "answer": 2,
+    "explanation": "Przeżył bombardowanie podczas delegacji w Hiroszimie, po czym wrócił pociągiem do domu w Nagasaki — dokładnie na czas drugiego wybuchu.",
+    "source": "https://www.smithsonianmag.com/history/nine-harrowing-eyewitness-accounts-bombings-hiroshima-and-nagasaki-180975480//"
+  },
+  {
+    "id": 399,
+    "category": "Zwierzęta",
+    "question": "Ile otworów oddechowych (nozdrzy) znajduje się na czubku głowy płetwala błękitnego?",
+    "answer": 2,
+    "explanation": "W przeciwieństwie do delfinów i orek z jednym otworem, fiszbinowce mają na głowie parę nozdrzy niczym gigantyczny nos.",
+    "source": "https://www.marlin.ac.uk/species/detail/104"
+  },
+  {
+    "id": 400,
+    "category": "Sztuka",
+    "question": "Ile czynnych toalet z 18-karatowego złota skradziono w 2019 roku z brytyjskiego pałacu Blenheim, w którym urodził się Winston Churchill?",
+    "answer": 1,
+    "explanation": "Złodzieje wyrwali ze ściany słynną instalację „America” Maurizia Cattelana, z której wcześniej mogli normalnie korzystać zwiedzający.",
+    "source": "https://www.cps.gov.uk/thames-and-chiltern/news/three-guilty-blenheim-palace-gold-toilet-theft-case"
+  },
+  {
+    "id": 401,
+    "category": "Zwierzęta",
+    "question": "Ile palców na przedniej łapie koali jest ustawionych przeciwstawnie do pozostałych?",
+    "answer": 2,
+    "explanation": "Każda przednia łapa koali ma dwa kciuki i trzy palce — a w dodatku niemal identyczne z ludzkimi linie papilarne.",
+    "source": "https://www.clevelandzoosociety.org/z/2020/04/07/koala-ty-facts-about-koalas"
+  },
+  {
+    "id": 402,
+    "category": "Geografia",
+    "question": "Ile razy w roku zmienia się kraj sprawujący administrację nad Wyspą Bażantów na granicy Francji i Hiszpanii?",
+    "answer": 2,
+    "explanation": "Francja i Hiszpania wspólnie sprawują zwierzchnictwo nad wyspą. Zmieniają się przy zarządzaniu nią 1 lutego i 1 sierpnia.",
+    "source": "https://www.euronews.com/2024/07/30/spanish-or-french-pheasant-island-is-about-to-swap-nationalities-again"
+  },
+  {
+    "id": 403,
+    "category": "Ciało człowieka",
+    "question": "Ile maleńkich otworów odpływowych (punktów łzowych) odprowadza łzy w wewnętrznym kąciku każdego ludzkiego oka?",
+    "answer": 2,
+    "explanation": "Jeden na brzegu górnej powieki i jeden na dolnej. Łączą oko z jamą nosową — właśnie dlatego płacz wywołuje katar.",
+    "source": "https://en.wikipedia.org/wiki/Lacrimal_punctum"
+  },
+  {
+    "id": 404,
+    "category": "Ciało człowieka",
+    "question": "Ile kości znajduje się w prawidłowo zbudowanym ludzkim prąciu?",
+    "answer": 0,
+    "explanation": "Zero. Człowiek należy do nielicznych naczelnych całkowicie pozbawionych kości prącia, czyli bakulum.",
+    "source": "https://www.sciencefocus.com/the-human-body/why-dont-humans-have-a-penis-bone"
+  },
+  {
+    "id": 405,
+    "category": "Architektura",
+    "question": "Ilu płacących gości hotelowych przenocowało w 105-piętrowym hotelu Ryugyong w Pjongjangu od rozpoczęcia budowy w 1987 roku do końca 2025 roku?",
+    "answer": 0,
+    "explanation": "Do końca 2025 roku hotel nie przyjął gości, choć wieżowiec służył już za olbrzymi ekran świetlny.",
+    "source": "https://www.lonelyplanet.com/points-of-interest/ryugyong-hotel/1453671"
+  },
+  {
+    "id": 406,
+    "category": "Codzienność",
+    "question": "Ile razy w typowym roku obchodzono w Wielkiej Brytanii urodziny królowej Elżbiety II?",
+    "answer": 2,
+    "explanation": "Prawdziwe wypadały 21 kwietnia, ale oficjalną paradę Trooping the Colour przenoszono na czerwiec, żeby zwiększyć szansę na ładną pogodę.",
+    "source": "https://www.royal.uk/queens-birthday?os=win"
+  },
+  {
+    "id": 407,
+    "category": "Muzyka",
+    "question": "Ile rąk używa muzyk grający na klasycznym tereminie, nie dotykając przy tym w ogóle samego instrumentu?",
+    "answer": 2,
+    "explanation": "Jedna dłoń przy pionowej antenie steruje wysokością dźwięku, a druga przy bocznej pętli reguluje głośność — wszystko w powietrzu.",
+    "source": "https://cdn.inmusicbrands.com/Moog/EtherwaveTheremin/Etherwave-Theremin_Manual_2022.pdf#page=17"
+  },
+  {
+    "id": 408,
+    "category": "Transport",
+    "question": "Ile z czterech wielkich kominów statku RMS Titanic nie było podłączonych do głównych kotłów parowych (pełniło funkcję atrapy i wentylacji)?",
+    "answer": 1,
+    "explanation": "Czwarty komin służył głównie do wentylacji maszynowni i kuchni — dołożono go przede wszystkim po to, by statek wyglądał potężniej.",
+    "source": "https://www.encyclopedia-titanica.org/titanic-prime-mover.html"
+  },
+  {
+    "id": 409,
+    "category": "Kuchnia polska",
+    "question": "Ile źdźbeł trawy żubrowej wkłada się fabrycznie do jednej standardowej butelki Żubrówki Bison Grass?",
+    "answer": 1,
+    "explanation": "W każdej butelce pływa dokładnie jedno źdźbło turówki wonnej.",
+    "source": "https://zubrowka.com/en/bison-grass/"
+  },
+  {
+    "id": 410,
+    "category": "Budownictwo",
+    "question": "Ile metalowych gwoździ wykorzystano do połączenia belek tradycyjnej konstrukcji nośnej drewnianego tarasu świątyni Kiyomizu-dera w Kioto?",
+    "answer": 0,
+    "explanation": "Drewniane elementy podpory zazębiają się dzięki tradycyjnym złączom ciesielskim. Dotyczy to konstrukcji tarasu, a nie całej świątyni.",
+    "source": "https://kiyomizu-dera.com/stage/"
   }
 ]

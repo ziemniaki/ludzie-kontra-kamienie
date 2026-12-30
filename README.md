@@ -8,7 +8,9 @@ Gra działa jako statyczna strona. Lokalnie uruchom `python3 -m http.server 8000
 
 ## Talia
 
-Gra ma 360 kart w 25 kategoriach, po 120 na każdą odpowiedź. Karty 311–360 pochodzą z nadesłanej paczki. Zawierają 17 zer, 17 jedynek i 16 dwójek.
+Gra ma 410 kart w 25 kategoriach. W całej talii jest 137 zer, 137 jedynek i 136 dwójek. Karty 361–410 pochodzą z kolejnej nadesłanej paczki.
+
+Pierwsze 360 kart zawiera po 120 odpowiedzi każdego rodzaju. Karty 311–360 pochodzą z nadesłanej paczki. Zawierają 17 zer, 17 jedynek i 16 dwójek.
 
  W serii 211–310 są 33 zera, 33 jedynki i 34 dwójki. Tematy to Wenecja, Peggy Guggenheim, Frank Zappa, beton, polskie przepisy, teorie spiskowe, Batman i sprawy kryminalne. Karty prawne odnoszą się do tekstów podlinkowanych przy odpowiedziach.
 

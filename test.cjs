@@ -40,4 +40,12 @@ for(const q of series){
   assert.notEqual(new URL(q.source).hostname+new URL(q.source).pathname+new URL(q.source).search,new URL(q.extra).hostname+new URL(q.extra).pathname+new URL(q.extra).search,q.id+' sources')
 }
 for(const n of [0,1,2])assert.equal(data.filter(q=>q.id<=210&&q.answer===n).length,70)
+const third=data.filter(q=>q.id>=211 && q.id<=310)
+assert.equal(third.length,100)
+assert.deepEqual([0,1,2].map(n=>third.filter(q=>q.answer===n).length),[33,33,34])
+for(const q of third){
+ assert(categories.has(q.category)&&Number.isInteger(q.id)&&q.question.endsWith('?'),q.id)
+ assert.equal(new URL(q.extra).protocol,'https:')
+ assert.notEqual(q.source.split('#')[0],q.extra.split('#')[0])
+}
 console.log('OK',data.length,'pytań,',categories.size,'kategorii')

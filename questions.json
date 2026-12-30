@@ -1781,5 +1781,905 @@
     "explanation": "Orbiter lądował lotem ślizgowym. Pilot miał jedną próbę, bez możliwości dodania gazu i odejścia na drugi krąg.",
     "source": "https://www.nasa.gov/history/sts1/pages/how.html",
     "extra": "https://www.esa.int/ESA_Multimedia/Images/2006/06/STS-121_Commander_Steven_Lindsey_seated_in_the_cockpit_of_the_Shuttle_Training_Aircraft_STA"
+  },
+  {
+    "id": 211,
+    "category": "Geografia",
+    "question": "Ile mostów przecinało wenecki Canal Grande w 1791 roku?",
+    "answer": 1,
+    "explanation": "Tylko Rialto. Na kolejny most czekano do XIX wieku.",
+    "source": "https://www.veneziaunica.it/en/things-to-do-in-venice/monuments-and-theatres/rialto-bridge",
+    "extra": "https://www.italia.it/en/veneto/venice/rialto-bridge"
+  },
+  {
+    "id": 212,
+    "category": "Architektura",
+    "question": "Ile filarów pośrodku kanału podpiera most Rialto?",
+    "answer": 0,
+    "explanation": "Całą szerokość kanału pokonuje jeden kamienny łuk.",
+    "source": "https://www.italia.it/en/veneto/venice/rialto-bridge",
+    "extra": "https://tour.venice.it/venice/what-to-see/details/ponte-di-rialto"
+  },
+  {
+    "id": 213,
+    "category": "Transport",
+    "question": "Ile wioseł używa gondolier prowadzący sam tradycyjną gondolę?",
+    "answer": 1,
+    "explanation": "Jedno wiosło opiera na drewnianej dulce zwanej forcolą.",
+    "source": "https://www.ricksteves.com/watch-read-listen/read/articles/the-gondolas-of-venice",
+    "extra": "https://www.venezia.net/venice-guide/download/guide/ITA/Guida-e-CopertinaEN04-2019.pdf#page=85"
+  },
+  {
+    "id": 214,
+    "category": "Transport",
+    "question": "Ilu gondolierów obsługuje tradycyjne traghetto przez Canal Grande?",
+    "answer": 2,
+    "explanation": "Jeden wiosłuje na dziobie, drugi na rufie.",
+    "source": "https://www.venice-tourism.com/en/transport/gondola-traghetto",
+    "extra": "https://europeforvisitors.com/venice/articles/gallivanting_by_gondola.htm"
+  },
+  {
+    "id": 215,
+    "category": "Architektura",
+    "question": "Ile korytarzy biegnie wewnątrz weneckiego Mostu Westchnień?",
+    "answer": 2,
+    "explanation": "Za wspólną fasadą są dwa równoległe przejścia między pałacem a więzieniem.",
+    "source": "https://palazzoducale.visitmuve.it/en/layout-and-collections/prisons/",
+    "extra": "https://palazzoducale.visitmuve.it/wp-content/uploads/sites/2/2025/10/Guida-Ducale-ENG.pdf#page=6"
+  },
+  {
+    "id": 216,
+    "category": "Architektura",
+    "question": "Ile kolumn w górnej loggii Pałacu Dożów od strony Piazzetty wyróżnia się różowym kolorem?",
+    "answer": 2,
+    "explanation": "Dwie. Według tradycji między nimi ogłaszano wyroki śmierci.",
+    "source": "https://jonglezpublishing.com/wp-content/uploads/2026/01/PREVIEW-Atlas-secret-Venise_EN.pdf#page=5",
+    "extra": "https://www.wetheitalians.com/news/story-behind-two-pink-columns-doges-palace"
+  },
+  {
+    "id": 217,
+    "category": "Geografia",
+    "question": "Ile placów w historycznym centrum Wenecji nosi w nazwie dokładnie słowo „Piazza”?",
+    "answer": 1,
+    "explanation": "Tylko Piazza San Marco. W innych nazwach wypatrujcie słów campo, campiello lub piazzetta.",
+    "source": "https://www.veneziaunica.it/en/things-to-do-in-venice/public-spaces/piazza-san-marco",
+    "extra": "https://www.venise-tourisme.com/en/place-saint-marc.html"
+  },
+  {
+    "id": 218,
+    "category": "Sztuka",
+    "question": "Ile skrzydlatych lwów stoi na szczytach dwóch wielkich kolumn przy weneckiej Piazzetcie św. Marka?",
+    "answer": 1,
+    "explanation": "Na jednej stoi skrzydlaty lew, na drugiej św. Teodor.",
+    "source": "https://www.venise-tourisme.com/en/place-saint-marc.html",
+    "extra": "https://visit.venice.it/things-to-do/st-marks-lion-history"
+  },
+  {
+    "id": 219,
+    "category": "Muzyka",
+    "question": "Ile razy między 1800 a 2000 rokiem spłonął wenecki teatr La Fenice?",
+    "answer": 2,
+    "explanation": "W 1836 i 1996 roku. Nazwa teatru oznacza feniksa.",
+    "source": "https://www.italia.it/en/veneto/venice/la-fenice-opera-house",
+    "extra": "https://www.italia.it/it/veneto/venezia/teatro-la-fenice"
+  },
+  {
+    "id": 220,
+    "category": "Codzienność",
+    "question": "O ile minut za wcześnie pierwszy z Maurów na weneckiej wieży zegarowej wybija godzinę?",
+    "answer": 2,
+    "explanation": "Pierwszy uderza dwie minuty przed godziną, drugi dwie po niej.",
+    "source": "https://torreorologio.visitmuve.it/en/il-museo/percorsi-e-collezioni/the-clock-machinery/",
+    "extra": "https://torreorologio.visitmuve.it/en/il-museo/percorsi-e-collezioni/the-moors-and-the-bell/"
+  },
+  {
+    "id": 221,
+    "category": "Sztuka",
+    "question": "Ile z czterech koni na zewnątrz bazyliki św. Marka to antyczne oryginały?",
+    "answer": 0,
+    "explanation": "Cała czwórka to kopie. Oryginały przeniesiono pod dach.",
+    "source": "https://www.basilicasanmarco.it/en/sculpture/the-decoration-of-the-facades/",
+    "extra": "https://www.guidedtoursinvenice.com/en/blog/the-horses-of-saint-mark-in-venice/445"
+  },
+  {
+    "id": 222,
+    "category": "Historia",
+    "question": "Ilu ludzi zginęło, gdy w 1902 roku zawaliła się dzwonnica św. Marka?",
+    "answer": 0,
+    "explanation": "Wieża runęła na plac, ale żaden człowiek nie zginął.",
+    "source": "https://www.associazionepiazzasanmarco.it/storia-della-piazza/il-crollo-del-campanile/28",
+    "extra": "https://1600.venezia.it/it/articolo/120-anni-fa-crollava-campanile-san-marco-macerie-del-paron-de-casa-inabissate-al-largo-del"
+  },
+  {
+    "id": 223,
+    "category": "Transport",
+    "question": "Ile ulic prowadzi z Piazzale Roma na plac św. Marka tak, żeby całą trasę pokonać samochodem?",
+    "answer": 0,
+    "explanation": "Na Piazzale Roma kończy się podróż autem. Dalej zostają nogi albo łódź.",
+    "source": "https://www.venise-tourisme.com/en/voiture.html",
+    "extra": "https://www.venice-tourism.com/en/transport"
+  },
+  {
+    "id": 224,
+    "category": "Architektura",
+    "question": "Po ilu stronach weneckiego mostku Ponte Chiodo można złapać się za balustradę?",
+    "answer": 0,
+    "explanation": "Po żadnej. Most w Cannaregio nie ma barierek.",
+    "source": "https://www.italyscapes.com/blog/best-of/a-guide-to-venice-bridges/",
+    "extra": "https://www.venice-travel-guide.com/leisure/gondola-rides-in-venice?catid=32&id=247%3Aponte-chiodo-venice&view=article"
+  },
+  {
+    "id": 225,
+    "category": "Historia",
+    "question": "Ilu innych więźniów uciekło razem z Casanovą z weneckiego więzienia pod ołowianym dachem w 1756 roku?",
+    "answer": 1,
+    "explanation": "Jego towarzyszem był zakonnik Marino Balbi.",
+    "source": "https://editions.covecollective.org/content/giacomo-casanovas-escape-doges-palace",
+    "extra": "https://informacje.wp.pl/wiadomosci/ucieczka-casanovy-tak-slynny-amant-uciekl-z-wiezienia-7352653157664768a"
+  },
+  {
+    "id": 226,
+    "category": "Sztuka",
+    "question": "Ile dzieci miała Peggy Guggenheim z pisarzem Laurence’em Vailem?",
+    "answer": 2,
+    "explanation": "Syna Sindbada i córkę Pegeen. Pegeen została malarką.",
+    "source": "https://www.guggenheim.org/finding-aids/collection/m0002",
+    "extra": "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570388348"
+  },
+  {
+    "id": 227,
+    "category": "Sztuka",
+    "question": "Ile wspólnych dzieci mieli Peggy Guggenheim i Max Ernst?",
+    "answer": 0,
+    "explanation": "Żadnego. Dzieci Peggy pochodziły z wcześniejszego małżeństwa.",
+    "source": "https://www.vanityfair.com/style/2017/01/the-legal-battle-over-peggy-guggenheim-art-collection",
+    "extra": "https://www.guggenheim.org/finding-aids/collection/m0002"
+  },
+  {
+    "id": 228,
+    "category": "Architektura",
+    "question": "Ile z pięciu zaplanowanych kondygnacji weneckiego pałacu Peggy Guggenheim ukończono?",
+    "answer": 1,
+    "explanation": "Tylko najniższą. Stąd zaskakująco niska fasada Palazzo Venier dei Leoni.",
+    "source": "https://www.guggenheim-venice.it/en/the-museum/palazzo-venier-dei-leoni/",
+    "extra": "https://www.guggenheim-venice.it/en/whats-on/events/kids-day-25-10-2026/"
+  },
+  {
+    "id": 229,
+    "category": "Moda",
+    "question": "Ilu różnych artystów zaprojektowało kolczyki założone jednocześnie przez Peggy na otwarcie Art of This Century?",
+    "answer": 2,
+    "explanation": "Jedno ucho przypadło Yves’owi Tanguyowi, drugie Alexandrowi Calderowi. Peggy chciała zachować neutralność między surrealizmem a abstrakcją.",
+    "source": "https://www.guggenheim-venice.it/en/art/works/earrings-for-peggy-guggenheim-1",
+    "extra": "https://weissman.baruch.cuny.edu/wp-content/uploads/sites/20/2022/07/Alumni-Collect.pdf#page=10"
+  },
+  {
+    "id": 230,
+    "category": "Sztuka",
+    "question": "Ile obrazów dziennie postanowiła kupować Peggy Guggenheim w Paryżu na początku wojny?",
+    "answer": 1,
+    "explanation": "Jej plan brzmiał „jeden obraz dziennie”. Chodzi o postanowienie, nie średnią z rachunków.",
+    "source": "https://www.arlindo-correia.com/060602.html",
+    "extra": "https://www.guggenheim-venice.it/en/art/in-depth/peggy-guggenheim/"
+  },
+  {
+    "id": 231,
+    "category": "Sztuka",
+    "question": "Ile pawilonów USA zajęła wystawa kolekcji Amerykanki Peggy Guggenheim na Biennale w Wenecji w 1948 roku?",
+    "answer": 0,
+    "explanation": "Kolekcja trafiła do pawilonu Grecji, w której trwała wojna domowa.",
+    "source": "https://www.guggenheim-venice.it/en/art/in-depth/peggy-guggenheim/venice-biennale-1948/",
+    "extra": "https://www.guggenheim-venice.it/en/whats-on/exhibitions/1948-the-biennale-of-peggy-guggenheim/"
+  },
+  {
+    "id": 232,
+    "category": "Sztuka",
+    "question": "Ile zbiorowych wystaw samych artystek zorganizowała Peggy w nowojorskiej Art of This Century?",
+    "answer": 2,
+    "explanation": "„Exhibition by 31 Women” w 1943 roku i „The Women” w 1945.",
+    "source": "https://www.guggenheim-venice.it/en/whats-on/exhibitions/art-of-this-century-the-women/",
+    "extra": "https://www.guggenheim-venice.it/it/mostre-eventi/mostre/art-of-this-century-the-women/"
+  },
+  {
+    "id": 233,
+    "category": "Sztuka",
+    "question": "Ile penisów można było odkręcić od jeźdźca na rzeźbie „Anioł miasta” przed domem Peggy Guggenheim?",
+    "answer": 1,
+    "explanation": "Jeden. Marino Marini wyposażył jeźdźca w odłączany element z brązu. Koń nie wymagał obsługi.",
+    "source": "https://www.theartnewspaper.com/2018/01/29/marino-marini-rises-to-the-occasion-at-the-peggy-guggenheim-collection",
+    "extra": "https://www.cocosse.com/2020/07/the-angel-of-the-city-marino-marini-1948/"
+  },
+  {
+    "id": 234,
+    "category": "Historia",
+    "question": "Ile razy po dziewiczym rejsie Titanica Peggy Guggenheim spotkała się ze swoim ojcem?",
+    "answer": 0,
+    "explanation": "Benjamin Guggenheim zginął w katastrofie statku.",
+    "source": "https://www.guggenheim-venice.it/en/art/in-depth/peggy-guggenheim/about-peggy/",
+    "extra": "https://www.guggenheim.org/finding-aids/collection/m0002"
+  },
+  {
+    "id": 235,
+    "category": "Sztuka",
+    "question": "Ile wystaw indywidualnych miał za sobą Jackson Pollock przed swoją wystawą u Peggy w listopadzie 1943 roku?",
+    "answer": 0,
+    "explanation": "Był to jego pierwszy pokaz indywidualny.",
+    "source": "https://www.guggenheim-venice.it/en/art/artists/jackson-pollock/",
+    "extra": "https://web.guggenheim.org/exhibitions/anotherkind/indexie.html"
+  },
+  {
+    "id": 236,
+    "category": "Muzyka",
+    "question": "Na ilu winylowych płytach ukazał się debiut The Mothers of Invention „Freak Out!”?",
+    "answer": 2,
+    "explanation": "W 1966 roku debiutanci zafundowali publiczności podwójny album.",
+    "source": "https://www.zappa.com/frank-zappa-and-the-mothers-of-inventions-groundbreaking-1966-debut-album-freak-out-receives-maximum-motherly-love-with-new-60th-anniversary-super-deluxe-edition-due-september-25th-via-zappa-records-u/",
+    "extra": "https://store.zappa.com/products/freak-out-2lp"
+  },
+  {
+    "id": 237,
+    "category": "Muzyka",
+    "question": "Ile singli Franka Zappy weszło do pierwszej czterdziestki amerykańskiej listy Billboard Hot 100?",
+    "answer": 1,
+    "explanation": "„Valley Girl” dotarło na 32. miejsce. Słychać tam córkę Zappy, Moon.",
+    "source": "https://www.zappa.com/frank-zappas-satirical-acid-tongued-valley-girl-like-totally-turns-40-watch-now/",
+    "extra": "https://en.wikipedia.org/wiki/Valley_Girl_%28song%29"
+  },
+  {
+    "id": 238,
+    "category": "Muzyka",
+    "question": "Ile utworów na oryginalnym albumie „Hot Rats” Zappy ma partię wokalną?",
+    "answer": 1,
+    "explanation": "Tylko „Willie the Pimp”. Śpiewa Captain Beefheart.",
+    "source": "https://www.zappa-analysis.com/hot-rats.htm",
+    "extra": "https://en.wikipedia.org/wiki/Willie_the_Pimp"
+  },
+  {
+    "id": 239,
+    "category": "Muzyka",
+    "question": "W ilu utworach na „Jazz from Hell” Frank Zappa śpiewa tekst piosenki?",
+    "answer": 0,
+    "explanation": "Cały album jest instrumentalny.",
+    "source": "https://www.udiscovermusic.com/stories/frank-zappa-jazz-from-hell-album-review/",
+    "extra": "https://en.wikipedia.org/wiki/Jazz_from_Hell"
+  },
+  {
+    "id": 240,
+    "category": "Muzyka",
+    "question": "W ilu osobnych wydawnictwach ukazały się pierwotnie trzy akty „Joe’s Garage”?",
+    "answer": 2,
+    "explanation": "Najpierw wyszedł akt I. Akty II i III sprzedawano razem.",
+    "source": "https://www.nugs.net/live-download-of-frank-zappa-mp3-flac-or-online-music-streaming/28426.html",
+    "extra": "https://en.wikipedia.org/wiki/Joe%27s_Garage"
+  },
+  {
+    "id": 241,
+    "category": "Muzyka",
+    "question": "Ile numerowanych tomów ma seria albumów Zappy „London Symphony Orchestra” pod batutą Kenta Nagano?",
+    "answer": 2,
+    "explanation": "Vol. I i Vol. II. Później wydano je również razem.",
+    "source": "https://www.nugs.net/live-download-of-frank-zappa-mp3-flac-or-online-music-streaming/28339.html",
+    "extra": "https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200036073"
+  },
+  {
+    "id": 242,
+    "category": "Muzyka",
+    "question": "Ile konkursowych Grammy przyznano Frankowi Zappie jeszcze za jego życia?",
+    "answer": 1,
+    "explanation": "Wygrał za „Jazz from Hell”. Nagrodę za opakowanie „Civilization Phaze III” przyznano pośmiertnie.",
+    "source": "https://www.grammy.com/artists/frank-zappa/14521/",
+    "extra": "https://www.grammy.com/awards/categories/best-rock-instrumental-performance-orchestra-group-or-soloist/1988/"
+  },
+  {
+    "id": 243,
+    "category": "Muzyka i film",
+    "question": "Ilu perkusistów z pary Ringo Starr i Keith Moon wystąpiło w filmie Zappy „200 Motels”?",
+    "answer": 2,
+    "explanation": "Obaj. Perkusista The Who zagrał zakonnicę.",
+    "source": "https://catalog.afi.com/Catalog/moviedetails/54139",
+    "extra": "https://www.gillianlynne.com/stage-film-and-tv-productions/200-motels-1971"
+  },
+  {
+    "id": 244,
+    "category": "Muzyka i film",
+    "question": "Ilu reżyserów podpisało „200 Motels”?",
+    "answer": 2,
+    "explanation": "Frank Zappa i Tony Palmer.",
+    "source": "https://www.rottentomatoes.com/m/frank_zappa_two_hundred_motels",
+    "extra": "https://en.wikipedia.org/wiki/200_Motels"
+  },
+  {
+    "id": 245,
+    "category": "Seriale",
+    "question": "W którym sezonie „Policjantów z Miami” Zappa zagrał handlarza narkotyków Maria Fuente?",
+    "answer": 2,
+    "explanation": "W drugim, w odcinku „Payback”.",
+    "source": "https://tv.apple.com/pl/episode/payback/umc.cmc.36l2wt0ptahhyixyzhzis5hpv?showId=umc.cmc.6psul1mh72qdyfbmmhvxr6ypp",
+    "extra": "https://www.youtube.com/watch?v=Rjg6lDWMR9Y"
+  },
+  {
+    "id": 246,
+    "category": "Kuchnia",
+    "question": "Ile jadalnych upraw wymienia jako swój farmerski plan bohater piosenki Zappy „Montana”?",
+    "answer": 0,
+    "explanation": "Chce uprawiać nić dentystyczną. Zbiory przydadzą się po obiedzie.",
+    "source": "https://www.translatedzappa.com/EN/EN/aa017.html",
+    "extra": "https://www.allmusic.com/song/t998540"
+  },
+  {
+    "id": 247,
+    "category": "Biologia",
+    "question": "Ile z dwóch zwierząt nazwanych na cześć Franka Zappy — Zappa confluentus i Phialella zappai — to ryby?",
+    "answer": 1,
+    "explanation": "Pierwsza to ryba, druga to meduza. W przypadku ryby muzyk dał nazwę całemu rodzajowi.",
+    "source": "https://www.fishbase.org/summary/26589",
+    "extra": "https://en.wikipedia.org/wiki/Phialella_zappai"
+  },
+  {
+    "id": 248,
+    "category": "Historia",
+    "question": "Ilu ludzi zginęło w pożarze kasyna podczas koncertu Zappy w Montreux w 1971 roku?",
+    "answer": 0,
+    "explanation": "Nie odnotowano ofiar śmiertelnych. Pożar zainspirował Deep Purple do napisania „Smoke on the Water”.",
+    "source": "https://www.montreuxjazzfestival.com/en/news/smoke-on-the-water-50-years/",
+    "extra": "https://www.montreuxjazzfestival.com/fr/news/smoke-on-the-water-50-ans/"
+  },
+  {
+    "id": 249,
+    "category": "Historia",
+    "question": "Ilu członków Twisted Sister zeznawało obok Franka Zappy i Johna Denvera na senackim przesłuchaniu o tekstach piosenek w 1985 roku?",
+    "answer": 1,
+    "explanation": "Dee Snider, wokalista grupy. Folk, heavy metal i Zappa stanęli po jednej stronie.",
+    "source": "https://www.upi.com/Archives/1985/09/19/Singer-Frank-Zappa-told-a-Senate-committee-today-that/6248495950400/",
+    "extra": "https://www.washingtonpost.com/archive/lifestyle/1985/09/20/the-capitol-hill-rock-war/e79950f9-e7b9-4725-a04c-d34824810108/"
+  },
+  {
+    "id": 250,
+    "category": "Popkultura",
+    "question": "Ilu synów mieli Frank i Gail Zappowie?",
+    "answer": 2,
+    "explanation": "Dweezila i Ahmeta. Ich córki to Moon i Diva.",
+    "source": "https://www.theguardian.com/lifeandstyle/2010/oct/30/frank-zappa-70th-birthday-roundhouse",
+    "extra": "https://www.tvinsider.com/1250151/zappa-kids-where-today/"
+  },
+  {
+    "id": 251,
+    "category": "Budownictwo",
+    "question": "Ile różnych kształtów próbek kryje się za liczbami w klasie betonu C25/30?",
+    "answer": 2,
+    "explanation": "Walec i sześcian. Ten sam beton ma na nich różne wartości wytrzymałości charakterystycznej.",
+    "source": "https://std.muren-it.com/upload/EN%5E206%3D2013%2BA2%3D2021.pdf#page=30",
+    "extra": "https://www.concrete.org/portals/0/files/pdf/webinars/ws_F23_VojtechTauber.pdf#page=19"
+  },
+  {
+    "id": 252,
+    "category": "Budownictwo",
+    "question": "Ile liczb w oznaczeniu C20/25 mówi o procentowej zawartości cementu?",
+    "answer": 0,
+    "explanation": "Obie dotyczą wytrzymałości na ściskanie w megapaskalach. Przepisu na mieszankę tu nie ma.",
+    "source": "https://www.vicat.krakow.pl/oferta/beton/",
+    "extra": "https://wch.pwr.edu.pl/d/HGBUXFA1dbQ1tBERtREFCEUJQSWoqHwIMHWdNExIOCihBDUlnRkk9aDxUVmJbVR1BWFBJajwBT05LNT5YAlVAfFcCBw/beton_wg_normy_pn-en_206-2014_6.pdf#page=13"
+  },
+  {
+    "id": 253,
+    "category": "Budownictwo",
+    "question": "Ile liter trzeba dopisać przed C, żeby uzyskać symbol używany w klasach wytrzymałości betonu lekkiego?",
+    "answer": 1,
+    "explanation": "Wystarczy L. Beton lekki ma symbol LC.",
+    "source": "https://www.heidelbergmaterials.pl/sites/default/files/assets/document/8d/32/beton_wg_pn_en_206_z_kraj_uzup.pdf#page=16",
+    "extra": "https://wch.pwr.edu.pl/d/0GBUXFA1dbQ1tBERsREFCEUJQSWoqHwIMHWdNExIOCihBDUlnRkk9aDxUVmJbVR1BWFBJajwBT05LNT5YAlVAfFcCBw/beton_wg_pn_en_206_z_kraj_uzup_5.pdf#page=16"
+  },
+  {
+    "id": 254,
+    "category": "Budownictwo",
+    "question": "Ile średnic mieści się w wysokości wzorcowego walca do badania wytrzymałości betonu na ściskanie?",
+    "answer": 2,
+    "explanation": "Ma 30 cm wysokości przy średnicy 15 cm.",
+    "source": "https://www.architectura.actapol.net/pub/12_4_93.pdf#page=3",
+    "extra": "https://poradnikinzyniera.pl/wytrzymalosc-betonu-na-sciskanie/"
+  },
+  {
+    "id": 255,
+    "category": "Budownictwo",
+    "question": "Stożek świeżego betonu opadł o 7 cm. Jaka cyfra stoi po S w klasie konsystencji tej mieszanki?",
+    "answer": 2,
+    "explanation": "S2 obejmuje opad od 50 do 90 mm. Siedem centymetrów trafia w środek przedziału.",
+    "source": "https://www.heidelbergmaterials.pl/sites/default/files/assets/document/8d/32/beton_wg_pn_en_206_z_kraj_uzup.pdf#page=24",
+    "extra": "https://wch.pwr.edu.pl/d/kGBUXFA1dbQ1tBERoREFCEUJQSWoqHwIMHWdNExIOCihBDUlnRkk9aDxUVmJbVR1BWFBJajwBT05LNT5YAlVAfFcCBw/zielona_ksiazeczka_2015_m_7.pdf#page=155"
+  },
+  {
+    "id": 256,
+    "category": "Budownictwo",
+    "question": "Jaka cyfra stoi po X w klasie ekspozycji betonu oznaczającej brak zagrożenia korozją lub agresją chemiczną?",
+    "answer": 0,
+    "explanation": "X0. Zero jest tu częścią oficjalnego oznaczenia.",
+    "source": "https://www.gov.pl/attachment/dcf64c2d-1b34-4544-9cc1-cec9635be823#page=17",
+    "extra": "https://www.gov.pl/attachment/8efc96d8-40d3-45bc-acde-ab2a06f64626#page=27"
+  },
+  {
+    "id": 257,
+    "category": "Budownictwo",
+    "question": "Ile z liczb w oznaczeniu C20/25 znajdziesz też w dawnym polskim oznaczeniu odpowiadającej mu klasy betonu?",
+    "answer": 1,
+    "explanation": "Została liczba 25. Dawniej na taki beton mówiło się B25.",
+    "source": "https://www.holcim.pl/sites/poland2/files/docs/karta-techniczna-beton-b25-szybki.pdf#page=1",
+    "extra": "https://wzbudowa.pl/jaki-beton-na-fundament-domu/"
+  },
+  {
+    "id": 258,
+    "category": "Budownictwo",
+    "question": "Ile dodatkowych liter dostaje symbol klasy wytrzymałości betonu ciężkiego w porównaniu ze zwykłym?",
+    "answer": 0,
+    "explanation": "Oba używają C. Po samej literze nie poznasz, który jest cięższy.",
+    "source": "https://www.heidelbergmaterials.pl/sites/default/files/assets/document/8d/32/beton_wg_pn_en_206_z_kraj_uzup.pdf#page=16",
+    "extra": "https://www.technologie-pomiarowe.com/images/media/file/Beton_wg_normy_pn_en_206_2014_.pdf#page=13"
+  },
+  {
+    "id": 259,
+    "category": "Codzienność",
+    "question": "Ile imion maksymalnie można nadać dziecku przy zgłaszaniu urodzenia w polskim USC?",
+    "answer": 2,
+    "explanation": "Art. 59 Prawa o aktach stanu cywilnego pozwala na dwa. Dalsza rodzina musi negocjować.",
+    "source": "https://eli.gov.pl/api/acts/DU/2025/594/text.pdf#page=17",
+    "extra": "https://www.gov.pl/web/gov/zglos-urodzenie-dziecka"
+  },
+  {
+    "id": 260,
+    "category": "Codzienność",
+    "question": "Ile imion w formie zdrobniałej dopuszcza polska ustawa przy zgłoszeniu urodzenia?",
+    "answer": 0,
+    "explanation": "Art. 59 wyklucza formy zdrobniałe. W domu można oczywiście wołać po swojemu.",
+    "source": "https://eli.gov.pl/api/acts/DU/2025/594/text.pdf#page=17",
+    "extra": "https://www.gov.pl/web/gov/zglos-urodzenie-dziecka"
+  },
+  {
+    "id": 261,
+    "category": "Codzienność",
+    "question": "Masz pięć mieszkań w pięciu miastach. Ile miejsc zamieszkania możesz mieć jednocześnie według polskiego Kodeksu cywilnego maksymalnie?",
+    "answer": 1,
+    "explanation": "Art. 28 pozwala tylko na jedno. Liczba kompletów kluczy nie ma znaczenia.",
+    "source": "https://eli.gov.pl/api/acts/DU/2026/795/text/I/D20260795.pdf",
+    "extra": "https://wpia.iura.io/tj/DU/1964/93/art-28"
+  },
+  {
+    "id": 262,
+    "category": "Codzienność",
+    "question": "Oświadczasz ostatnią wolę ustnie przed wójtem w zwykłym trybie z art. 951 KC. Ilu świadków potrzeba oprócz wójta?",
+    "answer": 2,
+    "explanation": "Dwóch. To tzw. testament allograficzny, a oświadczenie trafia do protokołu.",
+    "source": "https://eli.gov.pl/api/acts/DU/2026/795/text/I/D20260795.pdf",
+    "extra": "https://sip.lex.pl/akty-prawne/dzu-dziennik-ustaw/kodeks-cywilny-16785996/art-951"
+  },
+  {
+    "id": 263,
+    "category": "Codzienność",
+    "question": "Ilu świadków wymaga polski Kodeks cywilny przy sporządzeniu testamentu własnoręcznego?",
+    "answer": 0,
+    "explanation": "Art. 949 pozwala działać solo. Całość piszesz ręcznie, podpisujesz i opatrujesz datą.",
+    "source": "https://eli.gov.pl/api/acts/DU/2026/795/text/I/D20260795.pdf",
+    "extra": "https://wstepny.pl/kodeks-cywilny/art-949"
+  },
+  {
+    "id": 264,
+    "category": "Zwierzęta",
+    "question": "Gonisz własny rój pszczół przez cudzą łąkę. Ile pisemnych zezwoleń na wejście wymaga art. 182 polskiego Kodeksu cywilnego?",
+    "answer": 0,
+    "explanation": "Możesz wejść w pościgu za rojem. Za wyrządzone szkody trzeba jednak zapłacić.",
+    "source": "https://eli.gov.pl/api/acts/DU/2026/795/text/I/D20260795.pdf",
+    "extra": "https://sip.lex.pl/akty-prawne/dzu-dziennik-ustaw/kodeks-cywilny-16785996/art-182?unitId=art%28182%29par%281%29"
+  },
+  {
+    "id": 265,
+    "category": "Przyroda",
+    "question": "Dwa jabłka z mojej jabłoni same spadły do prywatnego ogródka sąsiada. Ile z nich art. 148 KC zalicza do pożytków mojego gruntu?",
+    "answer": 0,
+    "explanation": "Oba liczą się jako pożytki gruntu sąsiada. Przepis robi wyjątek dla gruntu przeznaczonego do użytku publicznego.",
+    "source": "https://eli.gov.pl/api/acts/DU/2026/795/text/I/D20260795.pdf",
+    "extra": "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20260000795/T/D20260795L.pdf#page=19"
+  },
+  {
+    "id": 266,
+    "category": "Codzienność",
+    "question": "Ilu pełnoletnich świadków wymaga art. 7 polskiego Kodeksu rodzinnego i opiekuńczego na ślubie przed kierownikiem USC?",
+    "answer": 2,
+    "explanation": "Dwóch. Kierownik urzędu ma osobną rolę.",
+    "source": "https://eli.gov.pl/api/acts/DU/2026/236/text.pdf#page=3",
+    "extra": "https://starysacz.um.gov.pl/urzad/sprawa/zawarcie-malzenstwa-slub-cywilny"
+  },
+  {
+    "id": 267,
+    "category": "Codzienność",
+    "question": "Ile dni zwolnienia od pracy przysługuje pracownikowi z okazji ślubu jego dziecka w Polsce?",
+    "answer": 1,
+    "explanation": "Jeden dzień na podstawie § 15 rozporządzenia o usprawiedliwianiu nieobecności. Na własny ślub są dwa.",
+    "source": "https://eli.gov.pl/api/acts/DU/2014/1632/text.html",
+    "extra": "https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/urlopy-pracownicze"
+  },
+  {
+    "id": 268,
+    "category": "Transport",
+    "question": "Ile rąk co najmniej musi trzymać na kierownicy rowerzysta jadący po polskiej drodze publicznej?",
+    "answer": 1,
+    "explanation": "Art. 33 Prawa o ruchu drogowym wymaga przynajmniej jednej. Drugą można sygnalizować skręt.",
+    "source": "https://eli.gov.pl/api/acts/DU/2024/1251/text.html",
+    "extra": "https://bydgoszcz.policja.gov.pl/kb1/ruch-drogowy/bezpiecznie-na/72093%2CWazne-zasady-dla-rowerzystow.html"
+  },
+  {
+    "id": 269,
+    "category": "Transport",
+    "question": "Ile zwierząt wolno przewozić na hulajnodze elektrycznej na polskiej drodze publicznej?",
+    "answer": 0,
+    "explanation": "Art. 33a zabrania przewożenia zwierzęcia. Nawet jeśli jamnik mieści się na podeście.",
+    "source": "https://eli.gov.pl/api/acts/DU/2024/1251/text.html",
+    "extra": "https://policja.pl/pol/aktualnosci/224000%2CNa-hulajnodze-elektrycznej-potracily-seniorke-publikujemy-nagranie.html"
+  },
+  {
+    "id": 270,
+    "category": "Transport",
+    "question": "Ilu ośmiolatków może iść maksymalnie obok siebie w kolumnie pieszych według polskiego Prawa o ruchu drogowym?",
+    "answer": 2,
+    "explanation": "Art. 12 pozwala dzieciom do 10 lat iść w kolumnie tylko dwójkami i pod nadzorem dorosłego.",
+    "source": "https://eli.gov.pl/api/acts/DU/2024/1251/text.html",
+    "extra": "https://sip.lex.pl/akty-prawne/dzu-dziennik-ustaw/prawo-o-ruchu-drogowym-16798732/art-12"
+  },
+  {
+    "id": 271,
+    "category": "Transport",
+    "question": "Rower ma już inny sprawny sygnał ostrzegawczy o nieprzeraźliwym dźwięku. Ile dzwonków trzeba jeszcze zamontować według polskich przepisów?",
+    "answer": 0,
+    "explanation": "§ 53 rozporządzenia o warunkach technicznych pojazdów daje wybór. Dzwonek albo inny taki sygnał.",
+    "source": "https://eli.gov.pl/api/acts/DU/2024/502/text.html",
+    "extra": "https://dlakierowcow.policja.pl/download/15/231608/Poradnikrowerzysty.pdf#page=7"
+  },
+  {
+    "id": 272,
+    "category": "Transport",
+    "question": "Ile skutecznie działających hamulców musi mieć zwykły rower według polskiego minimum prawnego?",
+    "answer": 1,
+    "explanation": "Co najmniej jeden, zgodnie z § 53 rozporządzenia o warunkach technicznych pojazdów.",
+    "source": "https://eli.gov.pl/api/acts/DU/2024/502/text.html",
+    "extra": "https://dlakierowcow.policja.pl/download/15/231608/Poradnikrowerzysty.pdf#page=7"
+  },
+  {
+    "id": 273,
+    "category": "Historia",
+    "question": "Ilu władców Majów widać w centrum słynnej płyty z Palenque, w której Erich von Däniken dopatrzył się kosmonauty?",
+    "answer": 1,
+    "explanation": "To Pakal. W ikonografii Majów ważne miejsce zajmuje tu kosmiczne drzewo.",
+    "source": "https://en.khanacademy.org/humanities/art-americas/early-cultures/maya/a/palenque-classic-period",
+    "extra": "https://socialsci.libretexts.org/Workbench/Traces_Archaeology/04%3A_Archaeology_Pseudoarchaeology_and_the_Importance_of_Archaeological_Heritage"
+  },
+  {
+    "id": 274,
+    "category": "Astronomia",
+    "question": "Syriusz zrobił karierę w opowieściach o starożytnych kosmitach. Ile gwiazd tworzy znany astronomom układ Syriusza?",
+    "answer": 2,
+    "explanation": "Syriusz A i jego znacznie słabszy towarzysz, biały karzeł Syriusz B.",
+    "source": "https://science.nasa.gov/image-article/apod-1996-september-02-sirius-the-brightest-star-in-the-night/",
+    "extra": "https://imagine.gsfc.nasa.gov/science/objects/dwarfs1.html"
+  },
+  {
+    "id": 275,
+    "category": "Astronomia",
+    "question": "Który numer nosiła sonda Viking, która w 1976 roku sfotografowała słynną „twarz” na Marsie?",
+    "answer": 1,
+    "explanation": "Viking 1. Na dokładniejszych zdjęciach widać wzgórze, a efekt twarzy stworzyły światło i cień.",
+    "source": "https://science.nasa.gov/image-article/apod-1998-april-06-a-face-on-mars/",
+    "extra": "https://nssdc.gsfc.nasa.gov/planetary/mgs_cydonia.html"
+  },
+  {
+    "id": 276,
+    "category": "Astronomia",
+    "question": "Ile zderzeń Ziemi z Nibiru odnotowali astronomowie w przepowiadanym roku zagłady 2012?",
+    "answer": 0,
+    "explanation": "Żadnego. NASA prostowała pogłoski o nadciągającej planecie jeszcze przed feralnym grudniem.",
+    "source": "https://www.jpl.nasa.gov/blog/2009/11/2012-a-scientific-reality-check",
+    "extra": "https://www.jpl.nasa.gov/videos/2012-a-scientific-reality-check/"
+  },
+  {
+    "id": 277,
+    "category": "Nauka",
+    "question": "W ilu amerykańskich programach badania UFO raport historyczny AARO z marca 2024 r. potwierdził obecność technologii pozaziemskiej?",
+    "answer": 0,
+    "explanation": "W żadnym. Niewyjaśniona obserwacja sama w sobie nie dowodzi wizyty kosmitów.",
+    "source": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-CLEARED-508-COMPLIANTHRRV1-08-MAR-2024-FINAL.PDF#page=7",
+    "extra": "https://media.defense.gov/2024/Nov/14/2003583603/-1/-1/0/FY24-CONSOLIDATED-ANNUAL-REPORT-ON-UAP-508.PDF?trk=public_post_comment-text#page=3"
+  },
+  {
+    "id": 278,
+    "category": "Historia",
+    "question": "Ilu strzelców dokonało zamachu na Kennedy’ego według komisji Warrena?",
+    "answer": 1,
+    "explanation": "Komisja uznała, że Lee Harvey Oswald działał sam.",
+    "source": "https://www.archives.gov/research/jfk/warren-commission-report/chapter-7.html",
+    "extra": "https://ford.blogs.archives.gov/2023/11/29/warren-commission/"
+  },
+  {
+    "id": 279,
+    "category": "Historia",
+    "question": "Ilu strzelców w Dallas uznała za wysoce prawdopodobnych komisja Izby Reprezentantów na podstawie analizy akustycznej w raporcie z 1979 r.?",
+    "answer": 2,
+    "explanation": "Dwóch. To wniosek tej komisji. Późniejsze analizy zakwestionowały dowód akustyczny.",
+    "source": "https://www.archives.gov/files/research/mlk/releases/2025/0721/07166993_hcsa_report_1976_1979_jfk.pdf#page=26",
+    "extra": "https://www.nationalacademies.org/publications/10264"
+  },
+  {
+    "id": 280,
+    "category": "Popkultura",
+    "question": "Ilu panów tworzyło ekipę, która w 1991 roku ujawniła, jak przez lata robiła kręgi w angielskim zbożu pod osłoną nocy?",
+    "answer": 2,
+    "explanation": "Doug Bower i Dave Chorley. Do kontaktu z inną cywilizacją wystarczała im deska i sznur.",
+    "source": "https://www.washingtonpost.com/archive/politics/1991/09/11/artists-claim-they-made-mystery-crop-circles/a0a5503e-2a38-4223-80e1-5684c43561ac/",
+    "extra": "https://open-data.spr.ac.uk/sites/default/files/ebook/article/crop_circles-506.pdf#page=2"
+  },
+  {
+    "id": 281,
+    "category": "Popkultura",
+    "question": "Ile żywych potworów pływa na słynnym „zdjęciu chirurga” z Loch Ness z 1934 roku według relacji współtwórców mistyfikacji?",
+    "answer": 0,
+    "explanation": "Szyję potwora przytwierdzono do zabawkowej łodzi podwodnej.",
+    "source": "https://people.math.harvard.edu/archive/xb_spring_02/homework/loch_mystery.pdf#page=3",
+    "extra": "https://hoaxes.org/photo_database/fulltext/P30"
+  },
+  {
+    "id": 282,
+    "category": "Muzyka",
+    "question": "Ilu Beatlesów idzie boso po pasach na okładce „Abbey Road”?",
+    "answer": 1,
+    "explanation": "Tylko Paul. Zwolennicy teorii o jego rzekomej śmierci uznali brak butów za poszlakę.",
+    "source": "https://www.paulmccartney.com/news/you-gave-me-the-answer-paul-is-live",
+    "extra": "https://www.smoothradio.com/artists/beatles/abbey-road-album-cover-meaning-facts/"
+  },
+  {
+    "id": 283,
+    "category": "Historia",
+    "question": "Ile stron Wielkiej Pieczęci USA pokazuje odwrotna strona banknotu jednodolarowego?",
+    "answer": 2,
+    "explanation": "Obie. Z jednej strony orzeł, z drugiej piramida z okiem, ulubienica tropicieli iluminatów.",
+    "source": "https://www.uscurrency.gov/sites/default/files/downloadable-materials/files/1_1963-present_features.pdf#page=1",
+    "extra": "https://www.uscurrency.gov/history"
+  },
+  {
+    "id": 284,
+    "category": "Nauka",
+    "question": "Ilu podmuchów wiatru potrzebowali astronauci Apollo 11, żeby flaga na Księżycu pozostała rozpostarta?",
+    "answer": 0,
+    "explanation": "W górną krawędź wsunęli poziomy pręt. Fałdy materiału dopełniły iluzji.",
+    "source": "https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/a11_h_40_5875.html",
+    "extra": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_11_30th.html"
+  },
+  {
+    "id": 285,
+    "category": "Sport",
+    "question": "Ile piłek golfowych wybił Alan Shepard podczas pobytu na Księżycu?",
+    "answer": 2,
+    "explanation": "Dwie. Główkę kija zamocował na trzonku narzędzia do pobierania próbek.",
+    "source": "https://www.nasa.gov/history/50-years-ago-apollo-14-lands-at-fra-mauro/",
+    "extra": "https://science.nasa.gov/image-article/apod-2026-january-17-apollo-14-a-view-from-antares/"
+  },
+  {
+    "id": 286,
+    "category": "Popkultura",
+    "question": "Ilu twórców Batmana wymienia formuła „Batman created by” po zmianie napisów w 2015 r.?",
+    "answer": 2,
+    "explanation": "Boba Kane’a i Billa Fingera. Na oficjalne uznanie wkładu Fingera trzeba było czekać dekady.",
+    "source": "https://icv2.com/articles/news/view/32865/dc-gives-bill-finger-creator-credit",
+    "extra": "https://knowledge.wharton.upenn.edu/article/the-dark-knights-dark-secret-bill-fingers-uncredited-role-in-the-story-of-batman/"
+  },
+  {
+    "id": 287,
+    "category": "Literatura",
+    "question": "Ilu Robinów towarzyszyło Batmanowi w jego komiksowym debiucie w 1939 roku?",
+    "answer": 0,
+    "explanation": "Dick Grayson pojawił się dopiero w następnym roku, w numerze 38 „Detective Comics”.",
+    "source": "https://www.history.com/this-day-in-history/march-30/batman-comic-debuts-1939",
+    "extra": "https://www.dc.com/blog/2019/03/20/batman-a-history-of-heroics-1940s-1950s"
+  },
+  {
+    "id": 288,
+    "category": "Popkultura",
+    "question": "Ile wrodzonych nadprzyrodzonych mocy ma Bruce Wayne w klasycznym opisie Batmana przez DC?",
+    "answer": 0,
+    "explanation": "Trening, detektywistyczny talent i bardzo zasobny portfel wystarczą.",
+    "source": "https://www.dc.com/characters/batman?id=17",
+    "extra": "https://www.ebsco.com/research-starters/film/batman-fictional-character/"
+  },
+  {
+    "id": 289,
+    "category": "Literatura",
+    "question": "Ile różnych numerów telefonu udostępniło DC czytelnikom głosującym nad losem Jasona Todda w 1988 roku?",
+    "answer": 2,
+    "explanation": "Jeden za ocaleniem Robina, drugi za jego śmiercią. Zdecydowała różnica 72 głosów.",
+    "source": "https://www.dc.com/blog/2020/10/12/how-a-death-in-the-family-shook-the-world",
+    "extra": "https://www.dc.com/blog/2026-02-06/can-you-explain-the-poll-that-decided-jason-todd-s-fate"
+  },
+  {
+    "id": 290,
+    "category": "Seriale",
+    "question": "W ilu komiksach DC wystąpiła Harley Quinn przed debiutem w animowanym serialu o Batmanie w 1992 roku?",
+    "answer": 0,
+    "explanation": "Zaczęła od odcinka „Joker’s Favor”. Dopiero potem trafiła na papier.",
+    "source": "https://www.dc.com/blog/2019/05/22/brilliant-women-of-batman-harley-quinn-comes-into-her-own",
+    "extra": "https://www.comics.org/character/6178/"
+  },
+  {
+    "id": 291,
+    "category": "Seriale",
+    "question": "Ile aktorek grało Kobietę-Kota w odcinkach serialu „Batman” z Adamem Westem z lat 1966–1968?",
+    "answer": 2,
+    "explanation": "Julie Newmar i Eartha Kitt. Lee Meriwether grała w filmie kinowym.",
+    "source": "https://goldenglobes.com/vertical-gallery/no-bat-without-cat-82-years-iconic-catwoman-performances/",
+    "extra": "https://en.wikipedia.org/wiki/Catwoman_in_other_media"
+  },
+  {
+    "id": 292,
+    "category": "Film",
+    "question": "Ilu różnych reżyserów nakręciło łącznie „Batmana” z 1989 roku i „Powrót Batmana” z 1992 roku?",
+    "answer": 1,
+    "explanation": "Oba filmy wyreżyserował Tim Burton. W obu pod maską krył się Michael Keaton.",
+    "source": "https://www.dc.com/movies/batman-returns-1992",
+    "extra": "https://www.dc.com/blog/2024/09/18/how-to-watch-batman-s-live-action-movies-in-order"
+  },
+  {
+    "id": 293,
+    "category": "Film",
+    "question": "Ile Oscarów zdobył „Mroczny Rycerz” Christophera Nolana?",
+    "answer": 2,
+    "explanation": "Za rolę drugoplanową Heatha Ledgera i za montaż dźwięku.",
+    "source": "https://www.oscars.org/oscars/ceremonies/2009",
+    "extra": "https://www.theguardian.com/film/interactive/2009/feb/23/oscars-interactive-results"
+  },
+  {
+    "id": 294,
+    "category": "Film",
+    "question": "Ile Oscarów zdobył „Powrót Batmana” z Dannym DeVito jako Pingwinem?",
+    "answer": 0,
+    "explanation": "Nominacje za charakteryzację i efekty wizualne nie przełożyły się na statuetki.",
+    "source": "https://www.oscars.org/oscars/ceremonies/1993",
+    "extra": "https://www.imdb.com/title/tt0103776/awards/"
+  },
+  {
+    "id": 295,
+    "category": "Film",
+    "question": "Ile Oscarów zdobył „Batman” z Jackiem Nicholsonem w roli Jokera?",
+    "answer": 1,
+    "explanation": "Jednego za scenografię. Gotham zbudowali Anton Furst i Peter Young wraz z ekipą.",
+    "source": "https://www.oscars.org/oscars/ceremonies/1990",
+    "extra": "https://www.youtube.com/watch?v=vbePj-sKV8w"
+  },
+  {
+    "id": 296,
+    "category": "Gry",
+    "question": "W ilu z gier „Arkham Asylum” i „Arkham City” można samemu prowadzić Batmobil?",
+    "answer": 0,
+    "explanation": "Rocksteady oddało graczom kierownicę dopiero w „Arkham Knight”.",
+    "source": "https://www.dc.com/blog/2014/03/04/warner-bros-interactive-entertainment-announces-batmantm-arkham-knight",
+    "extra": "https://news.xbox.com/en-us/2014/03/04/games-batman-arkham-knight-trailer/?ver=3.7.1"
+  },
+  {
+    "id": 297,
+    "category": "Gry",
+    "question": "Ilu z odtwórców głównych ról Batmana i Jokera w angielskiej wersji gry „Arkham Asylum” grało Luke’a Skywalkera w oryginalnej trylogii filmowej?",
+    "answer": 1,
+    "explanation": "Mark Hamill użyczył głosu Jokerowi. Batmanem był Kevin Conroy.",
+    "source": "https://www.jp.square-enix.com/company/en/news/2009/download/20090924en_36.pdf#page=2",
+    "extra": "https://www.videogamer.com/news/mark-hamill-to-voice-the-joker-in-arkham-asylum/"
+  },
+  {
+    "id": 298,
+    "category": "Film",
+    "question": "Ile reszek ma moneta Harveya Denta w „Mrocznym Rycerzu”?",
+    "answer": 0,
+    "explanation": "Po obu stronach jest głowa. Dopiero osmalenie jednej strony sprawia, że rzut przestaje być ustawką.",
+    "source": "https://www.tandfonline.com/doi/full/10.1080/10383441.2015.1096985",
+    "extra": "https://www.dc.com/blog/2022/09/21/making-a-dent-twenty-two-facts-about-two-face"
+  },
+  {
+    "id": 299,
+    "category": "Seriale",
+    "question": "Batgirl i Catwoman. Ile z nich to córki komisarza Gordona w serialu „Batman: The Animated Series”?",
+    "answer": 1,
+    "explanation": "Tylko Batgirl, czyli Barbara Gordon. Catwoman to Selina Kyle.",
+    "source": "https://dcanimated.com/btas/bios/batman-the-animated-series-barbara-gordon-batgirl/",
+    "extra": "https://dcanimated.com/btas/bios/batman-the-animated-series-commissioner-james-gordon/"
+  },
+  {
+    "id": 300,
+    "category": "Historia",
+    "question": "Ile razy Ted Bundy uciekł z aresztu w Kolorado w samym 1977 roku?",
+    "answer": 2,
+    "explanation": "W czerwcu wyskoczył z okna biblioteki sądowej w Aspen. W grudniu wydostał się przez sufit celi.",
+    "source": "https://vault.fbi.gov/Ted%20Bundy%20/ted-bundy-part-04#page=20",
+    "extra": "https://abcnews.com/amp/US/timeline-ted-bundys-brutal-crimes/story?id=61077236"
+  },
+  {
+    "id": 301,
+    "category": "Historia",
+    "question": "Ilu ze sprawców ataków snajperskich pod Waszyngtonem w 2002 roku było w chwili zatrzymania niepełnoletnich?",
+    "answer": 1,
+    "explanation": "Lee Boyd Malvo miał 17 lat. John Allen Muhammad był dorosły.",
+    "source": "https://www.fbi.gov/history/cases-and-criminals/beltway-dc-snipers",
+    "extra": "https://www.washingtonpost.com/archive/lifestyle/2002/10/25/sniper-case-cracked-police-say/c671b163-9130-4c6c-a029-ddbc40ced4b2/"
+  },
+  {
+    "id": 302,
+    "category": "Historia",
+    "question": "Ilu sprawców skazano do końca 2020 roku za kanoniczne morderstwa przypisywane Zodiakowi w Kalifornii?",
+    "answer": 0,
+    "explanation": "W 2020 roku udało się odczytać jeden z szyfrów. Do wyroku w sprawie zabójstw to nie doprowadziło.",
+    "source": "https://archives.fbi.gov/archives/news/stories/2007/march/zodiac_030207",
+    "extra": "https://www.cbsnews.com/news/zodiac-killer-cipher-solved-amateur-codebreakers-51-years/"
+  },
+  {
+    "id": 303,
+    "category": "Popkultura",
+    "question": "Ile różnych postaci klaunów o własnych imionach stworzył John Wayne Gacy?",
+    "answer": 2,
+    "explanation": "Pogo i Patches. Oba kostiumy należały do tego samego człowieka.",
+    "source": "https://people.com/devil-in-disguise-john-wayne-gacy-fact-vs-fiction-11832188",
+    "extra": "https://en.wikipedia.org/wiki/John_Wayne_Gacy"
+  },
+  {
+    "id": 304,
+    "category": "Historia",
+    "question": "Ile dyskietek z lutego 2005 r. wystarczyło policji, żeby wpaść na trop sprawcy znanego jako BTK?",
+    "answer": 1,
+    "explanation": "Jedna. Metadane dokumentu naprowadziły śledczych na imię Dennis i kościół w Wichita.",
+    "source": "https://www.rcfl.gov/file-repository/rcfl_nat_annual05.pdf#page=13",
+    "extra": "https://www.publications.gc.ca/collections/collection_2021/grc-rcmp/JS62-126-69-1-eng.pdf#page=17"
+  },
+  {
+    "id": 305,
+    "category": "Historia",
+    "question": "Ile kar śmierci wymierzono Gary’emu Ridgwayowi po ugodzie z prokuraturą w 2003 roku?",
+    "answer": 0,
+    "explanation": "Przyznał się do 48 zabójstw. W zamian prokuratura odstąpiła od żądania kary śmierci.",
+    "source": "https://www.historylink.org/File/4262",
+    "extra": "https://www.courts.wa.gov/content/PublicUpload/eclips/2014%2002%2012%20Inslee%20halts%20executions%20impact%20on%20current%20cases%20may%20be%20minimal.pdf#page=9"
+  },
+  {
+    "id": 306,
+    "category": "Historia",
+    "question": "Za zabójstwo ilu osób sądzono Eda Geina w procesie w 1968 roku?",
+    "answer": 1,
+    "explanation": "Proces dotyczył śmierci Bernice Worden. Gein przyznał się także do zabicia Mary Hogan.",
+    "source": "https://www.historyvshollywood.com/reelfaces/monster-the-ed-gein-story/",
+    "extra": "https://www.history.com/this-day-in-history/November-16/ed-gein-kills-final-victim-bernice-worden"
+  },
+  {
+    "id": 307,
+    "category": "Film",
+    "question": "Ile Oscarów dostał film „Monster” o Aileen Wuornos?",
+    "answer": 1,
+    "explanation": "Statuetkę odebrała Charlize Theron za główną rolę.",
+    "source": "https://www.oscars.org/oscars/ceremonies/2004",
+    "extra": "https://www.youtube.com/watch?v=Z4_V1bWZR50"
+  },
+  {
+    "id": 308,
+    "category": "Seriale",
+    "question": "Ilu agentów FBI jeździ w pierwszym sezonie „Mindhunter” po więzieniach, żeby wspólnie prowadzić wywiady z seryjnymi mordercami?",
+    "answer": 2,
+    "explanation": "Holden Ford i Bill Tench. W badaniach pomaga im psycholożka Wendy Carr.",
+    "source": "https://www.netflix.com/title/80114855",
+    "extra": "https://media.netflix.com/en/only-on-netflix/80114855"
+  },
+  {
+    "id": 309,
+    "category": "Historia",
+    "question": "Za ile fałszerstw, oprócz piętnastu zabójstw, skazano lekarza Harolda Shipmana w 2000 roku?",
+    "answer": 1,
+    "explanation": "Za jedno. Chodziło o testament Kathleen Grundy.",
+    "source": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/264137/695.pdf#page=15",
+    "extra": "https://www.rte.ie/news/2000/0131/5382-doctor/"
+  },
+  {
+    "id": 310,
+    "category": "Historia",
+    "question": "Ilu z dwóch skazanych morderców, Teda Bundy’ego i Harolda Shipmana, trafiło na listę dziesięciu najbardziej poszukiwanych zbiegów FBI?",
+    "answer": 1,
+    "explanation": "Bundy znalazł się na niej w 1978 roku. Shipmana osądzono w Anglii.",
+    "source": "https://www.fbi.gov/news/stories/serial-killers-part-3-ted-bundys-campaign-of-terror1",
+    "extra": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/264137/695.pdf#page=15"
   }
 ]

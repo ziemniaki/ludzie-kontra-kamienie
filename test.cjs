@@ -117,6 +117,11 @@ for(const [id,topic] of [[502,/zakwas/],[503,/Webba/],[504,/CC BY/]]){
  const q=reviewed.find(x=>x.id===id)
  assert.match(q.explanation,topic)
 }
-assert.deepEqual([0,1,2].map(n=>data.filter(q=>q.answer===n).length),[187,186,187])
-assert.equal(data.length,560)
+assert.deepEqual([0,1,2].map(n=>data.filter(q=>q.id<=560&&q.answer===n).length),[187,186,187])
+const ninth=data.slice(560,610)
+assert.deepEqual(ninth.map(q=>q.id),Array.from({length:50},(_,i)=>561+i))
+assert(ninth.every(q=>q.question.endsWith("?")&&q.explanation.trim()))
+for(const c of categories)assert.equal(ninth.filter(q=>q.category===c).length,2,c)
+assert.deepEqual([0,1,2].map(n=>data.filter(q=>q.answer===n).length),[204,203,203])
+assert.equal(data.length,610)
 console.log('OK',data.length,'pytań,',categories.size,'kategorii')

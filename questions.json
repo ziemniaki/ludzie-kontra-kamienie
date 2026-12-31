@@ -4699,5 +4699,405 @@
     "explanation": "Zespół zdobył 81 punktów w półfinale i zajął 11. miejsce. Do finału awansowała pierwsza dziesiątka.",
     "source": "https://eurovisionworld.com/eurovision/poland",
     "extra": "https://www.youtube.com/watch?v=tkf5J5b_aBQ"
+  },
+  {
+    "id": 561,
+    "category": "Sport",
+    "question": "Ile punktów dostaje drużyna broniąca za zwykłe safety w NFL podczas akcji z gry, poza próbą podwyższenia?",
+    "answer": 2,
+    "explanation": "Safety daje obronie dwa punkty. Po nim przeciwnicy wznawiają grę kopnięciem.",
+    "source": "https://operations.nfl.com/media/gsaaatbb/2023-rulebook.pdf#page=48"
+  },
+  {
+    "id": 562,
+    "category": "Codzienność",
+    "question": "Ile przycisków do klikania miała oryginalna mysz komputerowa dołączana do pierwszego komputera Apple Macintosh z 1984 roku?",
+    "answer": 1,
+    "explanation": "Mysz do pierwszego Macintosha miała jeden szeroki przycisk.",
+    "source": "https://mouse.museum/en/mice/apple-macintosh-m0100/index.html"
+  },
+  {
+    "id": 563,
+    "category": "Transport",
+    "question": "Ile okrągłych kierownic (kół kierownicy) miał pierwszy samochód benzynowy świata — trójkołowy Benz Patent-Motorwagen z 1886 roku?",
+    "answer": 0,
+    "explanation": "Benz zastosował ręczną dźwignię, która skręcała przednie koło trójkołowca.",
+    "source": "https://petersen.org/pages/petersen-vehicle/1886-benz-patent-motorwagen-replica-1"
+  },
+  {
+    "id": 564,
+    "category": "Seriale",
+    "question": "Ile sezonów liczył kultowy serial science fiction „Firefly” Jossa Whedona przed skasowaniem go przez telewizję Fox?",
+    "answer": 1,
+    "explanation": "Powstał tylko jeden sezon (14 odcinków), z czego stacja wyemitowała pierwotnie jedynie 11, w dodatku w pomieszanej kolejności.",
+    "source": "https://www.space.com/entertainment/space-movies-shows/firefly-is-getting-an-animated-series-featuring-the-original-cast-and-were-all-shiny-with-anticipation"
+  },
+  {
+    "id": 565,
+    "category": "Biologia",
+    "question": "Ile rodzajów jąder komórkowych występuje jednocześnie w typowej komórce pantofelka?",
+    "answer": 2,
+    "explanation": "Duży makronukleus steruje bieżącym metabolizmem komórki, a mały mikronukleus odpowiada za rozmnażanie płciowe.",
+    "source": "https://openstax.org/books/biology/pages/23-3-groups-of-protists"
+  },
+  {
+    "id": 566,
+    "category": "Historia",
+    "question": "Ilu oskarżonych spalono na stosie podczas słynnych procesów o czary w Salem w latach 1692–1693?",
+    "answer": 0,
+    "explanation": "Wbrew powszechnemu skojarzeniu w Salem nikogo nie spalono — dziewiętnaście osób powieszono, jednego mężczyznę zmiażdżono kamieniami, a kilka osób zmarło w więzieniu.",
+    "source": "https://salemwitchmuseum.com/faqs-/"
+  },
+  {
+    "id": 567,
+    "category": "Anime i manga",
+    "question": "Ile razy w głównej linii czasu oryginalnej, 42-tomowej mangi „Dragon Ball” Son Goku osobiście zabił Freezera?",
+    "answer": 0,
+    "explanation": "Freezer przeżył porażkę na Namek i wybuch planety — jako cyborg przyleciał na Ziemię, gdzie ostatecznie zabił go Trunks z przyszłości.",
+    "source": "https://en.dragon-ball-official.com/news/01_2350.html"
+  },
+  {
+    "id": 568,
+    "category": "Muzyka i film",
+    "question": "Ile konkursowych statuetek Oscara (nie licząc nagród honorowych) zdobył w całej swojej karierze Charlie Chaplin?",
+    "answer": 1,
+    "explanation": "Chaplin zdobył konkursowego Oscara za muzykę do „Świateł rampy”. Film z 1952 roku trafił do kin w Los Angeles dopiero w 1972 roku.",
+    "source": "https://en.wikipedia.org/wiki/Limelight_%281952_film%29"
+  },
+  {
+    "id": 569,
+    "category": "Architektura",
+    "question": "Ile niezależnych spiralnych biegów schodów oplata wspólną oś słynnej klatki schodowej w zamku Chambord?",
+    "answer": 2,
+    "explanation": "To słynna podwójna spirala łączona z wpływem Leonarda da Vinci — oba biegi owijają się wokół pustego rdzenia i nie krzyżują się ze sobą.",
+    "source": "https://www.chambord.org/en/le-domaine/le-chateau-et-ses-abords/le-chateau/les-incontournables"
+  },
+  {
+    "id": 570,
+    "category": "Ciało człowieka",
+    "question": "Ile żył przebiega wewnątrz prawidłowej ludzkiej pępowiny?",
+    "answer": 1,
+    "explanation": "W prawidłowej pępowinie biegną trzy naczynia: dwie tętnice oraz tylko jedna żyła, która dostarcza natlenowaną krew od łożyska do płodu.",
+    "source": "https://my.clevelandclinic.org/health/articles/single-umbilical-artery"
+  },
+  {
+    "id": 571,
+    "category": "Seriale",
+    "question": "Ile razy w całym ośmiosezonowym serialu „Dr House” (2004–2012) ostateczną, trafną diagnozą pacjenta okazał się toczeń — mimo słynnego hasła „To nigdy nie jest toczeń”?",
+    "answer": 1,
+    "explanation": "Zdarzyło się to jeden jedyny raz, w ósmym odcinku czwartego sezonu u iluzjonisty — House skomentował to słynnym zdaniem, że wreszcie trafił mu się przypadek tocznia.",
+    "source": "https://www.youtube.com/watch?v=1dWClxPGP2Q"
+  },
+  {
+    "id": 572,
+    "category": "Astronomia",
+    "question": "Ilu spośród dwunastu astronautów programu Apollo, którzy stanęli na powierzchni Księżyca, miało doktorat z geologii?",
+    "answer": 1,
+    "explanation": "Harrison Schmitt z misji Apollo 17 był jedynym geologiem wśród dwunastu ludzi, którzy chodzili po Księżycu.",
+    "source": "https://science.nasa.gov/blogs/notes-from-the-field/2018/02/05/the-footsteps-of-apollo-astronauts/"
+  },
+  {
+    "id": 573,
+    "category": "Popkultura",
+    "question": "Ilu solistów do końca 2025 roku dwukrotnie wygrało Eurowizję jako wykonawcy?",
+    "answer": 2,
+    "explanation": "Irlandczyk Johnny Logan (1980 i 1987) oraz Szwedka Loreen (2012 i 2023).",
+    "source": "https://www.guinnessworldrecords.com/world-records/750389-most-wins-of-the-eurovision-song-contest-by-a-performer"
+  },
+  {
+    "id": 574,
+    "category": "Muzyka i film",
+    "question": "Ile sekund oryginalnej muzyki skomponowanej specjalnie przez Alexa Northa znalazło się ostatecznie w kinowej wersji „2001: Odysei kosmicznej” Stanleya Kubricka?",
+    "answer": 0,
+    "explanation": "Kubrick zrezygnował z partytury Northa. W filmie słychać m.in. utwory Richarda Straussa, Johanna Straussa syna i Györgya Ligetiego.",
+    "source": "https://www.slashfilm.com/535505/original-2001-score/"
+  },
+  {
+    "id": 575,
+    "category": "Kuchnia",
+    "question": "Ile gatunków zbóż wymienia bawarskie prawo czystości piwa z 1516 roku wśród dozwolonych składników?",
+    "answer": 1,
+    "explanation": "Z wymienionych składników tylko jęczmień jest zbożem. Pozostałe to chmiel i woda.",
+    "source": "https://www.beerandbrewing.com/dictionary/7SMpZlapQl"
+  },
+  {
+    "id": 576,
+    "category": "Sztuka",
+    "question": "Ile wersji „Madonny wśród skał” Leonarda da Vinci i jego warsztatu znajduje się łącznie w Luwrze i londyńskiej National Gallery?",
+    "answer": 2,
+    "explanation": "Starsza wersja wisi w paryskim Luwrze, a późniejsza — różniąca się m.in. gestem anioła i obecnością aureoli — w londyńskiej National Gallery.",
+    "source": "https://www.nationalgallery.org.uk/about-us/press-and-media/press-releases-archive/leonardo-s-virgin-of-the-rocks-paintings-united"
+  },
+  {
+    "id": 577,
+    "category": "Moda",
+    "question": "Ile zamków błyskawicznych ma rozporek męskich dżinsów Levi’s 501 Original?",
+    "answer": 0,
+    "explanation": "Rozporek modelu 501 Original zapina się na guziki.",
+    "source": "https://www.levi.com/US/en_US/clothing/men/jeans/straight/501-original-mens-jeans/p/005013306"
+  },
+  {
+    "id": 578,
+    "category": "Film",
+    "question": "Ilu aktorów w całej historii Oscarów (do końca 2025 roku) zdobyło pośmiertnie konkursową statuetkę w kategoriach aktorskich?",
+    "answer": 2,
+    "explanation": "Wyłącznie Peter Finch (w 1977 r. za „Sieć”) oraz Heath Ledger (w 2009 r. za „Mrocznego Rycerza”). James Dean czy Chadwick Boseman skończyli na nominacjach.",
+    "source": "https://www.buzzfeed.com/spenceralthouse/wild-academy-awards-records-and-facts"
+  },
+  {
+    "id": 579,
+    "category": "Sztuka",
+    "question": "Ile pełnych lat upłynęło od kradzieży „Mony Lisy” z Luwru w 1911 roku do jej odzyskania?",
+    "answer": 2,
+    "explanation": "Obraz zniknął w sierpniu 1911 roku. Odzyskano go we Florencji w grudniu 1913 roku.",
+    "source": "https://www.pbs.org/wnet/secrets/mona-lisa-mystery-theft-mona-lisa-louvre/1769/"
+  },
+  {
+    "id": 580,
+    "category": "Transport",
+    "question": "Ile cylindrów miał silnik każdego seryjnego Polskiego Fiata 126p, czyli „Malucha”?",
+    "answer": 2,
+    "explanation": "Wszystkie seryjne wersje (600, 650 oraz chłodzony cieczą BIS) napędzał dwucylindrowy silnik umieszczony z tyłu pojazdu.",
+    "source": "https://powiat.koszalin.pl/wp-content/uploads/2021/01/zabytki-techniki-rzemioslo-art.-publikacja-2020.pdf#page=76"
+  },
+  {
+    "id": 581,
+    "category": "Przyroda",
+    "question": "Ile razy w ciągu życia zakwita pojedyncza rozeta agawy amerykańskiej?",
+    "answer": 1,
+    "explanation": "Rośnie nawet kilkadziesiąt lat, po czym wypuszcza jeden kilkumetrowy pęd kwiatostanowy, zakwita po raz pierwszy i ostatni, a potem umiera.",
+    "source": "https://plants.ces.ncsu.edu/plants/agave-americana/common-name/century-plant/"
+  },
+  {
+    "id": 582,
+    "category": "Budownictwo",
+    "question": "Ile rzędów całych cegieł ułożonych wzdłuż ściany tworzy grubość tradycyjnego muru „na pół cegły”?",
+    "answer": 1,
+    "explanation": "Cegły leżą w jednym rzędzie. W typowej polskiej cegle o długości 25 cm szerokość wynosi 12 cm i to ona wyznacza grubość muru.",
+    "source": "https://zawodowe.edu.pl/wiki/bud-12/grubosc-muru-z-cegly/"
+  },
+  {
+    "id": 583,
+    "category": "Nauka",
+    "question": "Jedna moneta toczy się bez poślizgu po zewnętrznej krawędzi drugiej, identycznej i nieruchomej. Ile pełnych obrotów wokół własnej osi wykona podczas jednego okrążenia, gdy patrzymy z góry ze stałego miejsca?",
+    "answer": 2,
+    "explanation": "Środek ruchomej monety zatacza okrąg o promieniu równym średnicy monety. Długość tej drogi to dwa obwody monety.",
+    "source": "https://mathworld.wolfram.com/CoinParadox.html"
+  },
+  {
+    "id": 584,
+    "category": "Architektura",
+    "question": "Ile pomieszczeń mieszkalnych kryje się za pięciokondygnacyjną wiktoriańską fasadą kamienic pod adresem 23 i 24 Leinster Gardens w Londynie?",
+    "answer": 0,
+    "explanation": "To XIX-wieczna atrapa z zamalowanymi oknami, postawiona wyłącznie po to, by zasłonić wykop linii metra. Za murem jest pusta przestrzeń nad torami.",
+    "source": "https://londonist.com/2014/01/sherlock-locations-leinster-gardens"
+  },
+  {
+    "id": 585,
+    "category": "Moda",
+    "question": "Ile szlufek na pasek mają klasyczne spodnie od męskiego smokingu zgodnie z tradycyjnymi zasadami dress code’u black tie?",
+    "answer": 0,
+    "explanation": "Spodnie smokingowe nie mają szlufek i nie nosi się do nich paska — utrzymują je szelki lub boczne regulatory, a talię przykrywa pas smokingowy albo kamizelka.",
+    "source": "https://www.menswearhouse.com/o/black-tuxedo-pants"
+  },
+  {
+    "id": 586,
+    "category": "Geografia",
+    "question": "Z iloma niepodległymi państwami Hiszpania ma wspólną granicę lądową na kontynencie afrykańskim?",
+    "answer": 1,
+    "explanation": "Z Marokiem — granica otacza hiszpańskie eksklawy Ceutę, Melillę oraz malutki półwysep Peñón de Vélez de la Gomera.",
+    "source": "https://research.europarl.europa.eu/EPRS_BRI%282026%29791481?locale=EN"
+  },
+  {
+    "id": 587,
+    "category": "Kuchnia",
+    "question": "Ile razy destyluje się obowiązkowo wino w miedzianym alembiku podczas produkcji oryginalnego francuskiego koniaku (Cognac AOC)?",
+    "answer": 2,
+    "explanation": "Podwójna destylacja w miedzianym alembiku szarenteńskim to ścisły wymóg prawny apelacji — pierwsze przejście daje tzw. brouillis, a dopiero drugie właściwy destylat.",
+    "source": "https://www.cognac.fr/en/home-page/"
+  },
+  {
+    "id": 588,
+    "category": "Przyroda",
+    "question": "Ile razy w ciągu roku Słońce znajduje się na niebie nad Polską dokładnie w zenicie (pionowo nad głową, pod kątem 90 stopni)?",
+    "answer": 0,
+    "explanation": "Słońce stoi w zenicie wyłącznie w pasie międzyzwrotnikowym (między zwrotnikiem Raka a Koziorożca) — w Polsce nigdy nie świeci pionowo z góry.",
+    "source": "https://zpe.gov.pl/watek/LP17aeKqhK/4/a/4-dlaczego-mamy-pory-roku-ruch-obiegowy-ziemi/DxcY2iA3R"
+  },
+  {
+    "id": 589,
+    "category": "Astronomia",
+    "question": "Ile pełnych dób słonecznych (cykli od południa do kolejnego południa) mieści się w jednym pełnym roku na planecie Merkury?",
+    "answer": 0,
+    "explanation": "Przez rezonans orbitalny 3:2 doba słoneczna na Merkurym trwa ok. 176 dni ziemskich, czyli dokładnie dwa tamtejsze lata — w jednym roku nie mieści się ani jedna pełna doba.",
+    "source": "https://science.nasa.gov/mercury/facts/"
+  },
+  {
+    "id": 590,
+    "category": "Gry",
+    "question": "Ile oddzielnych, prawdziwych oczu wystarczy utworzyć jednej połączonej grupie kamieni w go, by nie można jej było zbić?",
+    "answer": 2,
+    "explanation": "Dwa prawdziwe oczy zapewniają życie grupy. Przeciwnik musiałby zamknąć oba w tym samym ruchu.",
+    "source": "https://en.wikipedia.org/wiki/Go_%28game%29"
+  },
+  {
+    "id": 591,
+    "category": "Literatura",
+    "question": "Ile razy w oryginalnej powieści „Drakula” (1897) Brama Stokera światło słoneczne pali skórę albo zabija tytułowego wampira?",
+    "answer": 0,
+    "explanation": "W powieści światło dnia ogranicza moce hrabiego, ale nie powoduje oparzeń ani śmierci.",
+    "source": "https://www.theparisreview.org/blog/2016/10/27/something-blood-part-1/"
+  },
+  {
+    "id": 592,
+    "category": "Zwierzęta",
+    "question": "Ile funkcjonalnych palców zakończonych kopytem ma w jednej nodze współczesny koń?",
+    "answer": 1,
+    "explanation": "W toku ewolucji koniom został po jednym palcu w każdej nodze — kopyto to w gruncie rzeczy gigantyczny paznokieć środkowego palca.",
+    "source": "https://www.floridamuseum.ufl.edu/fossil-horses/amazing-feets/"
+  },
+  {
+    "id": 593,
+    "category": "Kuchnia polska",
+    "question": "Ile kilogramów cukru wchodzi w skład słynnego polskiego przepisu na domowy bimber zakodowanego datą bitwy pod Grunwaldem (1410)?",
+    "answer": 1,
+    "explanation": "Pierwsza cyfra daty 1410 odpowiada w tej ludowej mnemotechnice kilogramowi cukru.",
+    "source": "https://angora24.pl/lifestyle/ksiazki/co-maja-wspolnego-bimber-i-bitwa-pod-grunwaldem"
+  },
+  {
+    "id": 594,
+    "category": "Zwierzęta",
+    "question": "Ile razy w swoim dorosłym życiu (po przeobrażeniu w uskrzydlone imago) przyjmuje pokarm owad zwany jętką?",
+    "answer": 0,
+    "explanation": "Dorosłe jętki żyją od kilku godzin do paru dni i mają uwsteczniony aparat gębowy — nie jedzą ani razu, bo istnieją już tylko po to, by się rozmnożyć.",
+    "source": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/flies/mayfly"
+  },
+  {
+    "id": 595,
+    "category": "Muzyka",
+    "question": "Ile pełnych albumów studyjnych wydał w trakcie swojej działalności kultowy punkowy zespół Sex Pistols?",
+    "answer": 1,
+    "explanation": "Wyłącznie „Never Mind the Bollocks, Here’s the Sex Pistols” z 1977 roku — jedna jedyna płyta studyjna wystarczyła, by wywrócić historię rocka do góry nogami.",
+    "source": "https://www.rhino.com/product/never-mind-the-bollocks-heres-the-sex-pistols?from=Music"
+  },
+  {
+    "id": 596,
+    "category": "Literatura",
+    "question": "Ilu laureatów literackiego Nobla do końca 2025 roku odmówiło przyjęcia nagrody, jeśli liczymy również odmowę pod przymusem?",
+    "answer": 2,
+    "explanation": "Borys Pasternak początkowo przyjął nagrodę w 1958 roku, ale pod naciskiem władz ZSRR musiał z niej zrezygnować. Jean-Paul Sartre odmówił dobrowolnie w 1964 roku.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5548114/pdf/#page=7"
+  },
+  {
+    "id": 597,
+    "category": "Codzienność",
+    "question": "Ile razy w ciągu doby, od północy do tuż przed kolejną północą, wszystkie trzy płynnie poruszające się wskazówki zegara 12-godzinnego wskazują dokładnie ten sam kierunek?",
+    "answer": 2,
+    "explanation": "Wyłącznie o północy (00:00:00) i w południe (12:00:00). Przy pozostałych dwudziestu spotkaniach godzinowej z minutową wskazówka sekundowa jest zawsze w innym miejscu tarczy.",
+    "source": "https://dennissxz.github.io/data-science-handbook/11-math/90-puzzles.html"
+  },
+  {
+    "id": 598,
+    "category": "Ciało człowieka",
+    "question": "Ile gruczołów łojowych znajduje się w skórze wewnętrznej strony ludzkich dłoni i podeszw stóp?",
+    "answer": 0,
+    "explanation": "Dłonie i podeszwy mają mnóstwo gruczołów potowych, ale zero łojowych i mieszków włosowych — dlatego skóra w tych miejscach się nie przetłuszcza.",
+    "source": "https://my.clevelandclinic.org/health/body/24538-sebaceous-glands"
+  },
+  {
+    "id": 599,
+    "category": "Popkultura",
+    "question": "Ile ust narysowano na klasycznym wizerunku twarzy japońskiej postaci Hello Kitty?",
+    "answer": 0,
+    "explanation": "Klasyczny rysunek przedstawia oczy, nos i wąsy. Sanrio tłumaczy, że każdy może przypisać postaci własny nastrój.",
+    "source": "https://sanrioinccustomercare.zendesk.com/hc/en-us/articles/1260804384949-Why-doesn-t-Hello-Kitty-have-a-mouth"
+  },
+  {
+    "id": 600,
+    "category": "Budownictwo",
+    "question": "Ile gwintów lewoskrętnych posiada klasyczna budowlana śruba rzymska służąca do napinania stalowych lin i ściągów?",
+    "answer": 1,
+    "explanation": "Jeden koniec ma gwint prawy, a drugi lewy — dzięki temu kręcenie środkową tuleją w jedną stronę jednocześnie wciąga obie śruby do środka.",
+    "source": "https://www.p2marine.com/turnbuckles"
+  },
+  {
+    "id": 601,
+    "category": "Biologia",
+    "question": "Z ilu komórek składa się cały organizm gigantycznego morskiego glonu Caulerpa taxifolia, który wygląda jak liściasta paproć i dorasta do kilkudziesięciu centymetrów długości?",
+    "answer": 1,
+    "explanation": "Mimo złożonego wyglądu i wielu jąder wewnątrz, cały ten glon jest jedną gigantyczną, niepodzieloną komórką.",
+    "source": "https://www.guinnessworldrecords.com/world-records/779643-largest-single-celled-organism"
+  },
+  {
+    "id": 602,
+    "category": "Anime i manga",
+    "question": "Ile Notesów Śmierci posiadał jednocześnie bóg śmierci Ryuk w „Death Note”, zanim upuścił jeden z nich do świata ludzi?",
+    "answer": 2,
+    "explanation": "Ryuk miał własny notes oraz drugi, należący wcześniej do Sidoha. To ten drugi znalazł Light.",
+    "source": "https://anime.stackexchange.com/questions/11541/how-did-ryuk-trick-the-king-of-death-gods"
+  },
+  {
+    "id": 603,
+    "category": "Nauka",
+    "question": "Ile wynosi w matematyce wartość wyrażenia 0! (zero silnia)?",
+    "answer": 1,
+    "explanation": "W kombinatoryce 0! oznacza liczbę sposobów ustawienia w szeregu zera przedmiotów — taki pusty układ istnieje dokładnie jeden.",
+    "source": "https://mathworld.wolfram.com/Factorial.html"
+  },
+  {
+    "id": 604,
+    "category": "Kuchnia polska",
+    "question": "Ile jednostek (objętości) wody przypada na jedną jednostkę miodu w tradycyjnym polskim miodzie pitnym zwanym trójniakiem?",
+    "answer": 2,
+    "explanation": "Nazwa wskazuje łączną liczbę części brzeczki: trójniak to 1 część miodu i 2 części wody, podczas gdy dwójniak powstaje w proporcji 1 do 1.",
+    "source": "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20150000029/O/D20150029.pdf#page=3"
+  },
+  {
+    "id": 605,
+    "category": "Historia",
+    "question": "Ilu byłych prezydentów USA zmarło 4 lipca 1826 roku, w pięćdziesiątą rocznicę przyjęcia Deklaracji Niepodległości?",
+    "answer": 2,
+    "explanation": "John Adams i Thomas Jefferson — dwaj ojcowie założyciele i polityczni rywale zmarli w odstępie kilku godzin dokładnie w 50. urodziny USA.",
+    "source": "https://blogs.loc.gov/headlinesandheroes/2022/07/deaths-of-john-adams-and-thomas-jefferson-on-july-4th/"
+  },
+  {
+    "id": 606,
+    "category": "Film",
+    "question": "Ile razy w filmie „Casablanca” (1942) ktokolwiek z bohaterów wypowiada słynne zdanie „Play it again, Sam” („Zagraj to jeszcze raz, Sam”)?",
+    "answer": 0,
+    "explanation": "W filmie pada kilka podobnych próśb o zagranie utworu, ale żadna nie zawiera dokładnie tych słów.",
+    "source": "https://blogs.loc.gov/now-see-hear/2022/03/national-film-registry-celebrating-casablanca-1942/"
+  },
+  {
+    "id": 607,
+    "category": "Sport",
+    "question": "Ile meczów przegrała reprezentacja Nowej Zelandii na piłkarskich Mistrzostwach Świata w RPA w 2010 roku, mimo że odpadła już w fazie grupowej?",
+    "answer": 0,
+    "explanation": "Zremisowała wszystkie trzy spotkania (ze Słowacją, Włochami i Paragwajem) i była jedyną niepokonaną drużyną całego mundialu — nawet mistrzowska Hiszpania przegrała jeden mecz.",
+    "source": "https://www.oceaniafootball.com/cms/wp-content/uploads/2017/02/2010-OFC-Activity-Report.pdf#page=16"
+  },
+  {
+    "id": 608,
+    "category": "Gry",
+    "question": "Ile pikseli szerokości miała słynna ukryta szara kropka w grze „Adventure” na konsolę Atari 2600, uznawana za pierwszy głośny easter egg w historii gier wideo?",
+    "answer": 1,
+    "explanation": "Szara kropka miała szerokość jednego piksela. Była kluczem do ukrytego pokoju z nazwiskiem Warrena Robinetta.",
+    "source": "https://en.wikipedia.org/wiki/Adventure_%281980_video_game%29"
+  },
+  {
+    "id": 609,
+    "category": "Muzyka",
+    "question": "Ile singli Jimiego Hendriksa, wliczając nagrania The Jimi Hendrix Experience, trafiło do pierwszej dziesiątki amerykańskiej listy Billboard Hot 100?",
+    "answer": 0,
+    "explanation": "Najwyżej dotarł singiel „All Along the Watchtower” zespołu The Jimi Hendrix Experience. Zajął 20. miejsce.",
+    "source": "https://www.remindmagazine.com/article/34863/jimi-hendrix-released-his-only-top-40-song-57-years-ago/"
+  },
+  {
+    "id": 610,
+    "category": "Geografia",
+    "question": "Ile razy litera „Q” pojawia się łącznie w angielskich nazwach wszystkich pięćdziesięciu stanów USA?",
+    "answer": 0,
+    "explanation": "Q to jedyna litera angielskiego alfabetu, której brakuje. X znajdziemy w Texas i New Mexico, a Z w Arizona.",
+    "source": "https://pe.usps.com/text/pub28/pub28apb.htm"
   }
 ]

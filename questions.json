@@ -3920,7 +3920,7 @@
     "question": "Ile Nagród Nobla w dziedzinie chemii zdobył Frederick Sanger?",
     "answer": 2,
     "explanation": "W 1958 r. za badania nad strukturą białek, a w 1980 r. za badania nad sekwencjonowaniem DNA.",
-    "source": "https://www.cam.ac.uk/news/dr-frederick-sanger-1918-2013?lang=en"
+    "source": "https://mrclmb.ac.uk/achievements/awards-and-prizes/nobel-prizes/1958-fred-sanger/"
   },
   {
     "id": 465,
@@ -3973,7 +3973,7 @@
   {
     "id": 471,
     "category": "Sport",
-    "question": "Ile kamieni wypuszcza każdy zawodnik czteroosobowej drużyny w jednym endzie curlingu?",
+    "question": "Ile kamieni zagrywa każdy zawodnik w pełnym endzie klasycznego curlingu drużynowego, gdy gra cała czwórka?",
     "answer": 2,
     "explanation": "Dwa; zatem każda drużyna zagrywa osiem kamieni.",
     "source": "https://worldcurling.org/about/curling/"
@@ -3989,7 +3989,7 @@
   {
     "id": 473,
     "category": "Gry",
-    "question": "Z ilu różnych gatunków Pokémonów można otrzymać pierwszego Pokémona od profesora Oaka w Pokémon Yellow?",
+    "question": "Ile gatunków Pokémonów może dostać gracz od profesora Oaka jako swojego pierwszego partnera w grze „Pokémon Yellow”?",
     "answer": 1,
     "explanation": "Pikachu jest przydzielany graczowi zamiast klasycznego wyboru spośród trzech starterów.",
     "source": "https://bulbapedia.bulbagarden.net/wiki/Pikachu_%28Yellow%29",
@@ -4055,7 +4055,7 @@
   {
     "id": 481,
     "category": "Moda",
-    "question": "Ile liter G składa się na klasyczny emblemat Double G domu mody Gucci?",
+    "question": "Ile liter G tworzy klasyczny monogram domu mody Gucci?",
     "answer": 2,
     "explanation": "Dwie, nawiązujące do inicjałów założyciela Guccia Gucciego.",
     "source": "https://www.gucci.com/pl/en_gb/pr/jewellery-watches/silver-jewellery/silver-necklaces/gg-marmont-pendant-necklace-p-770724J84008106"
@@ -4119,7 +4119,7 @@
   {
     "id": 489,
     "category": "Zwierzęta",
-    "question": "Ile palców ma na każdej przedniej kończynie leniwiec dwupalczasty?",
+    "question": "Ile palców ma na każdej przedniej łapie leniwiec z rodzaju Choloepus?",
     "answer": 2,
     "explanation": "Dwa z długimi pazurami; tylne kończyny mają po trzy.",
     "source": "https://nationalzoo.si.edu/animals/two-toed-sloth"
@@ -4130,7 +4130,7 @@
     "question": "Ile jadowitych ostróg ma zwykle dorosły samiec dziobaka?",
     "answer": 2,
     "explanation": "Po jednej na każdej tylnej kończynie.",
-    "source": "https://www.animaldiversity.org/accounts/Ornithorhynchus_anatinus/"
+    "source": "https://platypus.asn.au/platypus-venom-and-spurs/"
   },
   {
     "id": 491,
@@ -4146,7 +4146,7 @@
     "question": "Ile córek Marii Skłodowskiej-Curie odebrało indywidualnie lub wspólnie Nagrodę Nobla?",
     "answer": 1,
     "explanation": "Irène Joliot-Curie otrzymała Nobla z chemii razem z mężem w 1935 roku; Ève była pisarką.",
-    "source": "https://www.nobelprize.org/uploads/sites/2/2025/05/Curie-Curie-1903-Radioaktiv-stralning.pdf#page=1"
+    "source": "https://curie-joliotcurie.fr/en/about-us/biographies/irene-joliot-curie-2/"
   },
   {
     "id": 493,
@@ -4159,7 +4159,7 @@
   {
     "id": 494,
     "category": "Biologia",
-    "question": "Ile kopii chromosomu X ma komórka somatyczna o klasycznym kariotypie 45,X (zespół Turnera)?",
+    "question": "Ile chromosomów X ma typowa komórka somatyczna z zespołem Turnera w wariancie monosomii chromosomu płciowego?",
     "answer": 1,
     "explanation": "Jedną. Brakuje drugiego chromosomu płciowego.",
     "source": "https://medlineplus.gov/genetics/condition/turner-syndrome/"
@@ -4225,7 +4225,7 @@
     "category": "Kuchnia polska",
     "question": "Ile jajek przewiduje przepis na wielkopolski żur na kiełbasie z książki Józefa Burszty, przytoczony przez Ministerstwo Rolnictwa?",
     "answer": 0,
-    "explanation": "Konkursy sztuki zakończyły się po igrzyskach londyńskich w 1948 roku. W Helsinkach funkcjonował już program wydarzeń kulturalnych bez rywalizacji o medale.",
+    "explanation": "W recepturze Burszty jest zakwas, wywar z kiełbasy i włoszczyzny, czosnek i pietruszka; podaje się ją z ziemniakami i słoniną. Nie wymienia jajek.",
     "source": "https://www.gov.pl/web/rolnictwo/zur-na-kielbasie"
   },
   {
@@ -4233,21 +4233,21 @@
     "category": "Astronomia",
     "question": "Ile spośród teleskopów kosmicznych Hubble’a i Jamesa Webba krąży wokół punktu libracyjnego L2 układu Słońce–Ziemia?",
     "answer": 1,
-    "explanation": "W recepturze Burszty jest zakwas, wywar z kiełbasy i włoszczyzny, czosnek i pietruszka; podaje się ją z ziemniakami i słoniną. Nie wymienia jajek.",
+    "explanation": "Tylko teleskop Jamesa Webba krąży wokół punktu L2. Hubble obiega Ziemię na niskiej orbicie.",
     "source": "https://science.nasa.gov/mission/hubble/observatory/hubble-vs-webb/"
   },
   {
     "id": 504,
     "category": "Codzienność",
-    "question": "Ile spośród teleskopów Hubble’a i Jamesa Webba porusza się po orbicie wokół punktu L2 układu Słońce–Ziemia?",
+    "question": "Ile z dwóch oznaczeń Creative Commons — CC BY 4.0 i CC0 — wymaga podania autora jako warunku ponownego wykorzystania utworu?",
     "answer": 1,
-    "explanation": "CC BY wymaga atrybucji. CC0 jest narzędziem zrzeczenia się praw w możliwym zakresie, choć inne przepisy mogą nakładać własne obowiązki.",
+    "explanation": "CC BY wymaga podania autora przy udostępnianiu utworu. Samo CC0 nie stawia takiego warunku.",
     "source": "https://creativecommons.org/share-your-work/cclicenses/",
     "extra": "https://wiki.creativecommons.org/CC0_FAQ"
   },
   {
     "id": 505,
-    "category": "Geografia",
+    "category": "Film",
     "question": "Ile Oscarów zdobył czeski film „Kola” (Kolya) z 1996 roku?",
     "answer": 1,
     "explanation": "W 1997 r. otrzymał Oscara za najlepszy film nieanglojęzyczny.",
@@ -4267,7 +4267,7 @@
     "question": "Ilu autorów miała pierwotna wersja projektu Deklaracji Niepodległości Stanów Zjednoczonych sporządzona przed poprawkami komisji?",
     "answer": 1,
     "explanation": "Głównym autorem projektu był Thomas Jefferson, a inni członkowie komisji wprowadzali poprawki.",
-    "source": "https://www.loc.gov/exhibitions/declarations-promise/drafting-the-declaration/"
+    "source": "https://www.archives.gov/milestone-documents/declaration-of-independence"
   },
   {
     "id": 508,
@@ -4288,9 +4288,416 @@
   {
     "id": 510,
     "category": "Historia",
-    "question": "Ile kopalń soli (nie innych obiektów) wchodzi w skład wpisu UNESCO „Królewskie Kopalnie Soli w Wieliczce i Bochni”?",
+    "question": "Ile kopalń soli obejmuje polski wpis na listę UNESCO, do którego należy też Zamek Żupny w Wieliczce?",
     "answer": 2,
     "explanation": "Wieliczka i Bochnia. Trzecim elementem wpisu jest Zamek Żupny w Wieliczce.",
     "source": "https://whc.unesco.org/en/list/32"
+  },
+  {
+    "id": 511,
+    "category": "Popkultura",
+    "question": "Ile pełnych procentów głosów uzyskał Krzysztof Kononowicz w wyborach na prezydenta Białegostoku w 2006 roku?",
+    "answer": 1,
+    "explanation": "Uzyskał dokładnie 1,89% poparcia, co przełożyło się na 1676 głosów.",
+    "source": "https://wybory2006.pkw.gov.pl/kbw/geoPowiat0268.html?id=206101&lang=en"
+  },
+  {
+    "id": 512,
+    "category": "Sport",
+    "question": "Ile rzutów karnych obronił Jerzy Dudek podczas pamiętnej serii jedenastek (z „Dudek Dance”) w finale Ligi Mistrzów 2005 między Liverpoolem a AC Milan?",
+    "answer": 2,
+    "explanation": "Zatrzymał strzały Andrei Pirlo i Andrija Szewczenki. Pierwszy karny Milanu (Serginho) poszybował nad poprzeczką bez dotknięcia bramkarza.",
+    "source": "https://www.lfc.pl/Pilkarze/355"
+  },
+  {
+    "id": 513,
+    "category": "Popkultura",
+    "question": "Ile osób z pary Lara Gessler i Tadeusz Müller to dzieci Magdy Gessler?",
+    "answer": 2,
+    "explanation": "Syna Tadeusza Müllera z pierwszego małżeństwa oraz córkę Larę Gessler z drugiego.",
+    "source": "https://dziennikbaltycki.pl/kim-sa-dzieci-magdy-gessler-lara-gessler-i-tadeusz-muller-czym-sie-zajmuja-czy-poszly-w-slady-mamy/gh/c17-16025477"
+  },
+  {
+    "id": 514,
+    "category": "Muzyka",
+    "question": "Ile statuetek Słowika zgarnął zespół Feel z Piotrem Kupichą podczas jednego wieczoru na Sopot Festival 2007?",
+    "answer": 2,
+    "explanation": "Wygrali dublet — zarówno Bursztynowego Słowika przyznawanego przez jury, jak i Słowika Publiczności.",
+    "source": "https://www.trojmiasto.pl/rozrywka/Feel-z-Bursztynowym-Slowikiem-n24416.html?sort=up"
+  },
+  {
+    "id": 515,
+    "category": "Muzyka",
+    "question": "Ile statuetek Słowika zdobyła Mandaryna podczas słynnego występu z „Ev’ry Night” na Sopot Festival 2005?",
+    "answer": 0,
+    "explanation": "Nagrodę jury zdobył Andrzej Piaseczny, a publiczność wybrała zespół Virgin.",
+    "source": "https://kultura.onet.pl/muzyka/wiadomosci/sopot-festival-2005-triumf-dody-i-lzy-mandaryny/68ffb1x"
+  },
+  {
+    "id": 516,
+    "category": "Popkultura",
+    "question": "Ile pełnych tańców konkursowych dokończył Jacek Stachursky w 6. edycji „Tańca z gwiazdami” (2007), zanim wycofał się z programu z powodu kontuzji?",
+    "answer": 0,
+    "explanation": "Kontuzja stopy przerwała pierwszy występ Stachursky’ego. Choć widzowie dali mu awans, wokalista wycofał się z programu.",
+    "source": "https://plejada.pl/zdjecia-gwiazd/taniec-z-gwiazdami-oni-rezygnowali-z-udzialu-w-show-nie-tylko-przez-kontuzje/xk8mf70?srcc=ucs"
+  },
+  {
+    "id": 517,
+    "category": "Popkultura",
+    "question": "Ile kobiet zwyciężyło w pierwszych czterech edycjach polskiego „Idola” w latach 2002–2005?",
+    "answer": 2,
+    "explanation": "Alicja Janosz w pierwszej edycji i Monika Brodka w trzeciej; pozostałe dwie wygrali Krzysztof Zalewski i Maciej Silski.",
+    "source": "https://tvpolsat.info/news/8497/"
+  },
+  {
+    "id": 518,
+    "category": "Muzyka",
+    "question": "W ilu finałach Eurowizji wystąpił zespół Ich Troje do końca 2025 roku?",
+    "answer": 1,
+    "explanation": "Do finału dotarli w Rydze z piosenką „Keine Grenzen”. W Atenach zajęli 11. miejsce w półfinale.",
+    "source": "https://eurovisionworld.com/eurovision/poland",
+    "extra": "https://eurovisionworld.com/eurovision/2006/poland"
+  },
+  {
+    "id": 519,
+    "category": "Popkultura",
+    "question": "Ile wspólnych dzieci mieli Michał Wiśniewski i Marta „Mandaryna” Wiśniewska?",
+    "answer": 2,
+    "explanation": "Syna Xaviera oraz córkę Fabienne.",
+    "source": "https://www.rmf.fm/magazyn/news%2C75082%2Cich-rozwald-trwal-12-minut-mandaryna-ujawnila-prawda-po-latach.html"
+  },
+  {
+    "id": 520,
+    "category": "Muzyka",
+    "question": "Ile statuetek Słowika zdobył zespół Virgin z Dodą na Sopot Festival 2005 za piosenkę „Znak pokoju”?",
+    "answer": 1,
+    "explanation": "Virgin zdobył Słowika Publiczności za „Znak pokoju”.",
+    "source": "https://mediarun.com/pl/media/tv/triumf-piaska-i-dody.html"
+  },
+  {
+    "id": 521,
+    "category": "Sport",
+    "question": "Ile goli strzeliła reprezentacja Polski w meczu z Koreą Południową na mundialu 2002 tuż po słynnym wykonaniu hymnu przez Edytę Górniak?",
+    "answer": 0,
+    "explanation": "Polska przegrała z Koreą Południową 0:2.",
+    "source": "https://www.laczynaspilka.pl/biblioteka/mecze/korea-poludniowa-polska-20-04062002"
+  },
+  {
+    "id": 522,
+    "category": "Popkultura",
+    "question": "Ilu z dwóch słynnych braci bliźniaków z „M jak miłość” — Marcina i Rafała Mroczków — wygrało Kryształową Kulę w „Tańcu z gwiazdami” w TVN?",
+    "answer": 1,
+    "explanation": "Wygrał tylko Rafał (w 3. edycji w 2006 roku). Marcin zajął 3. miejsce w 4. edycji, za to w 2008 roku wygrał z Edytą Herbuś Konkurs Tańca Eurowizji.",
+    "source": "https://plejada.pl/programy/rafal-mroczek-i-marcin-mroczek-z-m-jak-milosc-co-ich-rozni/sg2ljbl"
+  },
+  {
+    "id": 523,
+    "category": "Popkultura",
+    "question": "Ile edycji polsatowskiego reality show „Bar” wygrała Doda?",
+    "answer": 0,
+    "explanation": "Doda występowała w „Barze”, ale ani razu nie wygrała programu.",
+    "source": "https://www.o2.pl/film/adrian-urban-wygral-w-barze-z-doda-pozniej-zarabial-na-topowych-gwiazdach-6891651691338304a"
+  },
+  {
+    "id": 524,
+    "category": "Popkultura",
+    "question": "Ile edycji „Tańca z gwiazdami” wyemitowanych w TVN w latach 2005–2011 poprowadził Krzysztof Ibisz?",
+    "answer": 0,
+    "explanation": "Krzysztof Ibisz zaczął prowadzić program w 2014 roku, kiedy trafił on do Polsatu.",
+    "source": "https://grupapolsatplus.pl/sites/polsat.message-asp.com/files/wiosna_2014_w_telewizji_polsat.pdf#page=3"
+  },
+  {
+    "id": 525,
+    "category": "Seriale",
+    "question": "Ile stacji telewizyjnych premierowo emitowało talk-show „Kuba Wojewódzki” w latach 2002–2025?",
+    "answer": 2,
+    "explanation": "Program wystartował w Polsacie w 2002 roku. Jesienią 2006 roku przeniósł się do TVN.",
+    "source": "https://www.filmweb.pl/news/Kuba%2BWojew%C3%B3dzki%2Bprzeszed%C5%82%2Bz%2BPolsatu%2Bdo%2BTVN-30402"
+  },
+  {
+    "id": 526,
+    "category": "Popkultura",
+    "question": "Ile razy aktorka Katarzyna Cichopek wygrała polską edycję programu „Taniec z gwiazdami”?",
+    "answer": 1,
+    "explanation": "Triumfowała w drugiej edycji (2005) w parze z tancerzem Marcinem Hakielem, z którym później wzięła ślub.",
+    "source": "https://www.filmweb.pl/news/Katarzyna%2BCichopek%2Bwygrywa%2B%22Taniec%2Bz%2Bgwiazdami%22-25555"
+  },
+  {
+    "id": 527,
+    "category": "Muzyka",
+    "question": "Ile razy Doda reprezentowała Polskę w Konkursie Piosenki Eurowizji (do końca 2025 roku)?",
+    "answer": 0,
+    "explanation": "Do końca 2025 roku Doda nie znalazła się wśród reprezentantów Polski na Eurowizji.",
+    "source": "https://eurovisionworld.com/eurovision/poland"
+  },
+  {
+    "id": 528,
+    "category": "Popkultura",
+    "question": "Ile edycji polskiej wersji programu „Big Brother” (wliczając edycję VIP z 2008 roku) wygrał aktor Jarosław Jakimowicz?",
+    "answer": 1,
+    "explanation": "Jakimowicz wygrał „Big Brother VIP” w 2008 roku.",
+    "source": "https://tvpolsat.info/news/1182/jakimowicz-wygral-big-brothera-vip/"
+  },
+  {
+    "id": 529,
+    "category": "Muzyka",
+    "question": "Ile razy do końca 2025 roku Gosia Andrzejewicz reprezentowała Polskę na Eurowizji jako główna wykonawczyni?",
+    "answer": 0,
+    "explanation": "Nie reprezentowała Polski. W 2006 roku próbowała za to swoich sił w białoruskich eliminacjach.",
+    "source": "https://eurovisionworld.com/eurovision/poland",
+    "extra": "https://muzyka.interia.pl/wiadomosci/news-eurowizja-polka-w-barwach-bialorusi%2CnId%2C1627449"
+  },
+  {
+    "id": 530,
+    "category": "Muzyka",
+    "question": "Ilu solistów wykonuje główne partie wokalne w nagraniu „Niech mówią, że to nie jest miłość” Piotra Rubika z 2005 roku?",
+    "answer": 2,
+    "explanation": "Słynny przebój z oratorium „Tu Es Petrus” wykonują w duecie Olga Szomańska i Przemysław Branny.",
+    "source": "https://www.youtube.com/watch?v=5ClSiK5N2Gs"
+  },
+  {
+    "id": 531,
+    "category": "Sport",
+    "question": "Ile złotych medali olimpijskich zdobyła pływaczka Otylia Jędrzejczak na igrzyskach w Atenach w 2004 roku?",
+    "answer": 1,
+    "explanation": "Wygrała wyścig na 200 m stylem motylkowym, a do złota dorzuciła jeszcze dwa srebrne medale.",
+    "source": "https://olimpijski.pl/olimpijczycy/otylia-jedrzejczak/"
+  },
+  {
+    "id": 532,
+    "category": "Popkultura",
+    "question": "Ile edycji programu „Taniec z gwiazdami” wygrał Mariusz Pudzianowski?",
+    "answer": 0,
+    "explanation": "W siódmej edycji (2008) w parze z Magdaleną Soszyńską dotarł aż do finału, w którym przegrał z Magdaleną Walach.",
+    "source": "https://kultura.onet.pl/film/wiadomosci/pudzian-glupio-by-mi-bylo-gdybym-wygral/gnvfbe5"
+  },
+  {
+    "id": 533,
+    "category": "Muzyka",
+    "question": "Ile razy Justyna Steczkowska reprezentowała Polskę w Konkursie Piosenki Eurowizji (do końca 2025 roku)?",
+    "answer": 2,
+    "explanation": "Zrobiła to dokładnie w odstępie 30 lat — w 1995 roku z piosenką „Sama” oraz w 2025 roku z utworem „Gaja”.",
+    "source": "https://eurovisionworld.com/eurovision/poland",
+    "extra": "https://www.eurovision.com/eurovision-song-contest/basel-2025/participants/justyna-steczkowska/"
+  },
+  {
+    "id": 534,
+    "category": "Historia",
+    "question": "Przez ile kadencji prezenter Krzysztof Ibisz zasiadał w Sejmie RP jako poseł?",
+    "answer": 1,
+    "explanation": "W latach 1991–1993 był posłem Sejmu I kadencji, wybranym z listy Polskiej Partii Przyjaciół Piwa.",
+    "source": "https://orka.sejm.gov.pl/ArchAll2.nsf/1RP/128"
+  },
+  {
+    "id": 535,
+    "category": "Sport",
+    "question": "Ile wyścigów Grand Prix Formuły 1 wygrał w całej swojej karierze Robert Kubica?",
+    "answer": 1,
+    "explanation": "Stanął na najwyższym stopniu podium w Grand Prix Kanady w Montrealu 8 czerwca 2008 roku.",
+    "source": "https://www.formula1.com/en/latest/article/f1s-one-win-wonders-how-many-do-you-remember.ACFv9zfw3goSK4FrEDz28"
+  },
+  {
+    "id": 536,
+    "category": "Moda",
+    "question": "Ile razy w latach 2000–2009 reprezentant Polski otrzymał eurowizyjną Nagrodę Barbary Dex za najgorszy strój?",
+    "answer": 1,
+    "explanation": "W 2001 roku w Kopenhadze statuetkę „wygrał” Andrzej „Piasek” Piaseczny za występ w obszernym futrze.",
+    "source": "https://en.wikipedia.org/wiki/Barbara_Dex_Award"
+  },
+  {
+    "id": 537,
+    "category": "Sport",
+    "question": "Ile pełnych minut przetrwał Marcin Najman w ringu podczas głośnej walki z Mariuszem Pudzianowskim na gali KSW 12 w grudniu 2009 roku?",
+    "answer": 0,
+    "explanation": "Pudzianowski pokonał Najmana w pierwszej rundzie, jeszcze przed upływem minuty.",
+    "source": "https://sport.interia.pl/sporty-walki/news-klopoty-klopoty-najmana-44-sekundy-ktore-na-zawsze-odmienily%2CnId%2C7197210"
+  },
+  {
+    "id": 538,
+    "category": "Muzyka",
+    "question": "Ile razy do końca 2025 roku zespół Ich Troje reprezentował Polskę na Eurowizji, licząc także występy zakończone w półfinale?",
+    "answer": 2,
+    "explanation": "W 2003 roku w Rydze z „Keine Grenzen” oraz w 2006 roku w Atenach z „Follow My Heart”.",
+    "source": "https://eurovisionworld.com/eurovision/poland",
+    "extra": "https://www.eurovision.de/teilnehmer/Polen-Ich-Troje%2Cichtroje113.html"
+  },
+  {
+    "id": 539,
+    "category": "Sport",
+    "question": "Ile tytułów mistrza Polski w piłce nożnej zdobył Radosław Majdan w barwach Wisły Kraków?",
+    "answer": 2,
+    "explanation": "Z krakowskim klubem sięgał po mistrzostwo w sezonach 2003/2004 oraz 2004/2005.",
+    "source": "https://www.laczynaspilka.pl/aktualnosci/caly-w-liczbach/radoslaw-majdan-dwa-mistrzostwa-polski-i-mecz-na-mundialu"
+  },
+  {
+    "id": 540,
+    "category": "Film",
+    "question": "Ile pełnometrażowych filmów kinowych o Wiedźminie z Michałem Żebrowskim w roli głównej trafiło do polskich kin?",
+    "answer": 1,
+    "explanation": "Do kin trafił „Wiedźmin” z 2001 roku. Późniejszy serial z tym samym aktorem nie był kinową kontynuacją.",
+    "source": "https://vod.tvp.pl/filmy-fabularne%2C136/wiedzmin%2C330680"
+  },
+  {
+    "id": 541,
+    "category": "Popkultura",
+    "question": "W ilu różnych edycjach reality show „Bar” w Polsacie wzięła udział jako uczestniczka Doda (Dorota Rabczewska)?",
+    "answer": 2,
+    "explanation": "Wystąpiła w „Barze II” (2002) oraz ponownie w „Barze IV: Złoto dla Zuchwałych” (2004).",
+    "source": "https://www.wirtualnemedia.pl/doda-szuka-meza-polsat-show-doda-12-krokow-do-milosci-kiedy-emisja%2C7169803041917057a"
+  },
+  {
+    "id": 542,
+    "category": "Sport",
+    "question": "Ile meczów rozegrał bramkarz Radosław Majdan na piłkarskich Mistrzostwach Świata w Korei i Japonii w 2002 roku?",
+    "answer": 1,
+    "explanation": "Zagrał wyłącznie w wygranym 3:1 „meczu o honor” z USA. W dwóch wcześniejszych spotkaniach bronił Jerzy Dudek.",
+    "source": "https://www.laczynaspilka.pl/biblioteka/mecze/polska-usa-31-14062002"
+  },
+  {
+    "id": 543,
+    "category": "Historia",
+    "question": "Przez ile kadencji znany z programu TVN „Detektyw” Krzysztof Rutkowski zasiadał w polskim Sejmie jako poseł?",
+    "answer": 1,
+    "explanation": "Sprawował mandat w Sejmie IV kadencji w latach 2001–2005, do którego dostał się z listy Samoobrony.",
+    "source": "https://orka.sejm.gov.pl/ArchAll2.nsf/4RP/335"
+  },
+  {
+    "id": 544,
+    "category": "Popkultura",
+    "question": "Ile edycji polskiej wersji programu „Big Brother” wygrała słynąca z lateksowych strojów i pluszowego konika Jola Rutowicz?",
+    "answer": 1,
+    "explanation": "Zwyciężyła w czwartej edycji jesienią 2007 roku na antenie TV4, zgarniając 100 tysięcy złotych.",
+    "source": "https://tvpolsat.info/news/977/jola-zgarnela-100-tysiecy-zlotych/"
+  },
+  {
+    "id": 545,
+    "category": "Sport",
+    "question": "Ile bramek strzelił Radosław Majdan w oficjalnych meczach pierwszej reprezentacji Polski w piłce nożnej?",
+    "answer": 0,
+    "explanation": "Majdan był bramkarzem — w kadrze zaliczył siedem występów i ani razu nie wpisał się na listę strzelców.",
+    "source": "https://www.national-football-teams.com/player/10921/Radoslaw_Majdan.html"
+  },
+  {
+    "id": 546,
+    "category": "Muzyka",
+    "question": "Ile liter „i” zawiera pseudonim sceniczny Jacka Łaszczoka, wykonawcy przeboju „Typ niepokorny”?",
+    "answer": 0,
+    "explanation": "Pseudonim zapisuje się „Stachursky”. Na końcu jest „y”, a „i” nie ma w nim wcale.",
+    "source": "https://bibliotekapiosenki.pl/osoby/Stachursky"
+  },
+  {
+    "id": 547,
+    "category": "Popkultura",
+    "question": "Ile ślubów Michała Wiśniewskiego z Mandaryną odbyło się w lodowej kaplicy w Szwecji?",
+    "answer": 1,
+    "explanation": "Ich ślub kościelny w lodowej kaplicy w okolicach Kiruny transmitowała telewizja TVN.",
+    "source": "https://muzyka.interia.pl/wiadomosci/news-mandaryna-u-kuby-wojewodzkiego-o-malzenstwie-z-michalem-wisn%2CnId%2C2551209"
+  },
+  {
+    "id": 548,
+    "category": "Muzyka",
+    "question": "Ile statuetek MTV Europe Music Award dla najlepszego polskiego wykonawcy zdobyła Doda w latach 2000–2009?",
+    "answer": 2,
+    "explanation": "Doda wygrała w tej kategorii w 2007 i 2009 roku.",
+    "source": "https://www.wirtualnemedia.pl/mtv-europe-music-awards-2009-doda-najlepszym-polskim-wykonawca%2C7172942686705793a",
+    "extra": "https://www.wprost.pl/amp/116886/%7B%7Burl%7D%7D"
+  },
+  {
+    "id": 549,
+    "category": "Sport",
+    "question": "Ile złotych medali olimpijskich zdobył w całej swojej karierze skoczek narciarski Adam Małysz?",
+    "answer": 0,
+    "explanation": "Mimo czterech tytułów mistrza świata i czterech Kryształowych Kul, z igrzysk przywiózł trzy srebra i jeden brąz.",
+    "source": "https://olimpijski.pl/en/olimpijczycy/adam-malysz/"
+  },
+  {
+    "id": 550,
+    "category": "Muzyka",
+    "question": "Ile edycji programu „Idol” w Polsacie wygrała Ewelina Flinta?",
+    "answer": 0,
+    "explanation": "W pierwszej, najgłośniejszej edycji z 2002 roku zajęła drugie miejsce — finał wygrała Alicja Janosz.",
+    "source": "https://bibliotekapiosenki.pl/osoby/Flinta_Ewelina"
+  },
+  {
+    "id": 551,
+    "category": "Film",
+    "question": "Ile pełnometrażowych komedii kinowych z udziałem uczestników pierwszej edycji „Big Brothera” wyreżyserował twórca „Czterdziestolatka”, Jerzy Gruza?",
+    "answer": 2,
+    "explanation": "„Gulczas, a jak myślisz?” z 2001 roku oraz „Yyyreek!!! Kosmiczna nominacja” z 2002 roku.",
+    "source": "https://dzieje.pl/postacie/jerzy-gruza"
+  },
+  {
+    "id": 552,
+    "category": "Film",
+    "question": "Ile filmów fabularnych o przygodach Jerzego Kilera z Cezarym Pazurą w roli głównej miało premierę kinową w latach 2000–2009?",
+    "answer": 0,
+    "explanation": "Choć w latach 2000. cytowała je cała Polska, oba powstały jeszcze w latach 90.: „Kiler” w 1997 roku, a „Kiler-ów 2-óch” w 1999 roku.",
+    "source": "https://www.filmweb.pl/film/Kiler%2B%C3%B3w%2B2%2B%C3%B3ch-1999-80",
+    "extra": "https://www.filmweb.pl/film/Kiler-1997-529"
+  },
+  {
+    "id": 553,
+    "category": "Kuchnia polska",
+    "question": "Ile gwiazdek przyznał przewodnik Michelin w edycji na 2025 rok warszawskiej restauracji „U Fukiera”?",
+    "answer": 0,
+    "explanation": "Lokal wielokrotnie trafiał do Przewodnika Michelin z rekomendacją i symbolami sztućców, ale nigdy nie otrzymał gwiazdki.",
+    "source": "https://guide.michelin.com/pl/en/article/michelin-guide-ceremony/a-new-michelin-star-restaurant-is-unveiled-in-the-michelin-guide-poland-2025"
+  },
+  {
+    "id": 554,
+    "category": "Historia",
+    "question": "Przez ile kadencji zasiadał w Sejmie RP Janusz Dzięcioł, zwycięzca pierwszej polskiej edycji „Big Brothera”?",
+    "answer": 2,
+    "explanation": "Był posłem VI i VII kadencji w latach 2007–2015.",
+    "source": "https://strazmiejska.grudziadz.pl/contents/content/55/1154"
+  },
+  {
+    "id": 555,
+    "category": "Seriale",
+    "question": "Ile odcinków „Kuchennych rewolucji” z Magdą Gessler wyemitowała telewizja TVN w latach 2000–2009?",
+    "answer": 0,
+    "explanation": "Choć program zdaje się trwać od zawsze, jego premiera odbyła się dopiero w marcu 2010 roku.",
+    "source": "https://dziendobry.tvn.pl/ramowka/kuchenne-rewolucje-od-13-lat-na-antenie-jak-wygladaly-poczatki-st7518127"
+  },
+  {
+    "id": 556,
+    "category": "Muzyka",
+    "question": "Ile wokalistek tworzyło Blog 27 w chwili wydania debiutanckiej płyty w 2005 roku?",
+    "answer": 2,
+    "explanation": "Na debiutanckim albumie śpiewały Tola Szlagowska i Alicja Boratyn.",
+    "source": "https://kultura.onet.pl/muzyka/zdjecia/blog-27-zdolne-nastolatki/rep1kke"
+  },
+  {
+    "id": 557,
+    "category": "Muzyka",
+    "question": "Ile spośród wokalistek Ich Troje — Magda Femme, Justyna Majkowska i Anna Świątczak — poślubiło Michała Wiśniewskiego?",
+    "answer": 2,
+    "explanation": "Magda Femme była pierwszą żoną Michała Wiśniewskiego, a Anna Świątczak trzecią.",
+    "source": "https://muzyka.interia.pl/wiadomosci/news-25-lecie-ich-troje-w-polsacie-wyjatkowy-koncert-w-mragowie-r%2CnId%2C6218801"
+  },
+  {
+    "id": 558,
+    "category": "Muzyka",
+    "question": "Ile statuetek Słowika zdobył Jacek Stachursky podczas Sopot Festival 2006 z piosenką „Z każdym twym oddechem”?",
+    "answer": 1,
+    "explanation": "Zgarnął Słowika Publiczności, podczas gdy Bursztynowego Słowika jury przyznało brytyjskiemu duetowi Mattafix.",
+    "source": "https://www.wprost.pl/kultura/94556/Mattafix-i-Stachursky-triumfatorami-Sopotu.html"
+  },
+  {
+    "id": 559,
+    "category": "Muzyka",
+    "question": "Ile razy z rzędu zespół Sistars (z siostrami Natalią i Pauliną Przybysz) zdobył statuetkę MTV Europe Music Award dla najlepszego polskiego wykonawcy?",
+    "answer": 2,
+    "explanation": "Siostry Przybysz triumfowały w 2004 i 2005 roku.",
+    "source": "https://www.wirtualnemedia.pl/mtv-promuje-sistars-2%2C7173351943902849a"
+  },
+  {
+    "id": 560,
+    "category": "Muzyka",
+    "question": "Ile razy zespół Ivan i Delfin wykonał konkursowo „Czarną dziewczynę” w wielkim finale Eurowizji w Kijowie w 2005 roku?",
+    "answer": 0,
+    "explanation": "Zespół zdobył 81 punktów w półfinale i zajął 11. miejsce. Do finału awansowała pierwsza dziesiątka.",
+    "source": "https://eurovisionworld.com/eurovision/poland",
+    "extra": "https://www.youtube.com/watch?v=tkf5J5b_aBQ"
   }
 ]

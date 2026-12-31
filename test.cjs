@@ -102,6 +102,21 @@ const seventh=data.filter(q=>q.id>=461 && q.id<=510)
 assert.deepEqual(seventh.map(q=>q.id),Array.from({length:50},(_,i)=>461+i))
 assert(seventh.every(q=>categories.has(q.category)&&q.question.endsWith("?")&&q.explanation.trim()))
 assert.deepEqual([0,1,2].map(n=>seventh.filter(q=>q.answer===n).length),[17,16,17])
-assert.deepEqual([0,1,2].map(n=>data.filter(q=>q.answer===n).length),[170,170,170])
-assert.equal(data.length,510)
+assert.deepEqual([0,1,2].map(n=>data.filter(q=>q.id<=510&&q.answer===n).length),[170,170,170])
+const eighth=data.filter(q=>q.id>=511 && q.id<=560)
+assert.deepEqual(eighth.map(q=>q.id),Array.from({length:50},(_,i)=>511+i))
+assert(eighth.every(q=>categories.has(q.category)&&q.question.endsWith("?")&&q.explanation.trim()))
+assert.deepEqual([0,1,2].map(n=>eighth.filter(q=>q.answer===n).length),[17,16,17])
+const reviewed=[...seventh,...eighth]
+assert.equal(new Set(reviewed.map(q=>q.explanation)).size,100)
+for(const q of reviewed){
+ assert(!/<[^>]*>/.test(q.question),q.id)
+ if(q.extra)assert.equal(new URL(q.extra).protocol,'https:')
+}
+for(const [id,topic] of [[502,/zakwas/],[503,/Webba/],[504,/CC BY/]]){
+ const q=reviewed.find(x=>x.id===id)
+ assert.match(q.explanation,topic)
+}
+assert.deepEqual([0,1,2].map(n=>data.filter(q=>q.answer===n).length),[187,186,187])
+assert.equal(data.length,560)
 console.log('OK',data.length,'pytań,',categories.size,'kategorii')

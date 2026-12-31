@@ -5099,5 +5099,411 @@
     "answer": 0,
     "explanation": "Q to jedyna litera angielskiego alfabetu, której brakuje. X znajdziemy w Texas i New Mexico, a Z w Arizona.",
     "source": "https://pe.usps.com/text/pub28/pub28apb.htm"
+  },
+  {
+    "id": 611,
+    "category": "Film",
+    "question": "W ilu pełnometrażowych filmach biograficznych Giacomo Battiato o Janie Pawle II główną rolę zagrał Piotr Adamczyk?",
+    "answer": 2,
+    "explanation": "W „Karolu. Człowieku, który został papieżem” (2005) oraz w kontynuacji „Karol. Papież, który pozostał człowiekiem” (2006).",
+    "source": "https://www.kinopodbaranami.pl/film.php?film_id=4340"
+  },
+  {
+    "id": 612,
+    "category": "Popkultura",
+    "question": "Ile Kryształowych Kul zdobyła Natasza Urbańska jako uczestniczka „Tańca z gwiazdami” w TVN?",
+    "answer": 0,
+    "explanation": "W finale dziesiątej edycji w głosowaniu telewidzów przegrała z Anną Muchą i Rafałem Maserakiem.",
+    "source": "https://www.newsweek.pl/anna-mucha-wygrala-10-edycje-tanca-z-gwiazdami/k0jwr65"
+  },
+  {
+    "id": 613,
+    "category": "Seriale",
+    "question": "Ile serii (odsłon) liczył kultowy sitcom „13 posterunek” z Cezarym Pazurą w roli posterunkowego Czarka?",
+    "answer": 2,
+    "explanation": "Po pierwszej serii powstała kontynuacja pod tytułem „13 posterunek 2”.",
+    "source": "https://swiatseriali.interia.pl/seriale/13-posterunek/news/news-13-posterunek-zarty-o-policjantach-nadal-bawia-mija-25-lat-o%2CnId%2C6489065"
+  },
+  {
+    "id": 614,
+    "category": "Muzyka",
+    "question": "Ile premierowych albumów studyjnych wydała Agnieszka Chylińska po rozpadzie O.N.A. do końca 2009 roku, licząc też płyty zespołu Chylińska?",
+    "answer": 2,
+    "explanation": "W 2004 roku zespół Chylińska wydał „Winną”, a w 2009 roku ukazał się solowy album „Modern Rocking”.",
+    "source": "https://muzyka.interia.pl/wiadomosci/news-agnieszka-chylinska-konczy-40-lat-od-modlishki-po-matke-polk%2CnId%2C2206877",
+    "extra": "https://polskirock.eu/wykonawca/chylinska/"
+  },
+  {
+    "id": 615,
+    "category": "Geografia",
+    "question": "Do ilu biegunów geograficznych Ziemi dotarli razem Marek Kamiński i Jan Mela w 2004 roku?",
+    "answer": 2,
+    "explanation": "W kwietniu dotarli na biegun północny, a w ostatnim dniu roku na południowy.",
+    "source": "https://gdansk.gedanopedia.pl/gdansk/?title=MELA_JAN%2C_podr%C3%B3%C5%BCnik%2C_dzia%C5%82acz_spo%C5%82eczny"
+  },
+  {
+    "id": 616,
+    "category": "Sport",
+    "question": "Ile walk o tytuł zawodowego mistrza świata wagi ciężkiej wygrał Andrzej Gołota w latach 2000–2009?",
+    "answer": 0,
+    "explanation": "W kwietniu 2004 roku zremisował z Chrisem Byrdem, w listopadzie przegrał na punkty z Johnem Ruizem, a w maju 2005 roku padł w 1. rundzie z Lamonem Brewsterem.",
+    "source": "https://sport.interia.pl/boks/news-golota-perfidnie-oszukany-obwinil-dziennikarzy-i-zone-jestem%2CnId%2C22453900"
+  },
+  {
+    "id": 617,
+    "category": "Popkultura",
+    "question": "Na ile lat więzienia polski sąd skazał Dodę za jej wypowiedź z 2009 roku o autorach Biblii?",
+    "answer": 0,
+    "explanation": "W 2012 roku skazano ją wyłącznie na grzywnę 5 tysięcy złotych, a dziesięć lat później Europejski Trybunał Praw Człowieka uznał, że Polska naruszyła jej wolność słowa.",
+    "source": "https://etpcz.ms.gov.pl/etpccontent/%24N/990000000000001_I_ETPC_008257_2013_Wy_2022-09-15_001"
+  },
+  {
+    "id": 618,
+    "category": "Muzyka",
+    "question": "Ile albumów Ich Troje nagranych z Justyną Majkowską zdobyło w Polsce status diamentowej płyty?",
+    "answer": 2,
+    "explanation": "Wydane rok po roku bestsellery „Ad. 4” z 2001 roku oraz „Po piąte... a niech gadają” z 2002 roku.",
+    "source": "https://justynamajkowska.com/biografia/"
+  },
+  {
+    "id": 619,
+    "category": "Muzyka",
+    "question": "Ile razy zespół Blue Café z Tatianą Okupnik na wokalu reprezentował Polskę w Konkursie Piosenki Eurowizji?",
+    "answer": 1,
+    "explanation": "W 2004 roku w Stambule z piosenką „Love Song”, zajmując 17. miejsce w finale.",
+    "source": "https://www.eurovision.com/eurovision-song-contest/istanbul-2004/participants/blue-cafe/"
+  },
+  {
+    "id": 620,
+    "category": "Muzyka",
+    "question": "Ile Fryderyków zdobyła Doda w 2023 roku za album „Aquaria”?",
+    "answer": 0,
+    "explanation": "„Aquaria” zdobyła nominację w kategorii Album Roku Pop. Wygrał Mrozu z płytą „Złote bloki”.",
+    "source": "https://fryderyki.pl/23-04-2022-znamy-laureatow-fryderykow-2023-triumfuje-mrozu/",
+    "extra": "https://fryderyki.pl/kto-na-gali-fryderyk-festiwal-2023/"
+  },
+  {
+    "id": 621,
+    "category": "Muzyka",
+    "question": "Ile solowych albumów studyjnych wydał Krzysztof Zalewski między zwycięstwem w drugiej edycji „Idola” (2003) a końcem 2009 roku?",
+    "answer": 1,
+    "explanation": "Wyłącznie rockowy „Pistolet” z marca 2004 roku. Na jego drugą solową płytę, „Zelig”, fani czekali aż do listopada 2013 roku.",
+    "source": "https://radioram.pl/articles/view/25442/Musialem-dojrzec-Wywiad-z-Idolem"
+  },
+  {
+    "id": 622,
+    "category": "Popkultura",
+    "question": "Ile edycji „Tańca z gwiazdami” w TVN (2005–2011) poprowadziła u boku Huberta Urbańskiego Magda Mołek?",
+    "answer": 1,
+    "explanation": "Wyłącznie pierwszą, wiosną 2005 roku — od drugiej edycji jej miejsce zajęła uczestniczka pierwszego sezonu, Katarzyna Skrzynecka.",
+    "source": "https://halotu.polsat.pl/newsy/news-magda-molek-kolejna-uczestniczka-programu-dancing-with-the-s%2CnId%2C7892207"
+  },
+  {
+    "id": 623,
+    "category": "Seriale",
+    "question": "Ile edycji liczyło emitowane w TVN w latach 2003–2004 reality show „Jestem, jaki jestem” o życiu Michała Wiśniewskiego?",
+    "answer": 2,
+    "explanation": "TVN pokazał pierwszą edycję w 2003 roku, a drugą w 2004 roku.",
+    "source": "https://showmag.info/programy/polska/celebrity-shows/jestem-jaki-jestem-2/"
+  },
+  {
+    "id": 624,
+    "category": "Muzyka",
+    "question": "Ile Fryderyków przyznano Edycie Górniak za jej debiutancką płytę „Dotyk” w latach 2000–2009?",
+    "answer": 0,
+    "explanation": "„Dotyk” przyniósł Edycie Górniak wyróżnienie za debiut już w edycji Fryderyk 1995, przed wskazaną dekadą.",
+    "source": "https://fryderyki.pl/fryderyk-1995/"
+  },
+  {
+    "id": 625,
+    "category": "Popkultura",
+    "question": "Ile kobiet ogłoszono zwyciężczyniami polskiego reality show „Bar” w sześciu edycjach z lat 2002–2005?",
+    "answer": 2,
+    "explanation": "Mirosława Eichler wygrała czwartą edycję, a Ewelina Ciura piątą.",
+    "source": "https://showmag.info/2004/12/22/podsumowanie-pieciu-edycji-baru/",
+    "extra": "https://en.wikipedia.org/wiki/Bar_6_%28TV_Poland%29"
+  },
+  {
+    "id": 626,
+    "category": "Popkultura",
+    "question": "Ile sezonów teleturnieju „Rosyjska ruletka” prowadził w Polsacie Krzysztof Ibisz?",
+    "answer": 1,
+    "explanation": "Pierwszy sezon prowadził Henryk Talar, drugi Krzysztof Ibisz.",
+    "source": "https://www.filmweb.pl/tvshow/Rosyjska%2Bruletka-2002-848447/cast/actors"
+  },
+  {
+    "id": 627,
+    "category": "Muzyka",
+    "question": "Ile solowych albumów studyjnych (nie licząc płyt zespołu Virgin ani reedycji) wydała Doda w latach 2000–2009?",
+    "answer": 1,
+    "explanation": "Wyłącznie „Diamond Bitch” z lipca 2007 roku (rok później wyszła jego reedycja); drugi solowy album, „7 pokus głównych”, ukazał się dopiero w 2011 roku.",
+    "source": "https://www.universalmusic.pl/artists/doda"
+  },
+  {
+    "id": 628,
+    "category": "Popkultura",
+    "question": "Ile kobiet wygrało „Big Brothera” w trzech edycjach emitowanych w TVN w latach 2001–2002?",
+    "answer": 1,
+    "explanation": "Drugi sezon wygrała Marzena Wieczorek. W pierwszym zwyciężył Janusz Dzięcioł, w trzecim Piotr Borucki.",
+    "source": "https://www.eska.pl/cinema/news/big-brother-2019-zasady-wygrana-jaka-nagroda-przewidziana-jest-dla-zwyciezcy-aa-rfCW-y3Pv-fKkZ.html"
+  },
+  {
+    "id": 629,
+    "category": "Historia",
+    "question": "Ilu uczestników pierwszej edycji programu „Idol” z 2002 roku zostało później ministrem sportu i turystyki RP (do końca 2025 roku)?",
+    "answer": 1,
+    "explanation": "Uczestnik pierwszego „Idola”, Jakub Rutnicki, został powołany na urząd ministra sportu i turystyki w lipcu 2025 roku.",
+    "source": "https://rozrywka.spidersweb.pl/jakub-rutnicki-nowy-minister-sportu-idol-muzyka"
+  },
+  {
+    "id": 630,
+    "category": "Sport",
+    "question": "Ile walk przegrał w całej swojej 50-walkowej karierze zawodowej bokser Dariusz „Tiger” Michalczewski?",
+    "answer": 2,
+    "explanation": "Po serii 48 zwycięstw z rzędu przegrał dopiero w październiku 2003 roku z Julio Césarem Gonzálezem, a w lutym 2005 roku z Fabrice’em Tiozzo.",
+    "source": "https://bokser.org/content/2010/11/11/102846/dariusz-michalczewski-championem-wszech-czasow-wbo/"
+  },
+  {
+    "id": 631,
+    "category": "Muzyka",
+    "question": "Ile albumów studyjnych ukazało się pod szyldem Blog 27 po odejściu Alicji Boratyn?",
+    "answer": 1,
+    "explanation": "Była to płyta „Before I’ll Die...” z kwietnia 2008 roku, ostatni album w historii projektu.",
+    "source": "https://en.wikipedia.org/wiki/Blog_27",
+    "extra": "https://mmeawards.eu/en/mme_artists/blog-27/"
+  },
+  {
+    "id": 632,
+    "category": "Popkultura",
+    "question": "W ilu różnych edycjach reality show „Bar” w Polsacie wystąpiła jako uczestniczka Agnieszka „Frytka” Frykowska?",
+    "answer": 2,
+    "explanation": "Po głośnym udziale w trzecim „Big Brotherze” pojawiła się w trzeciej edycji „Baru” (2003) oraz ponownie w czwartej — „Złoto dla zuchwałych” (2004).",
+    "source": "https://swiatseriali.interia.pl/plotki/news-kiedys-znala-ich-cala-polska-ktore-gwiazdy-zrezygnowaly-z-ka%2CnId%2C7832172"
+  },
+  {
+    "id": 633,
+    "category": "Muzyka",
+    "question": "Ile albumów studyjnych wydała Paktofonika przed tragiczną śmiercią Piotra „Magika” Łuszcza w grudniu 2000 roku?",
+    "answer": 1,
+    "explanation": "Debiutancka „Kinematografia” ukazała się 18 grudnia 2000 roku — dokładnie osiem dni przed śmiercią rapera.",
+    "source": "https://kultura.onet.pl/muzyka/gatunki/hip-hop/paktofonika-nikt-magika-nie-zastapi/dlsf3z3"
+  },
+  {
+    "id": 634,
+    "category": "Popkultura",
+    "question": "Ile razy Doda pozowała do sesji zdjęciowej dla polskiego „Playboya” w latach 2000–2009?",
+    "answer": 2,
+    "explanation": "Jej sesje dla polskiej edycji ukazały się w 2005 i 2007 roku.",
+    "source": "https://gwiazdy.wp.pl/zdjecie-z-szopy-tam-fan-zachowal-rozbierany-plakat-dody-z-2005-r-6701172753328672a"
+  },
+  {
+    "id": 635,
+    "category": "Muzyka",
+    "question": "Ile Fryderyków zdobył Stachursky za album „2K19” w edycji z 2020 roku?",
+    "answer": 0,
+    "explanation": "„2K19” otrzymał nominację w kategorii Album Roku Elektronika. Wygrała Natalia Nykiel.",
+    "source": "https://fryderyki.pl/fryderyk-2020/"
+  },
+  {
+    "id": 636,
+    "category": "Popkultura",
+    "question": "Ile edycji polskiej wersji programu „Big Brother” wygrała jedna z najsłynniejszych uczestniczek pierwszej serii, Manuela Michalak?",
+    "answer": 0,
+    "explanation": "Mimo ogromnej sympatii widzów w finale w czerwcu 2001 roku przegrała z Januszem Dzięciołem i zajęła drugie miejsce.",
+    "source": "https://dziendobry.tvn.pl/gwiazdy/big-brother-2019-kim-sa-uczestnicy-programu-tvn-7-kiedy-nowe-odcinki-da297492-ls5346540"
+  },
+  {
+    "id": 637,
+    "category": "Historia",
+    "question": "Ilu przyszłych ministrów zdrowia RP wygrało program reality show „Agent” emitowany w TVN w latach 2000–2002?",
+    "answer": 1,
+    "explanation": "Drugą edycję w 2001 roku wygrał szczeciński pediatra Bartosz Arłukowicz, który dekadę później objął tekę ministra zdrowia.",
+    "source": "https://plejada.pl/programy/bartosz-arlukowicz-zwyciezyl-druga-edycje-agenta-teraz-jest-politykiem/sxqg8ng"
+  },
+  {
+    "id": 638,
+    "category": "Muzyka",
+    "question": "Ile wspólnych albumów studyjnych wydali Jan Borysewicz i Paweł Kukiz pod szyldem Borysewicz & Kukiz?",
+    "answer": 1,
+    "explanation": "W 2003 roku ukazał się album „Borysewicz & Kukiz”. Zapowiadana druga płyta nie trafiła do sklepów.",
+    "source": "https://wiadomosci.onet.pl/borysewicz-and-kukiz-konczy-dzialalnosc/s8mh8"
+  },
+  {
+    "id": 639,
+    "category": "Muzyka",
+    "question": "Ile albumów studyjnych wydał zespół Feel z Piotrem Kupichą w latach 2000–2009?",
+    "answer": 2,
+    "explanation": "Diamentowy debiut „Feel” z 2007 roku oraz „Feel 2” z czerwca 2009 roku; „Feel 3” trafił do sklepów dopiero w 2011 roku.",
+    "source": "https://www.polskieradio.pl/308/6022/artykul/1629939%2Cfeel"
+  },
+  {
+    "id": 640,
+    "category": "Sport",
+    "question": "Ile goli strzelił na piłkarskich Mistrzostwach Świata 2006 w Niemczech najlepszy polski strzelec eliminacji, Tomasz Frankowski?",
+    "answer": 0,
+    "explanation": "Selekcjoner Paweł Janas sensacyjnie pominął go — podobnie jak Jerzego Dudka — w kadrze powołanej na mundial.",
+    "source": "https://www.laczynaspilka.pl/biblioteka/kroniki/tomasz-frankowski"
+  },
+  {
+    "id": 641,
+    "category": "Muzyka",
+    "question": "Ile razy Hania Stach wystąpiła jako kandydatka do zwycięstwa w ostatnim odcinku drugiej edycji „Idola”?",
+    "answer": 0,
+    "explanation": "Hania Stach wycofała się z programu z powodów zdrowotnych przed rozstrzygającym odcinkiem.",
+    "source": "https://muzyka.interia.pl/wiadomosci/news-h-stach-dlaczego-odeszla-z-idola%2CnId%2C1613343"
+  },
+  {
+    "id": 642,
+    "category": "Muzyka",
+    "question": "Ile premierowych albumów studyjnych wydał zespół O.N.A. z Agnieszką Chylińską na wokalu w latach 2000–2009?",
+    "answer": 1,
+    "explanation": "Wyłącznie „Mrok” z 2001 roku — wcześniejsze cztery płyty wyszły w latach 90., a w styczniu 2003 roku grupa zakończyła działalność.",
+    "source": "https://newsroom.sonymusic.pl/405158-z-ostatniej-chwili-albumy-ona-juz-w-streamingu"
+  },
+  {
+    "id": 643,
+    "category": "Kuchnia polska",
+    "question": "Ile kierunków gastronomicznych studiowała Magda Gessler w madryckiej Akademii Sztuk Pięknych?",
+    "answer": 0,
+    "explanation": "W madryckiej Akademii Sztuk Pięknych Magda Gessler studiowała malarstwo.",
+    "source": "https://www.se.pl/wiadomosci/exclusive/magda-gessler-dorabiala-wykonujac-ceramike-aa-JuCA-qMYG-D4pq.html"
+  },
+  {
+    "id": 644,
+    "category": "Popkultura",
+    "question": "Ile edycji „Tańca z gwiazdami” w TVN wygrała jako tancerka Edyta Herbuś?",
+    "answer": 0,
+    "explanation": "W polskiej edycji najwyżej zajęła trzecie miejsce, za to w 2008 roku wraz z Marcinem Mroczkiem wygrała Konkurs Tańca Eurowizji w Glasgow.",
+    "source": "https://swiatgwiazd.pl/video/byly-rozmowy-herbus-o-ofercie-z-tzg-to-dlatego-odmowila-mm-sk-090425"
+  },
+  {
+    "id": 645,
+    "category": "Sport",
+    "question": "W ilu różnych kategoriach wagowych Tomasz Adamek zdobył pas zawodowego mistrza świata w boksie (WBC lub IBF)?",
+    "answer": 2,
+    "explanation": "W wadze półciężkiej WBC w 2005 roku oraz w junior ciężkiej IBF w 2008 roku; w wadze ciężkiej nie sięgnął po mistrzowski pas.",
+    "source": "https://www.rmf24.pl/fakty/news-adamek-obronil-tytul-mistrza-swiata-ibf%2CnId%2C185145"
+  },
+  {
+    "id": 646,
+    "category": "Popkultura",
+    "question": "W ilu z trzynastu edycji „Tańca z gwiazdami” w TVN zabrakło Beaty Tyszkiewicz w stałym składzie jury?",
+    "answer": 1,
+    "explanation": "Zabrakło jej wyłącznie w ostatniej, 13. edycji w 2011 roku, kiedy w fotelu jurorki zastąpiła ją Jolanta Fraszyńska.",
+    "source": "https://teleshow.wp.pl/tyszkiewicz-komentuje-odejscie-z-tanca-z-gwiazdami-za-goraco-bije-serce-przy-tym-programie-6211125657507457a"
+  },
+  {
+    "id": 647,
+    "category": "Popkultura",
+    "question": "Ile Kryształowych Kul (wygranych edycji) zdobył Rafał Maserak przez wszystkie trzynaście edycji „Tańca z gwiazdami” w TVN (2005–2011)?",
+    "answer": 2,
+    "explanation": "Wygrał z Anną Muchą w 10. edycji (2009) i z Julią Kamińską w 11. edycji (2010), a ponadto wielokrotnie przegrywał dopiero w finale.",
+    "source": "https://www.rmf.fm/magazyn/news%2C64017%2Cmaserak-zabral-glos-ws-tanca-z-gwiazdami-dziekuje-wszystkim.html"
+  },
+  {
+    "id": 648,
+    "category": "Film",
+    "question": "Ile kinowych filmów fabularnych pod tytułem „Pitbull” wyreżyserował Patryk Vega w latach 2000–2009?",
+    "answer": 1,
+    "explanation": "Wyłącznie pierwszego „Pitbulla” z 2005 roku — kolejne trzy serie z lat 2005–2008 były serialem TVP2, a kinowa kontynuacja powstała dopiero w 2016 roku.",
+    "source": "https://www.filmweb.pl/news/Patryk%2BVega%2Bkr%C4%99ci%2Bkolejnego%2B%22Pitbulla%22-128362"
+  },
+  {
+    "id": 649,
+    "category": "Popkultura",
+    "question": "Ilu mężczyzn wygrało program „Gwiazdy tańczą na lodzie” w TVP2 w latach 2007–2008, jeśli liczymy tylko gwiazdy, a nie ich zawodowych partnerów?",
+    "answer": 1,
+    "explanation": "Trzecią edycję wygrał aktor Samuel Palmer; w dwóch pierwszych triumfowały Olga Borys i Aleksandra Szwed.",
+    "source": "https://gwiazdy.wp.pl/ola-szwed-zwyciezyla-5856410018738817g",
+    "extra": "https://showmag.info/2008/12/12/samuel-palmer-i-agnieszka-dulej-zwyciezcami-gwiazdy-tancza-na-lodzie-3/"
+  },
+  {
+    "id": 650,
+    "category": "Popkultura",
+    "question": "Ile edycji programu „Taniec z gwiazdami” w TVN wygrał prezenter „Co za tydzień” Olivier Janiak?",
+    "answer": 1,
+    "explanation": "Wygrał historyczną, pierwszą polską edycję wiosną 2005 roku w parze z tancerką Kamilą Kajak.",
+    "source": "https://showmag.info/2005/06/04/oliver-i-kamila-wygrali-taniec-z-gwiazdami/"
+  },
+  {
+    "id": 651,
+    "category": "Kuchnia",
+    "question": "Ile z dwóch kierunków, które Robert Makłowicz studiował na Uniwersytecie Jagiellońskim — prawo i historia — ukończył z dyplomem?",
+    "answer": 0,
+    "explanation": "Studiował na Uniwersytecie Jagiellońskim najpierw prawo, a potem historię, ale żadnego z tych kierunków nie ukończył.",
+    "source": "https://www.maklowicz.pl/o-mnie/"
+  },
+  {
+    "id": 652,
+    "category": "Popkultura",
+    "question": "Ile ślubów cywilnych wzięli ze sobą Wojciech Cejrowski i Beata Pawlikowska według relacji podróżniczki?",
+    "answer": 0,
+    "explanation": "Pawlikowska opowiadała o ślubie kościelnym w 1994 roku, którego nie zarejestrowano w urzędzie stanu cywilnego.",
+    "source": "https://www.rmf.fm/rozrywka/news%2C80188%2Cdlatego-pawlikowska-i-cejrowski-sie-rozstali-podrozniczka-po-latach-ujawnia-prawde-o-ich-zwiazku.html"
+  },
+  {
+    "id": 653,
+    "category": "Seriale",
+    "question": "Ile edycji „Wyprawy Robinson” z Hubertem Urbańskim wyemitował TVN?",
+    "answer": 1,
+    "explanation": "Mimo ogromnego budżetu program z jesieni 2004 roku (wygrany przez Katarzynę Drzyżdżyk) nie doczekał się drugiego sezonu.",
+    "source": "https://kultura.onet.pl/film/wiadomosci/wyprawa-robinson-tajemnice-programu-co-dzisiaj-robia-uczestnicy/1xhvf6f"
+  },
+  {
+    "id": 654,
+    "category": "Film",
+    "question": "Ile Orłów zdobył Tomasz Kot za rolę Ryśka Riedla w filmie „Skazany na bluesa”?",
+    "answer": 0,
+    "explanation": "Kot otrzymał nominację. Orła za główną rolę męską zdobył Andrzej Chyra za „Komornika”.",
+    "source": "https://www.filmweb.pl/nagrody/4/362"
+  },
+  {
+    "id": 655,
+    "category": "Muzyka",
+    "question": "Ile razy zespół Łzy z Anną Wyszkoni na wokalu reprezentował Polskę w Konkursie Piosenki Eurowizji?",
+    "answer": 0,
+    "explanation": "Zespół zajął drugie miejsce w polskich eliminacjach w 2004 roku. Do Stambułu pojechał Blue Café.",
+    "source": "https://dziennik-eurowizyjny.pl/2010/11/17/eurowizja-2011-polskie-preselekcje-2004/",
+    "extra": "https://eurovisionworld.com/eurovision/poland"
+  },
+  {
+    "id": 656,
+    "category": "Muzyka",
+    "question": "Ile albumów studyjnych zdążyła wydać Mandaryna przed swoim słynnym występem na Sopot Festival we wrześniu 2005 roku?",
+    "answer": 2,
+    "explanation": "„Mandaryna.com” z 2004 roku oraz „Mandarynkowy sen”, który ukazał się 22 sierpnia 2005 — niespełna dwa tygodnie przed sopockim finałem.",
+    "source": "https://www.rmf.fm/magazyn/news%2C3065%2Cmandaryna-skonczyla-38-lat.html"
+  },
+  {
+    "id": 657,
+    "category": "Popkultura",
+    "question": "Ilu nowych jurorów pojawiło się w trzeciej edycji polskiego „Idola” pod nieobecność Kuby Wojewódzkiego?",
+    "answer": 2,
+    "explanation": "Jednego Wojewódzkiego zastąpiono aż dwójką nowych jurorów — za stołem zasiedli razem Maciej Maleńczuk i Marcin Prokop.",
+    "source": "https://muzyka.interia.pl/wiadomosci/news-nowy-idol-pieciu-jurorow%2CnId%2C1615292"
+  },
+  {
+    "id": 658,
+    "category": "Popkultura",
+    "question": "Ile głównych wygranych w wysokości miliona złotych padło w polskiej edycji teleturnieju „Milionerzy” z Hubertem Urbańskim w latach 2000–2009?",
+    "answer": 0,
+    "explanation": "Przez całą dekadę nie udało się to nikomu — pierwszym polskim milionerem został Krzysztof Wójcik dopiero 28 marca 2010 roku.",
+    "source": "https://tvn.pl/programy/milionerzy/milionerzy-o-programie-st7148764"
+  },
+  {
+    "id": 659,
+    "category": "Seriale",
+    "question": "Ile odcinków „M jak miłość” przedstawiających śmierć Hanki Mostowiak po wypadku z kartonami wyemitowano premierowo w latach 2000–2009?",
+    "answer": 0,
+    "explanation": "Odcinek ze śmiercią Hanki wyemitowano dopiero w listopadzie 2011 roku.",
+    "source": "https://swiatseriali.interia.pl/seriale/m-jak-milosc/news/news-ta-scena-zyla-cala-polska-wylicytuj-kultowe-auto-hanki-mosto%2CnId%2C8060332"
+  },
+  {
+    "id": 660,
+    "category": "Popkultura",
+    "question": "Ilu synów mają Joanna Brodzik i Paweł Wilczak, znani z serialu „Kasia i Tomek”?",
+    "answer": 2,
+    "explanation": "W lipcu 2008 roku na świat przyszli ich synowie bliźniacy — Jan i Franciszek.",
+    "source": "https://www.kobieta.pl/tak-zyjemy/gwiazdy/joanna-brodzik-o-synach-chca-byc-youtuberami-nowy-wywiad-z-joanna-brodzik-zobacz-wideo-180413054439/"
   }
 ]

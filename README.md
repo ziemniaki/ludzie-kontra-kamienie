@@ -8,7 +8,7 @@ Gra działa jako statyczna strona. Lokalnie uruchom `python3 -m http.server 8000
 
 ## Talia
 
-Gra ma 460 kart w 25 kategoriach. W całej talii są 153 zera, 154 jedynki i 153 dwójki. Karty 411–460 to pytania o filmy i seriale. Karty 361–410 pochodzą z kolejnej nadesłanej paczki.
+Gra ma 510 kart w 25 kategoriach. W całej talii jest po 170 zer, jedynek i dwójek. Karty 461–510 to 50 kolejnych pytań z różnych dziedzin, z wyjaśnieniami i źródłami. Karty 411–460 to pytania o filmy i seriale. Karty 361–410 pochodzą z kolejnej nadesłanej paczki.
 
 Pierwsze 360 kart zawiera po 120 odpowiedzi każdego rodzaju. Karty 311–360 pochodzą z nadesłanej paczki. Zawierają 17 zer, 17 jedynek i 16 dwójek.
 

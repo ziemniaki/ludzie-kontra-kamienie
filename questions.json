@@ -3889,5 +3889,408 @@
     "answer": 2,
     "explanation": "Mają córkę Cece i młodszego syna Philipa.",
     "source": "https://en.wikipedia.org/wiki/List_of_The_Office_%28American_TV_series%29_characters"
+  },
+  {
+    "id": 461,
+    "category": "Film",
+    "question": "Ile Oscarów zdobyła „Psychoza” Alfreda Hitchcocka (1960)?",
+    "answer": 0,
+    "explanation": "Miała cztery nominacje, ale nie wygrała w żadnej kategorii.",
+    "source": "https://www.oscars.org/oscars/ceremonies/1961"
+  },
+  {
+    "id": 462,
+    "category": "Film",
+    "question": "Ile Oscarów zdobył film „Thelma i Louise” (1991)?",
+    "answer": 1,
+    "explanation": "Jedyna wygrana to scenariusz oryginalny Callie Khouri.",
+    "source": "https://www.oscars.org/oscars/ceremonies/1992"
+  },
+  {
+    "id": 463,
+    "category": "Muzyka",
+    "question": "Ile konkursowych nagród Grammy zdobyła ABBA do końca 2025 roku?",
+    "answer": 0,
+    "explanation": "Mimo ogromnej kariery grupa doczekała się nominacji dopiero po reaktywacji, ale nie zwyciężyła.",
+    "source": "https://www.grammy.com/artists/abba/38599/"
+  },
+  {
+    "id": 464,
+    "category": "Nauka",
+    "question": "Ile Nagród Nobla w dziedzinie chemii zdobył Frederick Sanger?",
+    "answer": 2,
+    "explanation": "W 1958 r. za badania nad strukturą białek, a w 1980 r. za badania nad sekwencjonowaniem DNA.",
+    "source": "https://www.cam.ac.uk/news/dr-frederick-sanger-1918-2013?lang=en"
+  },
+  {
+    "id": 465,
+    "category": "Historia",
+    "question": "Ile razy Benjamin Franklin pełnił urząd prezydenta Stanów Zjednoczonych?",
+    "answer": 0,
+    "explanation": "Był dyplomatą i jednym z ojców założycieli USA, ale nigdy prezydentem kraju.",
+    "source": "https://history.state.gov/milestones/1776-1783/b-franklin"
+  },
+  {
+    "id": 466,
+    "category": "Historia",
+    "question": "Ilu papieży do końca 2025 roku przyjęło podwójne imię Jan Paweł?",
+    "answer": 2,
+    "explanation": "Jan Paweł I i Jan Paweł II.",
+    "source": "https://www.vatican.va/content/vatican/en/holy-father.index.html"
+  },
+  {
+    "id": 467,
+    "category": "Literatura",
+    "question": "Ilu braci Grimm wspólnie zasłynęło z wydania zbioru baśni „Kinder- und Hausmärchen”?",
+    "answer": 2,
+    "explanation": "Jacob i Wilhelm Grimm. Braci było więcej, ale tym przedsięwzięciem zajęli się właśnie oni.",
+    "source": "https://www.grimmwelt.de/en/journal/the-brothers-grimm/"
+  },
+  {
+    "id": 468,
+    "category": "Astronomia",
+    "question": "Ilu astronautów misji Apollo 13 stanęło na powierzchni Księżyca?",
+    "answer": 0,
+    "explanation": "Wybuch w module serwisowym zmusił załogę do rezygnacji z lądowania.",
+    "source": "https://www.nasa.gov/missions/apollo/apollo-13-mission-details/"
+  },
+  {
+    "id": 469,
+    "category": "Astronomia",
+    "question": "Ile planet podczas swojej podróży zbadała z bliska sonda Voyager 1?",
+    "answer": 2,
+    "explanation": "Jowisza i Saturna. Dalsze przeloty nad Uranem i Neptunem wykonał Voyager 2.",
+    "source": "https://science.nasa.gov/mission/voyager/planetary-voyage/"
+  },
+  {
+    "id": 470,
+    "category": "Sport",
+    "question": "Ile medali olimpijskich w skokach narciarskich zdobył słynny Eddie „Orzeł” Edwards?",
+    "answer": 0,
+    "explanation": "W Calgary w 1988 r. zajął ostatnie miejsce w obu konkursach.",
+    "source": "https://www.olympedia.org/athletes/85413"
+  },
+  {
+    "id": 471,
+    "category": "Sport",
+    "question": "Ile kamieni wypuszcza każdy zawodnik czteroosobowej drużyny w jednym endzie curlingu?",
+    "answer": 2,
+    "explanation": "Dwa; zatem każda drużyna zagrywa osiem kamieni.",
+    "source": "https://worldcurling.org/about/curling/"
+  },
+  {
+    "id": 472,
+    "category": "Gry",
+    "question": "Ile przycisków oznaczonych pojedynczą literą ma standardowy kontroler konsoli NES?",
+    "answer": 2,
+    "explanation": "A i B. Pozostałe to krzyżak oraz Start i Select; tych napisów nie liczymy.",
+    "source": "https://www.nintendo.com/en-gb/Support/Troubleshooting/How-to-Use-the-NES-Controllers-1486642.html"
+  },
+  {
+    "id": 473,
+    "category": "Gry",
+    "question": "Z ilu różnych gatunków Pokémonów można otrzymać pierwszego Pokémona od profesora Oaka w Pokémon Yellow?",
+    "answer": 1,
+    "explanation": "Pikachu jest przydzielany graczowi zamiast klasycznego wyboru spośród trzech starterów.",
+    "source": "https://bulbapedia.bulbagarden.net/wiki/Pikachu_%28Yellow%29",
+    "extra": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Yellow"
+  },
+  {
+    "id": 474,
+    "category": "Seriale",
+    "question": "Ile serc ma Doktor, tytułowy bohater „Doctor Who”?",
+    "answer": 2,
+    "explanation": "Dwa. To jedna z cech biologicznych Władców Czasu.",
+    "source": "https://www.doctorwho.tv/news-and-features/happy-whoday-54-things-you-need-to-know-about-doctor-who"
+  },
+  {
+    "id": 475,
+    "category": "Seriale",
+    "question": "Ile nagród Primetime Emmy zdobył serial science fiction „Firefly” w 2003 roku?",
+    "answer": 1,
+    "explanation": "Wyróżniono jego efekty wizualne.",
+    "source": "https://www.televisionacademy.com/shows/firefly"
+  },
+  {
+    "id": 476,
+    "category": "Ciało człowieka",
+    "question": "Ile płatków ma ludzka zastawka mitralna serca?",
+    "answer": 2,
+    "explanation": "Ma płatek przedni i tylny, dlatego bywa nazywana zastawką dwudzielną.",
+    "source": "https://my.clevelandclinic.org/health/body/23244-mitral-valve"
+  },
+  {
+    "id": 477,
+    "category": "Ciało człowieka",
+    "question": "Z iloma kośćmi tworzy staw rzepka w prawidłowym ludzkim kolanie?",
+    "answer": 1,
+    "explanation": "Wyłącznie z kością udową. Z piszczelą łączy ją więzadło rzepki, nie powierzchnia stawowa.",
+    "source": "https://www.elsevier.com/resources/anatomy/skeletal-system/appendicular-skeleton/patella/18685"
+  },
+  {
+    "id": 478,
+    "category": "Anime i manga",
+    "question": "Ile filmów pełnometrażowych wyreżyserował Satoshi Kon przed „Perfect Blue” (1997)?",
+    "answer": 0,
+    "explanation": "Psychologiczny thriller „Perfect Blue” był jego debiutem reżyserskim w pełnym metrażu.",
+    "source": "https://www.bfi.org.uk/features/where-begin-with-satoshi-kon"
+  },
+  {
+    "id": 479,
+    "category": "Anime i manga",
+    "question": "Ile spośród animacji „Ghost in the Shell” (1995) i „Ghost in the Shell 2: Innocence” (2004) wyreżyserował Mamoru Oshii?",
+    "answer": 2,
+    "explanation": "Obie; Oshii odpowiadał za reżyserię obu filmów.",
+    "source": "https://www.productionig.com/contents/works/02_/000002.html",
+    "extra": "https://www.productionig.com/contents/works/02_/000037.html"
+  },
+  {
+    "id": 480,
+    "category": "Muzyka i film",
+    "question": "Ile Oscarów w kategorii najlepszej oryginalnej muzyki zdobył film „Amadeusz” Miloša Formana?",
+    "answer": 0,
+    "explanation": "Film zdobył osiem Oscarów, ale nie za oryginalną muzykę. Wykorzystywał przede wszystkim już istniejące dzieła Mozarta.",
+    "source": "https://www.oscars.org/oscars/ceremonies/1985"
+  },
+  {
+    "id": 481,
+    "category": "Moda",
+    "question": "Ile liter G składa się na klasyczny emblemat Double G domu mody Gucci?",
+    "answer": 2,
+    "explanation": "Dwie, nawiązujące do inicjałów założyciela Guccia Gucciego.",
+    "source": "https://www.gucci.com/pl/en_gb/pr/jewellery-watches/silver-jewellery/silver-necklaces/gg-marmont-pendant-necklace-p-770724J84008106"
+  },
+  {
+    "id": 482,
+    "category": "Moda",
+    "question": "Ile liter zawiera sam znak graficzny Swoosh marki Nike, bez towarzyszącego mu napisu?",
+    "answer": 0,
+    "explanation": "To charakterystyczny abstrakcyjny znak zaprojektowany przez Carolyn Davidson.",
+    "source": "https://about.nike.com/en/magazine/nike-swoosh-logo-history"
+  },
+  {
+    "id": 483,
+    "category": "Kuchnia",
+    "question": "Ile składników alkoholowych zawiera klasyczny koktajl Black Russian, nie licząc lodu?",
+    "answer": 2,
+    "explanation": "Wódkę i likier kawowy Kahlúa.",
+    "source": "https://www.kahlua.com/en-us/drinks/black-russian/"
+  },
+  {
+    "id": 484,
+    "category": "Sztuka",
+    "question": "Ile zegarków na obrazie „Trwałość pamięci” Salvadora Dalego zachowuje sztywną, nieobwisłą formę?",
+    "answer": 1,
+    "explanation": "Jeden, leżący tarczą do dołu i pokryty mrówkami. Pozostałe trzy są miękkie.",
+    "source": "https://www.moma.org/collection/works/79018?locale=en"
+  },
+  {
+    "id": 485,
+    "category": "Sztuka",
+    "question": "Ilu z dwojga modeli obrazu „American Gothic” Granta Wooda było jego rodzicami?",
+    "answer": 0,
+    "explanation": "Pozowali jego siostra Nan oraz dentysta Byron McKeeby.",
+    "source": "https://archive.artic.edu/homer_exhb/assets/Rsrc_001087.pdf#page=65"
+  },
+  {
+    "id": 486,
+    "category": "Architektura",
+    "question": "Ile wielkich dzwonowych wież wieńczy zachodnią fasadę paryskiej Notre-Dame?",
+    "answer": 2,
+    "explanation": "Dwie, północna i południowa, ukończone w XIII wieku.",
+    "source": "https://www.notredamedeparis.fr/en/understand/architecture/the-western-facade/"
+  },
+  {
+    "id": 487,
+    "category": "Geografia",
+    "question": "Z iloma państwami graniczy lądowo Monako?",
+    "answer": 1,
+    "explanation": "Tylko z Francją; od południa ma wybrzeże Morza Śródziemnego.",
+    "source": "https://archive.govglance.org/factbook/monaco"
+  },
+  {
+    "id": 488,
+    "category": "Geografia",
+    "question": "Z iloma niepodległymi państwami graniczy lądowo rosyjski obwód kaliningradzki?",
+    "answer": 2,
+    "explanation": "Z Polską i Litwą.",
+    "source": "https://www.europarl.europa.eu/document/activities/cont/201306/20130627ATT68722/20130627ATT68722EN.pdf#page=7"
+  },
+  {
+    "id": 489,
+    "category": "Zwierzęta",
+    "question": "Ile palców ma na każdej przedniej kończynie leniwiec dwupalczasty?",
+    "answer": 2,
+    "explanation": "Dwa z długimi pazurami; tylne kończyny mają po trzy.",
+    "source": "https://nationalzoo.si.edu/animals/two-toed-sloth"
+  },
+  {
+    "id": 490,
+    "category": "Zwierzęta",
+    "question": "Ile jadowitych ostróg ma zwykle dorosły samiec dziobaka?",
+    "answer": 2,
+    "explanation": "Po jednej na każdej tylnej kończynie.",
+    "source": "https://www.animaldiversity.org/accounts/Ornithorhynchus_anatinus/"
+  },
+  {
+    "id": 491,
+    "category": "Codzienność",
+    "question": "Z ilu odmiennych kolorystycznie metalowych części złożono brytyjską monetę jednofuntową wprowadzoną w 2017 r.?",
+    "answer": 2,
+    "explanation": "Ma złocisty pierścień i srebrzysty środek.",
+    "source": "https://www.royalmint.com/new-pound-coin"
+  },
+  {
+    "id": 492,
+    "category": "Nauka",
+    "question": "Ile córek Marii Skłodowskiej-Curie odebrało indywidualnie lub wspólnie Nagrodę Nobla?",
+    "answer": 1,
+    "explanation": "Irène Joliot-Curie otrzymała Nobla z chemii razem z mężem w 1935 roku; Ève była pisarką.",
+    "source": "https://www.nobelprize.org/uploads/sites/2/2025/05/Curie-Curie-1903-Radioaktiv-stralning.pdf#page=1"
+  },
+  {
+    "id": 493,
+    "category": "Nauka",
+    "question": "Ile kategorii Nagrody Nobla nosi oficjalnie nazwę „matematyka”?",
+    "answer": 0,
+    "explanation": "Nie ma nagrody Nobla z matematyki. Jedną z jej prestiżowych nagród jest Nagroda Abela.",
+    "source": "https://www.nobelprize.org/uploads/2019/12/NobelCreations_Teachers_Guide.pdf#page=1"
+  },
+  {
+    "id": 494,
+    "category": "Biologia",
+    "question": "Ile kopii chromosomu X ma komórka somatyczna o klasycznym kariotypie 45,X (zespół Turnera)?",
+    "answer": 1,
+    "explanation": "Jedną. Brakuje drugiego chromosomu płciowego.",
+    "source": "https://medlineplus.gov/genetics/condition/turner-syndrome/"
+  },
+  {
+    "id": 495,
+    "category": "Biologia",
+    "question": "Z ilu nici RNA składa się typowy genom wirusa SARS-CoV-2?",
+    "answer": 1,
+    "explanation": "Z jednej nici RNA o dodatniej polarności.",
+    "source": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/covid-19.html"
+  },
+  {
+    "id": 496,
+    "category": "Literatura",
+    "question": "Ile powieści Jane Austen ukazało się pod jej pełnym imieniem i nazwiskiem jeszcze za jej życia?",
+    "answer": 0,
+    "explanation": "Publikowała anonimowo; pierwsza książka była podpisana jedynie „By a Lady”.",
+    "source": "https://www.bl.uk/stories/blogs/posts/jane-austen-names-and-notability"
+  },
+  {
+    "id": 497,
+    "category": "Codzienność",
+    "question": "Ile spośród dwunastu gwiazd na fladze Unii Europejskiej symbolizuje konkretne państwo członkowskie?",
+    "answer": 0,
+    "explanation": "Dwanaście gwiazd tworzy symbol jedności, solidarności i harmonii; nie reprezentują poszczególnych państw.",
+    "source": "https://european-union.europa.eu/principles-countries-history/symbols/european-flag_en"
+  },
+  {
+    "id": 498,
+    "category": "Transport",
+    "question": "Ile pełnych orbit wokół Merkurego wykonała sonda Mariner 10?",
+    "answer": 0,
+    "explanation": "Do Merkurego zbliżyła się trzykrotnie, lecz były to przeloty, a nie wejście na orbitę planety.",
+    "source": "https://www.jpl.nasa.gov/missions/mariner-10/"
+  },
+  {
+    "id": 499,
+    "category": "Architektura",
+    "question": "Ile wind pozwala wjechać aż do wnętrza korony Statuy Wolności w Nowym Jorku?",
+    "answer": 0,
+    "explanation": "Z poziomu cokołu do korony trzeba wspiąć się po schodach.",
+    "source": "https://www.nps.gov/stli/planyourvisit/visit-the-crown.htm?lv=true"
+  },
+  {
+    "id": 500,
+    "category": "Gry",
+    "question": "Na ile sposobów można legalnie wykonać roszadę, aby wyprowadzić własnego króla bezpośrednio spod szacha?",
+    "answer": 0,
+    "explanation": "Roszada jest zabroniona, gdy król jest szachowany, nawet jeśli końcowe pole byłoby bezpieczne.",
+    "source": "https://www.chess.com/terms/castling-chess"
+  },
+  {
+    "id": 501,
+    "category": "Sport",
+    "question": "Ile medali w konkursach sztuki przyznano na letnich igrzyskach olimpijskich w Helsinkach w 1952 roku?",
+    "answer": 0,
+    "explanation": "Po igrzyskach w Londynie w 1948 roku rywalizację artystyczną zastąpiono wystawami i wydarzeniami kulturalnymi.",
+    "source": "https://www.olympics.com/ioc/news/a-meeting-of-muscles-and-minds"
+  },
+  {
+    "id": 502,
+    "category": "Kuchnia polska",
+    "question": "Ile jajek przewiduje przepis na wielkopolski żur na kiełbasie z książki Józefa Burszty, przytoczony przez Ministerstwo Rolnictwa?",
+    "answer": 0,
+    "explanation": "Konkursy sztuki zakończyły się po igrzyskach londyńskich w 1948 roku. W Helsinkach funkcjonował już program wydarzeń kulturalnych bez rywalizacji o medale.",
+    "source": "https://www.gov.pl/web/rolnictwo/zur-na-kielbasie"
+  },
+  {
+    "id": 503,
+    "category": "Astronomia",
+    "question": "Ile spośród teleskopów kosmicznych Hubble’a i Jamesa Webba krąży wokół punktu libracyjnego L2 układu Słońce–Ziemia?",
+    "answer": 1,
+    "explanation": "W recepturze Burszty jest zakwas, wywar z kiełbasy i włoszczyzny, czosnek i pietruszka; podaje się ją z ziemniakami i słoniną. Nie wymienia jajek.",
+    "source": "https://science.nasa.gov/mission/hubble/observatory/hubble-vs-webb/"
+  },
+  {
+    "id": 504,
+    "category": "Codzienność",
+    "question": "Ile spośród teleskopów Hubble’a i Jamesa Webba porusza się po orbicie wokół punktu L2 układu Słońce–Ziemia?",
+    "answer": 1,
+    "explanation": "CC BY wymaga atrybucji. CC0 jest narzędziem zrzeczenia się praw w możliwym zakresie, choć inne przepisy mogą nakładać własne obowiązki.",
+    "source": "https://creativecommons.org/share-your-work/cclicenses/",
+    "extra": "https://wiki.creativecommons.org/CC0_FAQ"
+  },
+  {
+    "id": 505,
+    "category": "Geografia",
+    "question": "Ile Oscarów zdobył czeski film „Kola” (Kolya) z 1996 roku?",
+    "answer": 1,
+    "explanation": "W 1997 r. otrzymał Oscara za najlepszy film nieanglojęzyczny.",
+    "source": "https://www.oscars.org/oscars/ceremonies/1997/F--J?qt-honorees=1"
+  },
+  {
+    "id": 506,
+    "category": "Historia",
+    "question": "Ile barw miała oficjalna flaga Libii używana w latach 1977–2011?",
+    "answer": 1,
+    "explanation": "Była w całości zielona, bez żadnego dodatkowego godła ani napisu.",
+    "source": "https://www.savaflags.org.za/spec/Libya%20-%20national%20-%201977%20-%202011.pdf#page=1"
+  },
+  {
+    "id": 507,
+    "category": "Historia",
+    "question": "Ilu autorów miała pierwotna wersja projektu Deklaracji Niepodległości Stanów Zjednoczonych sporządzona przed poprawkami komisji?",
+    "answer": 1,
+    "explanation": "Głównym autorem projektu był Thomas Jefferson, a inni członkowie komisji wprowadzali poprawki.",
+    "source": "https://www.loc.gov/exhibitions/declarations-promise/drafting-the-declaration/"
+  },
+  {
+    "id": 508,
+    "category": "Przyroda",
+    "question": "Ile głównych kalder szczytowych wulkanu Mauna Loa wymienia USGS?",
+    "answer": 1,
+    "explanation": "Mokuʻāweoweo to wielkie zagłębienie na szczycie hawajskiego wulkanu. Erupcje zachodzą też w dwóch strefach ryftowych.",
+    "source": "https://www.usgs.gov/volcanoes/mauna-loa/frequently-asked-questions-about-mauna-loa-volcano"
+  },
+  {
+    "id": 509,
+    "category": "Kuchnia polska",
+    "question": "Ile rodzajów mąki jest obowiązkowych w obwarzanku krakowskim ChOG według opisu IJHARS?",
+    "answer": 1,
+    "explanation": "Mąka pszenna jest podstawą; dodatek żytniej do 30% jest dozwolony, ale nieobowiązkowy.",
+    "source": "https://www.gov.pl/web/ijhars/obwarzanek-krakowski-chog--czyli-chrupanie-na-okraglo"
+  },
+  {
+    "id": 510,
+    "category": "Historia",
+    "question": "Ile kopalń soli (nie innych obiektów) wchodzi w skład wpisu UNESCO „Królewskie Kopalnie Soli w Wieliczce i Bochni”?",
+    "answer": 2,
+    "explanation": "Wieliczka i Bochnia. Trzecim elementem wpisu jest Zamek Żupny w Wieliczce.",
+    "source": "https://whc.unesco.org/en/list/32"
   }
 ]

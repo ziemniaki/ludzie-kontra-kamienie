@@ -8,7 +8,7 @@ Gra działa jako statyczna strona. Lokalnie uruchom `python3 -m http.server 8000
 
 ## Talia
 
-Gra ma 660 kart w 25 kategoriach. W talii jest 221 zer, 220 jedynek i 219 dwójek. Karty 611–660 dotyczą głównie polskiej telewizji, muzyki i sportu z pierwszej dekady XXI wieku. Karty 561–610 dodają po dwa pytania w każdej kategorii. Karty 511–560 dotyczą polskiej popkultury, telewizji, muzyki i sportu, głównie z pierwszej dekady XXI wieku. Karty 461–510 to 50 kolejnych pytań z różnych dziedzin, z wyjaśnieniami i źródłami. Karty 411–460 to pytania o filmy i seriale. Karty 361–410 pochodzą z kolejnej nadesłanej paczki.
+Gra ma 710 kart w 26 kategoriach. W talii jest 237 zer, 237 jedynek i 236 dwójek. Karty 661–710 to autorskie łamigłówki logiczne. Każda zawiera wyjaśnienie i odsyła do obliczeń w logic.cjs. Karty 611–660 dotyczą głównie polskiej telewizji, muzyki i sportu z pierwszej dekady XXI wieku. Karty 561–610 dodają po dwa pytania w każdej kategorii. Karty 511–560 dotyczą polskiej popkultury, telewizji, muzyki i sportu, głównie z pierwszej dekady XXI wieku. Karty 461–510 to 50 kolejnych pytań z różnych dziedzin, z wyjaśnieniami i źródłami. Karty 411–460 to pytania o filmy i seriale. Karty 361–410 pochodzą z kolejnej nadesłanej paczki.
 
 Pierwsze 360 kart zawiera po 120 odpowiedzi każdego rodzaju. Karty 311–360 pochodzą z nadesłanej paczki. Zawierają 17 zer, 17 jedynek i 16 dwójek.
 

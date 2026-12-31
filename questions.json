@@ -5505,5 +5505,405 @@
     "answer": 2,
     "explanation": "W lipcu 2008 roku na świat przyszli ich synowie bliźniacy — Jan i Franciszek.",
     "source": "https://www.kobieta.pl/tak-zyjemy/gwiazdy/joanna-brodzik-o-synach-chca-byc-youtuberami-nowy-wywiad-z-joanna-brodzik-zobacz-wideo-180413054439/"
+  },
+  {
+    "id": 661,
+    "category": "Logika",
+    "question": "Klucz jest w jednej ze skrytek 0, 1, 2. Napisy na nich głoszą kolejno „Tu”, „Nie w zerowej”, „Nie tutaj”. Tylko jeden mówi prawdę. Jaki numer ma skrytka z kluczem?",
+    "answer": 2,
+    "explanation": "Pierwsze dwa napisy sobie przeczą, więc jeden już mówi prawdę. Trzeci musi kłamać. Klucz jest w dwójce.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L72"
+  },
+  {
+    "id": 662,
+    "category": "Logika",
+    "question": "Każde z dwojga, Ada i Bartek, albo zawsze kłamie, albo zawsze mówi prawdę. Ada mówi „Oboje kłamiemy”. Ilu z nich mówi prawdę?",
+    "answer": 1,
+    "explanation": "Prawdomówna Ada nie mogłaby tak powiedzieć. Skoro kłamie, nie kłamią oboje. Bartek mówi prawdę.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L74"
+  },
+  {
+    "id": 663,
+    "category": "Logika",
+    "question": "W urnie są kule z numerami od 1 do 6. Losujesz trzy różne kule. Ile trójek o sumie 10 składa się wyłącznie z liczb nieparzystych?",
+    "answer": 0,
+    "explanation": "Trzy nieparzyste liczby zawsze dają nieparzystą sumę. Dziesięć jest parzyste.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L76"
+  },
+  {
+    "id": 664,
+    "category": "Logika",
+    "question": "W kolejce stoją Iga, Ola, Ewa i Jan. Ola jest tuż za Igą. Jan jest za Olą, ale nie jest ostatni. Ile osób stoi za Janem?",
+    "answer": 1,
+    "explanation": "Para Iga–Ola zajmuje dwa miejsca przed Janem. Jan musi być trzeci. Za nim zostaje Ewa.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L78"
+  },
+  {
+    "id": 665,
+    "category": "Logika",
+    "question": "Trzy skrzaty mają różne dodatnie liczby monet, razem siedem. Ile monet ma środkowy pod względem bogactwa?",
+    "answer": 2,
+    "explanation": "Najmniejsza trójka to 1, 2, 3. Jedyną nadwyżkę można dołożyć tylko najbogatszemu, inaczej powstanie remis.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L80"
+  },
+  {
+    "id": 666,
+    "category": "Logika",
+    "question": "Na trzech kartach są liczby 1, 2 i 3, każda raz. Każda karta ma z tyłu inną z tych liczb niż z przodu. Z tyłu też nie ma powtórek. Ile układów tyłów jest możliwych?",
+    "answer": 2,
+    "explanation": "Za jedynką może być 2 albo 3. W obu przypadkach reszta jest wymuszona. Układy to 231 i 312.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L82"
+  },
+  {
+    "id": 667,
+    "category": "Logika",
+    "question": "W zamkniętym kręgu siedzi siedem osób. Każda ma mieć jednego sąsiada w kapeluszu i jednego bez. Ile układów kapeluszy spełnia warunek?",
+    "answer": 0,
+    "explanation": "Co dwa miejsca stan kapelusza musi się zmieniać. Po siedmiu takich skokach wracasz na start z przeciwnym stanem.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L84"
+  },
+  {
+    "id": 668,
+    "category": "Logika",
+    "question": "Na stole są karty A, K, 4 i 7. Każda ma literę po jednej stronie i cyfrę po drugiej. Ile kart co najmniej trzeba odwrócić, by sprawdzić zasadę „Każda samogłoska ma z tyłu parzystą cyfrę”?",
+    "answer": 2,
+    "explanation": "Sprawdź A i 7. Za A nie może być nieparzystej cyfry, a za 7 samogłoski. Ani K, ani 4 nie mogą obalić zasady.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L86"
+  },
+  {
+    "id": 669,
+    "category": "Logika",
+    "question": "Każdy z trzech braci ma dokładnie tyle samo braci co sióstr. Wszyscy mają tych samych rodziców. Ile sióstr ma każda z dziewczynek w tej rodzinie?",
+    "answer": 1,
+    "explanation": "Każdy chłopiec ma dwóch braci, więc dziewczynek jest dwie. Każda ma jedną siostrę.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L88"
+  },
+  {
+    "id": 670,
+    "category": "Logika",
+    "question": "Zapisano liczby od 1 do 9. W ruchu ścierasz dwie i wpisujesz ich różnicę bez znaku. Ile parzystych wartości może mieć ostatnia liczba?",
+    "answer": 0,
+    "explanation": "Suma początkowa to 45. Zastąpienie pary różnicą odejmuje od sumy podwojoną mniejszą liczbę. Zostanie liczba nieparzysta.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L90"
+  },
+  {
+    "id": 671,
+    "category": "Logika",
+    "question": "Trzy lampy A, B, C są zgaszone. Jeden guzik przełącza A i B, drugi B i C. Ile różnych zestawów dokładnie dwóch świecących lamp można uzyskać, jeśli B ma być zgaszona?",
+    "answer": 1,
+    "explanation": "Przy zgaszonej B muszą świecić A i C. Naciśnij oba guziki po razie. B zmieni stan dwukrotnie.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L92"
+  },
+  {
+    "id": 672,
+    "category": "Logika",
+    "question": "W worku są trzy czerwone i trzy niebieskie kule. Wyjęto cztery. Ile czerwonych trzeba było wyjąć, jeśli w worku zostało po tyle samo kul każdego koloru?",
+    "answer": 2,
+    "explanation": "Zostały dwie kule, czyli po jednej z każdego koloru. Z trzech czerwonych wyjęto dwie.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L94"
+  },
+  {
+    "id": 673,
+    "category": "Logika",
+    "question": "Na wyspie każdy zawsze kłamie albo zawsze mówi prawdę. Ala mówi „Ben kłamie”, Ben „Celina kłamie”, Celina „Ala kłamie”. Ile jest spójnych podziałów ról?",
+    "answer": 0,
+    "explanation": "Każda sąsiednia para musi mieć przeciwne role. Po trzech zmianach ról Ala musiałaby być własnym przeciwieństwem.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L96"
+  },
+  {
+    "id": 674,
+    "category": "Logika",
+    "question": "Kłódka ma kod z cyfr 0, 1, 2 użytych po jednej. Próby 012 i 120 mają po jednej cyfrze na właściwym miejscu. W próbie 201 środkowa cyfra jest trafiona. Jaka jest pierwsza cyfra kodu?",
+    "answer": 1,
+    "explanation": "W środku jest 0. Zostają 102 i 201. W kodzie 201 próba 012 nie miałaby żadnego trafienia. Zostaje 102.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L98"
+  },
+  {
+    "id": 675,
+    "category": "Logika",
+    "question": "W szufladzie są czarne, białe i szare skarpety, po pięć każdego koloru. Wyciągasz pięć w ciemno. Ile par jednakowego koloru na pewno da się utworzyć, jeśli każdej skarpety wolno użyć raz, a pary mogą mieć różne kolory?",
+    "answer": 1,
+    "explanation": "Przy układzie 3, 1, 1 powstaje tylko jedna para. Bez żadnej pary dałoby się wyjąć najwyżej trzy skarpety.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L100"
+  },
+  {
+    "id": 676,
+    "category": "Logika",
+    "question": "Na wadze dwie gruszki równoważą jabłko i śliwkę. Jabłko waży tyle co trzy śliwki. Ile śliwek równoważy gruszkę, jeśli owoce tego samego rodzaju ważą tyle samo?",
+    "answer": 2,
+    "explanation": "Dwie gruszki ważą tyle co cztery śliwki. Jedna gruszka odpowiada dwóm.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L102"
+  },
+  {
+    "id": 677,
+    "category": "Logika",
+    "question": "W turnieju czterech drużyn każda gra raz z każdą, bez remisów. Ile drużyn może mieć po trzy zwycięstwa, jeśli każda drużyna przegrała co najmniej raz?",
+    "answer": 0,
+    "explanation": "Każda gra tylko trzy mecze. Po choćby jednej porażce pozostają najwyżej dwa zwycięstwa.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L104"
+  },
+  {
+    "id": 678,
+    "category": "Logika",
+    "question": "W kwadracie 3 × 3 zaznaczono cztery narożne pola. Nie wolno przesuwać kawałków. Ile prostych cięć co najmniej trzeba wykonać, by każde znalazło się na osobnym kawałku?",
+    "answer": 2,
+    "explanation": "Jedna prosta daje najwyżej dwa kawałki. Pionowe i poziome cięcie między polami rozdzielą wszystkie narożniki.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L106"
+  },
+  {
+    "id": 679,
+    "category": "Logika",
+    "question": "Pociąg ma pięć wagonów. Bar jest tuż przed sypialnym i za pocztowym. Między pocztowym a sypialnym są dwa wagony. Ile wagonów dzieli pocztowy od baru?",
+    "answer": 1,
+    "explanation": "Bar zajmuje drugie z dwóch miejsc między pocztowym a sypialnym. Zostaje jedno miejsce przed barem.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L108"
+  },
+  {
+    "id": 680,
+    "category": "Logika",
+    "question": "Na tarczy zegara pionek startuje na 12. W każdym ruchu skacze o cztery godziny do przodu. Ile spośród pól 2, 6 i 10 może odwiedzić?",
+    "answer": 0,
+    "explanation": "Pionek krąży po polach 12, 4, 8. Żadna z podanych liczb do tego cyklu nie należy.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L110"
+  },
+  {
+    "id": 681,
+    "category": "Logika",
+    "question": "Z trzech identycznych z wyglądu monet jedna jest lżejsza. Ile ważeń na wadze szalkowej bez odważników wystarczy w najgorszym przypadku, jeśli wybierzesz najlepszą strategię?",
+    "answer": 1,
+    "explanation": "Porównaj dwie monety. Jeśli ważą tyle samo, szukasz trzeciej. W przeciwnym razie wskazuje ją wyższa szalka.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L112"
+  },
+  {
+    "id": 682,
+    "category": "Logika",
+    "question": "Dwie kostki mają ścianki od 1 do 6. Suma oczek wynosi 8, a iloczyn jest nieparzysty. Ile takich wyników jest możliwych, jeśli kostki mają różne kolory?",
+    "answer": 2,
+    "explanation": "Oba wyniki muszą być nieparzyste. Pasują 3 i 5 w obu kolejnościach.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L114"
+  },
+  {
+    "id": 683,
+    "category": "Logika",
+    "question": "W pokoju są cztery osoby. Każda uścisnęła dłoń innej liczbie osób z tej czwórki. Ile układów powitań spełnia ten opis?",
+    "answer": 0,
+    "explanation": "Liczby musiałyby wynosić 0, 1, 2 i 3. Osoba witająca wszystkich musiałaby przywitać się także z tą, która nie witała nikogo.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L116"
+  },
+  {
+    "id": 684,
+    "category": "Logika",
+    "question": "Na stole leżą cztery zakryte karty. Dokładnie dwie są czerwone. Ile kart trzeba odsłonić w najlepszym możliwym przypadku, żeby znać kolor wszystkich czterech?",
+    "answer": 2,
+    "explanation": "Jedna karta nie wystarczy. Jeśli pierwsze dwie są tego samego koloru, obie pozostałe mają przeciwny kolor.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L118"
+  },
+  {
+    "id": 685,
+    "category": "Logika",
+    "question": "Tylko jedno ze zdań jest prawdziwe. A mówi „W sejfie jest zero monet”. B mówi „Jest najwyżej jedna”. C mówi „Jest mniej niż trzy”. Ile monet jest w sejfie?",
+    "answer": 2,
+    "explanation": "Jeśli A lub B mówi prawdę, C też. Zatem tylko C ma rację. Monet jest mniej niż trzy, ale więcej niż jedna.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L120"
+  },
+  {
+    "id": 686,
+    "category": "Logika",
+    "question": "Trzy osoby zajęły miejsca 1, 2 i 3. Ada jest przed Benem, Ben przed Celiną, a Celina przed Adą. Ile kolejności spełnia wszystkie trzy relacje?",
+    "answer": 0,
+    "explanation": "Z pierwszych dwóch relacji wynika, że Ada jest przed Celiną. Trzecia wymaga czegoś przeciwnego.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L122"
+  },
+  {
+    "id": 687,
+    "category": "Logika",
+    "question": "W pewnym miesiącu są aż pięć poniedziałków, pięć wtorków i pięć śród. Ile czwartków przypada w nim ponad zwykłe cztery?",
+    "answer": 0,
+    "explanation": "Po czterech pełnych tygodniach zostają najwyżej trzy dni. Wszystkie zajęły już poniedziałek, wtorek i środa.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L124"
+  },
+  {
+    "id": 688,
+    "category": "Logika",
+    "question": "Na starcie jest pięciu biegaczy. Każdy z nich dokładnie raz wyprzedził każdego, kto startował przed nim. Innych zmian kolejności nie było. Ilu biegaczy ukończyło wyścig przed osobą, która startowała trzecia?",
+    "answer": 2,
+    "explanation": "Każda para odwróciła swoją kolejność. Wynik to 5, 4, 3, 2, 1. Środkowa osoba nadal jest trzecia.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L126"
+  },
+  {
+    "id": 689,
+    "category": "Logika",
+    "question": "Są trzy pudełka. Jedno zawiera tylko migdały, drugie tylko orzechy laskowe, trzecie mieszankę. Wszystkie etykiety są błędne. Ile pojedynczych sztuk wystarczy wyjąć bez patrzenia do środka, by na pewno poprawić wszystkie etykiety?",
+    "answer": 1,
+    "explanation": "Wyjmij jedną sztukę z pudełka z napisem „mieszanka”. Ma jednolitą zawartość. Pozostałe etykiety da się ustalić przez wykluczenie.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L128"
+  },
+  {
+    "id": 690,
+    "category": "Logika",
+    "question": "Na kartce widnieje 100. W ruchu wolno dodać 6 lub odjąć 9. Ile liczb ze zbioru 0, 3, 6 można w ten sposób osiągnąć?",
+    "answer": 0,
+    "explanation": "Obie operacje zachowują resztę z dzielenia przez trzy. Startujesz z resztą jeden, a wszystkie cele mają resztę zero.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L130"
+  },
+  {
+    "id": 691,
+    "category": "Logika",
+    "question": "W rzędzie pięciu foteli trzeba posadzić trzy osoby tak, by nikt nie siedział obok nikogo. Ile różnych zestawów zajętych foteli jest możliwych, jeśli nie rozróżniamy osób?",
+    "answer": 1,
+    "explanation": "Dwie przerwy zużywają wszystkie wolne miejsca. Zostają wyłącznie fotele 1, 3 i 5.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L132"
+  },
+  {
+    "id": 692,
+    "category": "Logika",
+    "question": "Pies goni kota po okrągłym torze z sześcioma polami. Kot jest dwa pola przed nim. W każdym takcie pies idzie o trzy pola, kot o dwa w tę samą stronę. Po ilu taktach po raz pierwszy skończą ruch na tym samym polu?",
+    "answer": 2,
+    "explanation": "Pies zyskuje jedno pole na takt. Po dwóch taktach obaj stoją na polu startowym psa.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L134"
+  },
+  {
+    "id": 693,
+    "category": "Logika",
+    "question": "Ktoś schował monetę pod jednym z kubków A, B, C. Wiadomo, że jeśli nie leży pod A, to leży pod B. Pod B jej nie ma. Ile kubków trzeba podnieść, żeby wyjąć monetę bez zgadywania?",
+    "answer": 1,
+    "explanation": "Gdyby nie było jej pod A, musiałaby być pod B. Wystarczy podnieść A.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L136"
+  },
+  {
+    "id": 694,
+    "category": "Logika",
+    "question": "Dziewięć pól planszy 3 × 3 trzeba pokryć kostkami domina, każda zajmuje dwa sąsiednie pola. Ile jest pełnych pokryć bez nakładania i wystawania poza planszę?",
+    "answer": 0,
+    "explanation": "Każda kostka dodaje dwa pola. Żadna liczba par nie da dziewięciu pól.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L138"
+  },
+  {
+    "id": 695,
+    "category": "Logika",
+    "question": "W ciemności masz znaleźć dwie baterie tej samej marki. W pudełku są cztery marki, po trzy sztuki. Masz już trzy różne marki w dłoni. Ile dodatkowych baterii musisz wyjąć, żeby mieć pewność trafienia pary?",
+    "answer": 2,
+    "explanation": "Czwarta bateria może być nowej marki. Piąta musi powtórzyć którąś z czterech.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L140"
+  },
+  {
+    "id": 696,
+    "category": "Logika",
+    "question": "Na planszy 2 × 3 każdy rząd ma zawierać dokładnie jeden pusty kubek, a każda kolumna co najmniej jeden pusty. Reszta kubków jest pełna. Ile układów spełnia oba warunki?",
+    "answer": 0,
+    "explanation": "Rzędy dają razem dwa puste kubki. Trzy kolumny wymagają co najmniej trzech.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L142"
+  },
+  {
+    "id": 697,
+    "category": "Logika",
+    "question": "Na stole leżą karty z cyframi 0, 1 i 2. Ile różnych trzycyfrowych liczb parzystych większych od 150 ułożysz, używając każdej karty raz?",
+    "answer": 1,
+    "explanation": "Z jedynką na początku największa liczba to 120. Z dwójką na początku tylko 210 jest parzyste.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L144"
+  },
+  {
+    "id": 698,
+    "category": "Logika",
+    "question": "Na mapie są cztery miasta A, B, C, D. Drogi prowadzą w obie strony między A i B, B i C, C i D, D i A oraz B i D. Ile miast może być początkiem spaceru każdą drogą dokładnie raz?",
+    "answer": 2,
+    "explanation": "W środku trasy każdemu wejściu odpowiada wyjście. Zacząć i skończyć trzeba w B i D. Działa trasa B–A–D–C–B–D i jej odwrotność.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L146"
+  },
+  {
+    "id": 699,
+    "category": "Logika",
+    "question": "Ktoś zmienił kolejność trzech różnych książek na półce. Dokładnie jedna została na swoim miejscu. Ile zamian dwóch książek wystarczy, by przywrócić początkowy porządek?",
+    "answer": 1,
+    "explanation": "Pozostałe dwie musiały zamienić się miejscami. Wystarczy je zamienić ponownie.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L148"
+  },
+  {
+    "id": 700,
+    "category": "Logika",
+    "question": "W skrzyni są żetony po 4 i po 7 punktów. Ile kombinacji liczby żetonów obu rodzajów daje dokładnie 13 punktów?",
+    "answer": 0,
+    "explanation": "Bez siódemki 13 nie dzieli się przez 4. Po jednej siódemce zostaje 6, a dwie dają już 14.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L150"
+  },
+  {
+    "id": 701,
+    "category": "Logika",
+    "question": "Ala i Ben mają na czołach po liczbie z zestawu 0, 1, 2. Liczby różnią się o jeden. Każde widzi tylko cudzą liczbę. Ala szczerze mówi „Nie znam swojej”. Jaką liczbę ma Ben?",
+    "answer": 1,
+    "explanation": "Gdyby Ben miał 0 lub 2, Ala wiedziałaby, że ma 1. Tylko widok jedynki zostawia jej wybór między 0 a 2.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L152"
+  },
+  {
+    "id": 702,
+    "category": "Logika",
+    "question": "Z trzech białych i dwóch czarnych czapek rozdano trzy. Ala widzi czapki Bena i Celiny, Ben tylko Celiny. Oboje znają zasady i rozumują bezbłędnie. Ala mówi zgodnie z prawdą, że nie zna swojego koloru. Ben słyszy to i też nie zna swojego. Ile czarnych czapek nosi Celina?",
+    "answer": 0,
+    "explanation": "Ala nie widzi dwóch czarnych. Gdyby Celina miała czarną, Ben wiedziałby już, że sam ma białą. Skoro nie wie, Celina ma białą.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L154"
+  },
+  {
+    "id": 703,
+    "category": "Logika",
+    "question": "Jedne z trojga drzwi prowadzą na wolność. Obaj strażnicy wiedzą które. Jeden zawsze kłamie, drugi zawsze mówi prawdę. Możesz pytać o to, co odpowiedziałby drugi. Ile pytań typu „tak lub nie” trzeba zadać jednemu z nich przy najlepszej strategii w najgorszym przypadku?",
+    "answer": 2,
+    "explanation": "Jedna odpowiedź ma tylko dwa warianty. Pytaj o kolejne drzwi „Czy drugi powiedziałby, że to te?”. Obaj odwracają prawdę. Po dwóch pytaniach znasz wynik.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L156"
+  },
+  {
+    "id": 704,
+    "category": "Logika",
+    "question": "Na pięciu kartach zapisano po jednym zdaniu. Karta numer n głosi „Dokładnie n z tych pięciu zdań jest prawdziwych”. Numery to 1, 2, 3, 4, 5. Ile różnych liczb prawdziwych zdań jest logicznie możliwych?",
+    "answer": 2,
+    "explanation": "Może być zero, bo żadna karta nie mówi o zerze. Może być też jedno, wtedy rację ma karta 1. Dwie różne karty nie mogą mieć jednocześnie racji.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L158"
+  },
+  {
+    "id": 705,
+    "category": "Logika",
+    "question": "Siedem osób głosuje na A lub B. A wygrywa. Gdyby dwie osoby głosujące na A zmieniły głos na B, wygrałoby B. O ile głosów co najmniej wygrało A?",
+    "answer": 1,
+    "explanation": "Przewaga mogła wynosić jeden albo trzy głosy. Wynik 4 do 3 po zmianie staje się 2 do 5. Remis przy siedmiu głosach jest niemożliwy.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L160"
+  },
+  {
+    "id": 706,
+    "category": "Logika",
+    "question": "Każdy z czterech podejrzanych wskazał jedną inną osobę z tej czwórki. Nikt nie wskazał tego, kto wskazał jego. Ile osób co najwyżej mogło wskazać tę samą osobę?",
+    "answer": 2,
+    "explanation": "Wskazany sam musiał kogoś wybrać. Ta osoba nie mogła odwzajemnić wskazania. Dwie pozostałe mogły wskazać jego, np. A i B wskazują C, C wskazuje D, D wskazuje A.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L162"
+  },
+  {
+    "id": 707,
+    "category": "Logika",
+    "question": "Na stole leżą cztery żetony z literami A, B, C, D w tej kolejności. W ruchu przenosisz pierwszy na koniec. Ile razy podczas pierwszych czterech ruchów po zakończeniu ruchu zobaczysz kolejność D, C, B, A?",
+    "answer": 0,
+    "explanation": "Przesunięcie zachowuje sąsiedztwo w kręgu. Po D zawsze następuje A, nigdy C.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L164"
+  },
+  {
+    "id": 708,
+    "category": "Logika",
+    "question": "W poniedziałek zegar pokazywał właściwą godzinę. We wtorek o tej samej porze spóźniał się o 4 minuty. W środę o tej porze spóźniał się już o 8 minut. Jeśli chodzi stale w tym samym tempie, ile minut straci przez następne 6 godzin?",
+    "answer": 1,
+    "explanation": "Przez dobę traci cztery minuty. Sześć godzin to ćwierć doby, więc straci minutę.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L166"
+  },
+  {
+    "id": 709,
+    "category": "Logika",
+    "question": "Ala wybrała dwie różne liczby całkowite od 1 do 6. Ben zna ich sumę i mówi „Nie znam pary”. Celina słyszy to i wie, że mniejszą liczbą jest 4. Ile par pozostaje jej do wyboru?",
+    "answer": 1,
+    "explanation": "Możliwe są 4 i 5 albo 4 i 6. Suma 10 od razu zdradziłaby Benowi parę 4 i 6. Suma 9 pasuje też do 3 i 6. Zostają 4 i 5.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L168"
+  },
+  {
+    "id": 710,
+    "category": "Logika",
+    "question": "W sejfie jest 0, 1 albo 2 diamenty. Strażnik mówi „Jeżeli jest choć jeden, to są dwa”, a potem „Nie ma dwóch”. Oba zdania są prawdziwe. Ile diamentów jest w sejfie?",
+    "answer": 0,
+    "explanation": "Drugie zdanie wyklucza dwa. Pierwsze wyklucza dokładnie jeden. Zostaje zero.",
+    "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L170"
   }
 ]

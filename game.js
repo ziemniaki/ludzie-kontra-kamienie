@@ -33,7 +33,7 @@ function readHistory(){
 let ids
 function home(){
   readHistory()
-  show(`<img src="duel.svg" alt=""><h1>Ludzie <span>kontra</span><br>Kamienie</h1>
+  show(`<img src="duel.webp" alt=""><h1>Ludzie <span>kontra</span><br>Kamienie</h1>
    <p class="lead">Cała impreza przeciwko ślepemu trafowi.</p>
    <section class="controls">
    <label id="lengthTitle">Ile pytań w rundzie?</label>
@@ -134,7 +134,7 @@ function reveal(){
 }
 function finish(){
   const diff=points('human')-points('stone')
-  show(`<img src="duel.svg" alt="">`+score('Wynik')+`<article><h2>${diff>0?'Ludzie górą!':diff<0?'Kamienie wygrały!':'Remis!'}</h2><p class="result">${diff>0?'Możecie wrócić do dyskusji, kto to wiedział.':diff<0?'Cisza na sali. Zwycięzcy też milczą.':'Tyle samo punktów. A ile mniej gadania.'}</p>
+  show(`<img src="duel.webp" alt="">`+score('Wynik')+`<article><h2>${diff>0?'Ludzie górą!':diff<0?'Kamienie wygrały!':'Remis!'}</h2><p class="result">${diff>0?'Możecie wrócić do dyskusji, kto to wiedział.':diff<0?'Cisza na sali. Zwycięzcy też milczą.':'Tyle samo punktów. A ile mniej gadania.'}</p>
   <div class="line"><span>Ludzie</span><span>Kategoria</span><span>Kamienie</span></div>
   ${rounds.map(r=>`<div class="line"><div>${mark(r.human,r.q)}</div><span>${r.q.category}</span><div>${mark(r.stone,r.q)}</div></div>`).join('')}</article>
   <button class="primary" onclick="start()">Rewanż <span>➜</span></button><div class="sub"><button onclick="home()">Wróć na start</button></div>`)

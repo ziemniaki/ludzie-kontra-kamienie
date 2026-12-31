@@ -139,7 +139,7 @@ function finish(){
   ${rounds.map(r=>`<div class="line"><div>${mark(r.human,r.q)}</div><span>${r.q.category}</span><div>${mark(r.stone,r.q)}</div></div>`).join('')}</article>
   <button class="primary" onclick="start()">Rewanż <span>➜</span></button><div class="sub"><button onclick="home()">Wróć na start</button></div>`)
 }
-fetch('questions.json').then(r=>r.json()).then(data=>{
+fetch('questions.json?v=1000', {cache:'no-cache'}).then(r=>r.json()).then(data=>{
   bank=data
   ids=new Set(bank.map(q=>q.id))
   home()

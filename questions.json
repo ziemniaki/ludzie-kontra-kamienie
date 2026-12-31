@@ -7509,5 +7509,729 @@
     "answer": 1,
     "explanation": "W odróżnieniu od szampana z drugą fermentacją w butelce, Pét-Nat zamyka się kapslem jeszcze w trakcie pierwszej i jedynej fermentacji.",
     "source": "https://morenaturalwine.com/en-pl/blogs/natural-wine/pet-what-the-lowdown-on-pet-nat"
+  },
+  {
+    "id": 911,
+    "category": "Nauka",
+    "question": "Ile muszek owocowych wystarczyło w kieliszku, żeby wprawny nos wykrył w winie nutę muchy, według badań nagrodzonych Ig Noblem w 2018 roku?",
+    "answer": 1,
+    "explanation": "Wystarczyła jedna samica muszki owocowej. Badacze zatytułowali pracę „The Scent of the Fly”.",
+    "source": "https://improbable.com/ig/winners/#:~:text=The%20Scent%20of%20the%20Fly"
+  },
+  {
+    "id": 912,
+    "category": "Kuchnia",
+    "question": "Ile samolotów wymienia Guinness w jadłospisie Michela Lotito, znanego jako Monsieur Mangetout?",
+    "answer": 1,
+    "explanation": "Na liście obok 18 rowerów i dwóch łóżek figuruje lekka cessna. Samolot jadł w kawałkach.",
+    "source": "https://www.guinnessworldrecords.com/world-records/67621-strangest-diet"
+  },
+  {
+    "id": 913,
+    "category": "Transport",
+    "question": "Ile z dwóch pojazdów przekroczyło 150 km/h w próbach opisanych przez Guinnessa — kanapa Glenna Sutera i sedes HAWC Mk1?",
+    "answer": 1,
+    "explanation": "Kanapa osiągnęła 163 km/h. Brytyjski sedes ze spłuczką skończył próbę przy 113 km/h.",
+    "source": "https://www.guinnessworldrecords.com/world-records/fastest-toilet",
+    "extra": "https://www.guinnessworldrecords.com/world-records/fastest-sofa"
+  },
+  {
+    "id": 914,
+    "category": "Nauka",
+    "question": "Ile żywych łososi znajdowało się w skanerze, gdy naukowcy pokazali badanemu łososiowi zdjęcia ludzi i poprosili o ocenę ich emocji?",
+    "answer": 0,
+    "explanation": "Jedyny łosoś był martwy. Pozorna aktywność jego mózgu ilustrowała problem wyników fałszywie dodatnich przy wielu porównaniach.",
+    "source": "https://improbable.com/ig/winners/#:~:text=post-mortem%20Atlantic%20Salmon"
+  },
+  {
+    "id": 915,
+    "category": "Zwierzęta",
+    "question": "Ile mózgów miał kot Frank i Louie, posiadacz dwóch pysków, dwóch nosów i trzech oczu?",
+    "answer": 1,
+    "explanation": "Oboma pyskami zarządzał jeden mózg. Tylko jednym pyskiem kot mógł jeść.",
+    "source": "https://www.guinnessworldrecords.com/news/2023/5/one-brain-two-faces-how-the-oldest-ever-janus-cat-defied-all-odds-749917"
+  },
+  {
+    "id": 916,
+    "category": "Codzienność",
+    "question": "Ile pełnych minut trwało jedno rekordowe beknięcie Włocha występującego jako Rutt Mysterio?",
+    "answer": 1,
+    "explanation": "Michele Forgione bekał nieco ponad 73 sekundy.",
+    "source": "https://www.guinnessworldrecords.com/world-records/77315-longest-burp"
+  },
+  {
+    "id": 917,
+    "category": "Nauka",
+    "question": "Ilu badaczy dostało w 2019 roku Ig Nobla za mierzenie temperatury moszny francuskich listonoszy w ubraniu i bez?",
+    "answer": 2,
+    "explanation": "Roger Mieusset i Bourras Bengoudifa badali różnice temperatur między lewą i prawą stroną.",
+    "source": "https://improbable.com/ig/winners/#:~:text=postmen"
+  },
+  {
+    "id": 918,
+    "category": "Historia",
+    "question": "Ile karabinów maszynowych Lewis wysłała australijska armia do walki z emu w 1932 roku?",
+    "answer": 2,
+    "explanation": "Żołnierze dostali dwa karabiny maszynowe i dziesięć tysięcy nabojów. Emu miały przewagę liczebną.",
+    "source": "https://www.australiangeographic.com.au/nature-wildlife/2016/10/australias-emu-wars/"
+  },
+  {
+    "id": 919,
+    "category": "Sport",
+    "question": "Ilu z tych rekordzistów rozbiło głową przynajmniej 300 przedmiotów w minutę — Naveen Kumar S łupiący orzechy włoskie i Kevin Shelley łamiący deski sedesowe?",
+    "answer": 0,
+    "explanation": "Naveen rozłupał 273 orzechy. Kevin połamał 46 drewnianych desek sedesowych.",
+    "source": "https://www.guinnessworldrecords.com/world-records/most-walnuts-cracked-against-the-head-in-one-minute",
+    "extra": "https://www.guinnessworldrecords.com/world-records/most-toilet-seats-broken-by-the-head-in-one-minute"
+  },
+  {
+    "id": 920,
+    "category": "Zwierzęta",
+    "question": "Ilu laureatów Ig Nobla badało, jak renifery reagują na człowieka przebranego za niedźwiedzia polarnego?",
+    "answer": 2,
+    "explanation": "Eigil Reimers i Sindre Eftestøl otrzymali za tę pracę nagrodę w dziedzinie nauk arktycznych.",
+    "source": "https://improbable.com/ig/winners/#:~:text=polar%20bears"
+  },
+  {
+    "id": 921,
+    "category": "Historia",
+    "question": "Ile pełnych godzin mógł przespać ktoś, kto zasnął w chwili wybuchu wojny brytyjsko-zanzibarskiej i obudził się w chwili jej zakończenia?",
+    "answer": 0,
+    "explanation": "Według Guinnessa 27 sierpnia 1896 roku działania trwały od 9.00 do 9.45. Drzemka wystarczyła na całą wojnę.",
+    "source": "https://www.guinnessworldrecords.com/world-records/65353-shortest-war"
+  },
+  {
+    "id": 922,
+    "category": "Sport",
+    "question": "Ile pełnych godzin spędził na trasie maratonu londyńskiego w 2014 roku Marcus Mumford przebrany za toaletę?",
+    "answer": 2,
+    "explanation": "Biegnący sedes osiągnął czas 2 godziny, 57 minut i 28 sekund.",
+    "source": "https://www.guinnessworldrecords.com/world-records/fastest-marathon-dressed-as-a-toilet-male"
+  },
+  {
+    "id": 923,
+    "category": "Historia",
+    "question": "Ilu burmistrzów Wilna dostało pokojowego Ig Nobla za pokazowe przejechanie pojazdem opancerzonym po źle zaparkowanym aucie?",
+    "answer": 1,
+    "explanation": "W 2011 roku nagrodę otrzymał Artūras Zuokas. W pokazie ucierpiał mercedes.",
+    "source": "https://improbable.com/ig/winners/#:~:text=Zuokas"
+  },
+  {
+    "id": 924,
+    "category": "Astronomia",
+    "question": "Ile razy piorun trafił w startującego Apolla 12, zanim minęła pierwsza minuta lotu?",
+    "answer": 2,
+    "explanation": "Wyładowania nastąpiły około 36. i 52. sekundy. Załoga mimo to dotarła na Księżyc.",
+    "source": "https://science.nasa.gov/resource/lightning-strikes-twice/"
+  },
+  {
+    "id": 925,
+    "category": "Codzienność",
+    "question": "Na ile pełnych cali wysunął gałki oczne z oczodołów Williams Martin Sanchez Lopez podczas rekordowego wytrzeszczu w 2024 roku?",
+    "answer": 0,
+    "explanation": "Wynik wyniósł 19 milimetrów. Cal ma 25,4 mm.",
+    "source": "https://www.guinnessworldrecords.com/world-records/677640-farthest-eyeball-pop-male"
+  },
+  {
+    "id": 926,
+    "category": "Nauka",
+    "question": "Ile nóg miał każdy z żywych automatów do projektowania sieci kolejowej, za które przyznano Ig Nobla z planowania transportu w 2010 roku?",
+    "answer": 0,
+    "explanation": "Badacze użyli śluzowców. Organizmy te rozrastały się między źródłami pożywienia, tworząc sieć połączeń.",
+    "source": "https://improbable.com/ig/winners/#:~:text=railroad%20tracks"
+  },
+  {
+    "id": 927,
+    "category": "Astronomia",
+    "question": "Ile kanapek z peklowaną wołowiną przemycił John Young na pokład Gemini 3?",
+    "answer": 1,
+    "explanation": "Young wyjął jedną kanapkę i poczęstował nią Gusa Grissoma. W nieważkości problemem okazały się okruchy.",
+    "source": "https://www.nasa.gov/missions/gemini/contraband-corned-beef-and-the-early-days-of-space-biology-the-gemini-iii-mission/"
+  },
+  {
+    "id": 928,
+    "category": "Codzienność",
+    "question": "Ile razy zmienił się rok kalendarzowy, zanim Kively Papajohn wyszła z windy, w której utknęła na Cyprze?",
+    "answer": 1,
+    "explanation": "Wsiadła 28 grudnia 1987 roku i wyszła 2 stycznia 1988 roku. Nowy Rok spędziła w windzie.",
+    "source": "https://www.guinnessworldrecords.com/world-records/68021-longest-time-trapped-in-a-lift"
+  },
+  {
+    "id": 929,
+    "category": "Nauka",
+    "question": "Ilu uczonych nagrodzono w 2023 roku Ig Noblem za wyjaśnienie, po co geolodzy liżą kamienie?",
+    "answer": 1,
+    "explanation": "Jan Zalasiewicz jako jedyny otrzymał nagrodę za opis tej praktyki. Zwilżenie skały ułatwia dostrzeżenie szczegółów.",
+    "source": "https://improbable.com/ig/winners/#:~:text=Zalasiewicz"
+  },
+  {
+    "id": 930,
+    "category": "Astronomia",
+    "question": "Ilu kosmonautów znajdowało się w rosyjskim skafandrze, który w 2006 roku wypuszczono ze stacji kosmicznej jako satelitę SuitSat-1?",
+    "answer": 0,
+    "explanation": "W środku znajdowały się stare ubrania i nadajnik radiowy. Skafander dostał własną orbitę.",
+    "source": "https://science.nasa.gov/resource/floating-free/"
+  },
+  {
+    "id": 931,
+    "category": "Moda",
+    "question": "Ile pełnych metrów miał irokez Josepha Grisamore’a podczas oficjalnego pomiaru w Minnesocie w 2019 roku?",
+    "answer": 1,
+    "explanation": "Wysokość samej fryzury wyniosła 108,2 cm.",
+    "source": "https://www.guinnessworldrecords.com/world-records/78891-tallest-full-mohican-mohawk"
+  },
+  {
+    "id": 932,
+    "category": "Nauka",
+    "question": "Ilu badaczy nagrodzono za zabranie modelu nerki z kamieniami na przejażdżki kolejką górską?",
+    "answer": 2,
+    "explanation": "Marc Mitchell i David Wartinger sprawdzali, czy takie przejażdżki ułatwiają przemieszczanie się kamieni.",
+    "source": "https://improbable.com/ig/winners/#:~:text=Wartinger"
+  },
+  {
+    "id": 933,
+    "category": "Astronomia",
+    "question": "Ile pojazdów misji Apollo 10 miało znaki wywoławcze zapożyczone z komiksu „Fistaszki”?",
+    "answer": 2,
+    "explanation": "Moduł dowodzenia nazywał się Charlie Brown, a lądownik księżycowy Snoopy.",
+    "source": "https://www.nasa.gov/news-release/nasa-recognizes-apollo-10s-50th-anniversary-through-long-lasting-partnerships/"
+  },
+  {
+    "id": 934,
+    "category": "Zwierzęta",
+    "question": "Ile uszu psa Tiggera było dłuższych od szkolnej linijki o długości 30 cm?",
+    "answer": 2,
+    "explanation": "Prawe mierzyło 34,9 cm, lewe 34,2 cm. Oba wystawałyby poza skalę.",
+    "source": "https://www.guinnessworldrecords.com/world-records/longest-ears-on-a-dog-ever"
+  },
+  {
+    "id": 935,
+    "category": "Nauka",
+    "question": "Ile żywych pająków wykorzystano jako gotowe chwytaki w nagrodzonej pracy o „nekrobotyce”?",
+    "answer": 0,
+    "explanation": "W roli mechanicznych szczypiec wystąpiły martwe pająki. Stąd przedrostek „nekro”.",
+    "source": "https://improbable.com/ig/winners/#:~:text=Necrobotics"
+  },
+  {
+    "id": 936,
+    "category": "Astronomia",
+    "question": "Ile pełnych okrążeń Ziemi wykonała francuska kotka Félicette podczas swojego lotu w kosmos?",
+    "answer": 0,
+    "explanation": "W 1963 roku Félicette odbyła lot suborbitalny. Przekroczyła granicę kosmosu i wróciła, zanim okrążyła planetę.",
+    "source": "https://www.guinnessworldrecords.com/world-records/779823-first-cat-in-space"
+  },
+  {
+    "id": 937,
+    "category": "Codzienność",
+    "question": "Ile pełnych kwadransów utrzymał David Rush włączoną kosiarkę na brodzie w listopadzie 2023 roku w Boise?",
+    "answer": 0,
+    "explanation": "Guinness podaje 9 minut i 17,38 sekundy. Kosiarka nie doczekała kwadransa.",
+    "source": "https://www.guinnessworldrecords.com/world-records/104413-longest-duration-balancing-a-lawnmower-on-the-chin-powered"
+  },
+  {
+    "id": 938,
+    "category": "Nauka",
+    "question": "Ilu prawdziwych szefów trzeba było nakłuć szpilką w nagrodzonym badaniu o odwecie na przełożonym za złe traktowanie?",
+    "answer": 0,
+    "explanation": "W eksperymencie szefa reprezentowała lalka voodoo. Zespół dostał w 2018 roku Ig Nobla z ekonomii.",
+    "source": "https://improbable.com/ig/winners/#:~:text=Voodoo"
+  },
+  {
+    "id": 939,
+    "category": "Sport",
+    "question": "Ile pełnych półwieczy minęło między startem Shisō Kanakuriego w maratonie olimpijskim a jego symbolicznym finiszem w Sztokholmie?",
+    "answer": 1,
+    "explanation": "Wystartował w 1912 roku i zszedł z trasy. Metę przekroczył na zaproszenie Szwedów w 1967 roku, po ponad 54 latach.",
+    "source": "https://www.guinnessworldrecords.com/world-records/585341-longest-time-to-complete-a-marathon"
+  },
+  {
+    "id": 940,
+    "category": "Zwierzęta",
+    "question": "Ile gatunków ssaków dzieli według Guinnessa rekord 36 sutków na jednym osobniku?",
+    "answer": 2,
+    "explanation": "Taką liczbę odnotowano u tenreka zwyczajnego i afrykańskiego gryzonia Mastomys natalensis.",
+    "source": "https://www.guinnessworldrecords.com/world-records/112300-most-nipples-on-a-mammal"
+  },
+  {
+    "id": 941,
+    "category": "Nauka",
+    "question": "Ile par stykających się powierzchni wymienia uzasadnienie Ig Nobla z fizyki za poślizg na skórce banana?",
+    "answer": 2,
+    "explanation": "Badano tarcie między butem a skórką oraz między skórką a podłogą.",
+    "source": "https://improbable.com/ig/winners/#:~:text=Banana%20Skin"
+  },
+  {
+    "id": 942,
+    "category": "Sport",
+    "question": "Ile złotych medali za maraton w St. Louis w 1904 roku zachował Fred Lorz, który jako pierwszy wbiegł na metę?",
+    "answer": 0,
+    "explanation": "Lorza zdyskwalifikowano. Spory fragment trasy przejechał samochodem.",
+    "source": "https://www.olympedia.org/athletes/78716"
+  },
+  {
+    "id": 943,
+    "category": "Sport",
+    "question": "Ile pełnych kilometrów na godzinę osiągnął żółw Bertie na swoim rekordowym torze w Anglii w 2014 roku?",
+    "answer": 1,
+    "explanation": "Guinness podaje 0,28 metra na sekundę. Po przeliczeniu to około 1,01 km/h. Bertie przebił jedynkę o włos.",
+    "source": "https://www.guinnessworldrecords.com/world-records/77951-fastest-tortoise"
+  },
+  {
+    "id": 944,
+    "category": "Nauka",
+    "question": "Ilu fizyków podzieliło się Ig Noblem za próbę rozstrzygnięcia, czy kot jest cieczą?",
+    "answer": 1,
+    "explanation": "Marc-Antoine Fardin sam otrzymał nagrodę w 2017 roku. Zastosował do kotów pojęcia reologii.",
+    "source": "https://improbable.com/ig/winners/#:~:text=Fardin"
+  },
+  {
+    "id": 945,
+    "category": "Sport",
+    "question": "Ile drewnianych nóg miał gimnastyk George Eyser, kiedy w 1904 roku wywalczył olimpijskie złoto we wspinaczce po linie?",
+    "answer": 1,
+    "explanation": "Eyser miał drewnianą protezę lewej nogi. W St. Louis zdobył aż sześć medali.",
+    "source": "https://www.guinnessworldrecords.com/world-records/104171-first-disabled-athlete-to-compete-at-an-olympic-games"
+  },
+  {
+    "id": 946,
+    "category": "Zwierzęta",
+    "question": "Ile żywych ptaków gatunku huia można było jeszcze spotkać na świecie, gdy w 2024 roku padł rekord ceny za pojedyncze pióro tego ptaka?",
+    "answer": 0,
+    "explanation": "Huia już wyginęła. Na aukcję trafiło czarne pióro ogonowe z białą końcówką.",
+    "source": "https://www.guinnessworldrecords.com/world-records/94665-most-expensive-feather-sold-at-auction"
+  },
+  {
+    "id": 947,
+    "category": "Nauka",
+    "question": "Ile z tych sprzętów zelektryfikowali laureaci Ig Nobla, by zmieniać smak jedzenia i picia — pałeczki, słomki, serwetki?",
+    "answer": 2,
+    "explanation": "Homei Miyashita i Hiromi Nakamura eksperymentowali z pałeczkami i słomkami.",
+    "source": "https://improbable.com/ig/winners/#:~:text=chopsticks"
+  },
+  {
+    "id": 948,
+    "category": "Sport",
+    "question": "Ile goli strzelili zawodnicy AS Adema do bramki rywala w meczu, który wygrali 149 do 0?",
+    "answer": 0,
+    "explanation": "Wszystkie 149 bramek strzelili sobie przeciwnicy ze Stade Olympique de l’Emyrne w proteście przeciwko wcześniejszej decyzji sędziego.",
+    "source": "https://www.guinnessworldrecords.com/world-records/101619-most-own-goals-in-a-domestic-league-football-match"
+  },
+  {
+    "id": 949,
+    "category": "Geografia",
+    "question": "Ile pełnych metrów musi pokonać pieszy, żeby przejść od początku do końca najkrótszą ulicę świata, Ebenezer Place w szkockim Wick?",
+    "answer": 2,
+    "explanation": "Ulica ma 2,05 m. Zawrócić można niemal od razu.",
+    "source": "https://www.guinnessworldrecords.com/world-records/shortest-street"
+  },
+  {
+    "id": 950,
+    "category": "Zwierzęta",
+    "question": "Ile spośród organizmów rozdzielanych na pijane i trzeźwe w nagrodzonym eksperymencie chromatograficznym miało kręgosłup?",
+    "answer": 0,
+    "explanation": "Badacze sortowali robaki. Obie grupy były bezkręgowcami.",
+    "source": "https://improbable.com/ig/winners/#:~:text=sober%20worms"
+  },
+  {
+    "id": 951,
+    "category": "Sport",
+    "question": "Ile pełnych minut mundialowego debiutu Bośni i Hercegowiny upłynęło, zanim jej piłkarz strzelił gola dla Argentyny?",
+    "answer": 2,
+    "explanation": "Sead Kolašinac trafił do własnej bramki po 2 minutach i 8 sekundach gry w 2014 roku.",
+    "source": "https://www.guinnessworldrecords.com/world-records/116787-fastest-own-goal-in-a-football-soccer-fifa-world-cup-match"
+  },
+  {
+    "id": 952,
+    "category": "Sport",
+    "question": "Ile z dwóch pocisków pokonało co najmniej 100 metrów — papierowy samolot Liu Liwena i suszony krowi placek Steve’a Urnera?",
+    "answer": 0,
+    "explanation": "Samolot pokonał 98,43 m, a placek 81,1 m. Oba zatrzymały się przed setką.",
+    "source": "https://www.guinnessworldrecords.com/world-records/farthest-flight-by-a-paper-aircraft",
+    "extra": "https://www.guinnessworldrecords.com/world-records/farthest-cow-pat-toss"
+  },
+  {
+    "id": 953,
+    "category": "Nauka",
+    "question": "Ilu autorów nagrodzono w 2017 roku za badanie, co dzieje się z kawą, kiedy człowiek idzie tyłem z kubkiem w ręku?",
+    "answer": 1,
+    "explanation": "Nagrodę otrzymał Jiwon Han. W 2012 roku inny zespół nagrodzono za chodzenie z kawą przodem.",
+    "source": "https://improbable.com/ig/winners/#:~:text=Jiwon%20Han"
+  },
+  {
+    "id": 954,
+    "category": "Sport",
+    "question": "Ile nocy upłynęło między pierwszym serwisem a ostatnią piłką meczu Isner–Mahut na Wimbledonie w 2010 roku?",
+    "answer": 2,
+    "explanation": "Zaczęli we wtorek, skończyli w czwartek. Sam piąty set zakończył się wynikiem 70 do 68.",
+    "source": "https://www.guinnessworldrecords.com/world-records/94409-longest-tennis-wimbledon-match-singles"
+  },
+  {
+    "id": 955,
+    "category": "Kuchnia",
+    "question": "Ile z tych luksusowych dodatków zawierał chleb do kanapki z serem za 214 dolarów w Serendipity 3 — szampan Dom Pérignon, jadalne złoto, kawior?",
+    "answer": 2,
+    "explanation": "W pieczywie znalazły się szampan i płatki złota. Do tego użyto masła z białymi truflami.",
+    "source": "https://www.guinnessworldrecords.com/world-records/most-expensive-sandwich"
+  },
+  {
+    "id": 956,
+    "category": "Codzienność",
+    "question": "Ile z tych części ciała rozpoznawała toaleta Stanforda po charakterystycznym wzorze fałd — łokieć, odbyt, kolano?",
+    "answer": 1,
+    "explanation": "Urządzenie Seung-mina Parka miało identyfikować użytkownika m.in. na podstawie obrazu okolicy odbytu.",
+    "source": "https://improbable.com/ig/winners/#:~:text=Stanford%20Toilet"
+  },
+  {
+    "id": 957,
+    "category": "Historia",
+    "question": "Ile kotów przed Larrym nosiło oficjalny tytuł Chief Mouser przy Downing Street 10 według strony brytyjskiego rządu?",
+    "answer": 0,
+    "explanation": "Koty pracowały tam wcześniej, ale Larry jako pierwszy dostał ten tytuł oficjalnie.",
+    "source": "https://www.gov.uk/government/history/10-downing-street?ftag=MSF0951a18"
+  },
+  {
+    "id": 958,
+    "category": "Sport",
+    "question": "Ile pełnych metrów miała przeszkoda pokonana przez włoską lamę Boateng de Oro w Bolzano w 2023 roku?",
+    "answer": 1,
+    "explanation": "Lama pokonała poprzeczkę na wysokości 1,30 m.",
+    "source": "https://www.guinnessworldrecords.com/world-records/110328-highest-bar-jump-cleared-by-a-llama"
+  },
+  {
+    "id": 959,
+    "category": "Nauka",
+    "question": "U ilu żywych ochotników liczono włoski w obu nozdrzach w badaniu nagrodzonym Ig Noblem w 2023 roku?",
+    "answer": 0,
+    "explanation": "Badacze liczyli włoski u zmarłych dawców.",
+    "source": "https://improbable.com/ig/winners/#:~:text=Nasal%20Hairs"
+  },
+  {
+    "id": 960,
+    "category": "Zwierzęta",
+    "question": "Ile pingwinów z edynburskiego zoo może zgodnie z brytyjską konwencją przedstawić się jako „Sir”, bo otrzymało tytuł rycerski?",
+    "answer": 1,
+    "explanation": "Sir Nils Olav to pingwin królewski uhonorowany przez Norwegów. Dosłużył się też stopnia generała majora.",
+    "source": "https://www.edinburghzoo.org.uk/animals/animal-inhabitants/king-penguin"
+  },
+  {
+    "id": 961,
+    "category": "Transport",
+    "question": "Ile drużyn po dziesięć osób można by skompletować z ludzi, którzy w 2011 roku w Los Angeles zmieścili się jednocześnie w jednym smarcie?",
+    "answer": 2,
+    "explanation": "Ekipa z Glendale zmieściła w samochodzie 20 osób.",
+    "source": "https://www.guinnessworldrecords.com/world-records/73959-most-people-crammed-in-a-smart-car"
+  },
+  {
+    "id": 962,
+    "category": "Zwierzęta",
+    "question": "Ilu naukowców dostało Ig Nobla za ustalenie, że szympans może rozpoznać znajomego po zdjęciu jego pupy?",
+    "answer": 2,
+    "explanation": "Frans de Waal i Jennifer Pokorny otrzymali za to nagrodę z anatomii.",
+    "source": "https://improbable.com/ig/winners/#:~:text=rear%20ends"
+  },
+  {
+    "id": 963,
+    "category": "Historia",
+    "question": "Ile jednorożców podtrzymuje tarczę we współczesnym herbie królewskim Wielkiej Brytanii?",
+    "answer": 1,
+    "explanation": "Po jednej stronie stoi szkocki jednorożec w łańcuchu, po drugiej angielski lew.",
+    "source": "https://www.rct.uk/resources/unicorns"
+  },
+  {
+    "id": 964,
+    "category": "Codzienność",
+    "question": "Ile pełnych minut potrzebował Pavol Durdik, żeby w rekordowej próbie w 2017 roku naciągnąć sobie na jedną stopę 28 skarpet?",
+    "answer": 0,
+    "explanation": "Zmieścił się w 30 sekundach. To prawie skarpeta na sekundę.",
+    "source": "https://www.guinnessworldrecords.com/world-records/110398-most-socks-put-on-one-foot-in-30-seconds"
+  },
+  {
+    "id": 965,
+    "category": "Nauka",
+    "question": "Ile z materiałów — stal, obsydian, krzemień — stanowiło ostrze eksperymentalnego noża z pracy nagrodzonej Ig Noblem z materiałoznawstwa w 2020 roku?",
+    "answer": 0,
+    "explanation": "Badacze wykonali ostrza z zamrożonych ludzkich odchodów. Próba cięcia wypadła marnie.",
+    "source": "https://improbable.com/ig/winners/#:~:text=frozen%20human%20feces"
+  },
+  {
+    "id": 966,
+    "category": "Historia",
+    "question": "Ile pełnych milionów galonów melasy zalało Boston po pęknięciu zbiornika w 1919 roku?",
+    "answer": 2,
+    "explanation": "Uwolniło się około 2,3 miliona galonów. Lepka fala przetoczyła się przez dzielnicę North End.",
+    "source": "https://www.history.com/articles/the-great-molasses-flood-of-1919"
+  },
+  {
+    "id": 967,
+    "category": "Historia",
+    "question": "Ilu pasażerów słynnego lotu balonem w Wersalu w 1783 roku miało dzioby?",
+    "answer": 2,
+    "explanation": "Na pokładzie znalazły się kaczka, kogut i owca. Owca reprezentowała ssaki.",
+    "source": "https://www.chateauversailles.fr/resources/pdf/en/presse/dp_en_sciences.pdf#page=4"
+  },
+  {
+    "id": 968,
+    "category": "Nauka",
+    "question": "Ile z tych płynów badano jako środek do czyszczenia dzieł sztuki w pracy nagrodzonej chemicznym Ig Noblem w 2018 roku — ślinę, łzy i pot?",
+    "answer": 1,
+    "explanation": "Badacze oceniali, jak skutecznie ludzka ślina usuwa zabrudzenia z powierzchni.",
+    "source": "https://improbable.com/ig/winners/#:~:text=human%20saliva"
+  },
+  {
+    "id": 969,
+    "category": "Historia",
+    "question": "Ile królików naprawdę urodziła Mary Toft, która w 1726 roku przekonała lekarzy, że rodzi króliki?",
+    "answer": 0,
+    "explanation": "Cała historia była mistyfikacją. Toft zdołała oszukać nawet medyków związanych z dworem.",
+    "source": "https://www.godalmingmuseum.co.uk/articles/mary-tofts"
+  },
+  {
+    "id": 970,
+    "category": "Codzienność",
+    "question": "Ile paznokci u nóg stracił strażnik Roy Sullivan przy pierwszym z siedmiu odnotowanych trafień pioruna?",
+    "answer": 1,
+    "explanation": "W 1942 roku stracił paznokieć dużego palca. Kolejny piorun w 1969 roku zabrał mu brwi.",
+    "source": "https://www.guinnessworldrecords.com/world-records/most-lightning-strikes-survived"
+  },
+  {
+    "id": 971,
+    "category": "Zwierzęta",
+    "question": "Ilu naukowców zdobyło Ig Nobla za badanie, czy zaparcia psują skorpionom życie miłosne?",
+    "answer": 2,
+    "explanation": "Solimary García-Hernández i Glauco Machado sprawdzali konsekwencje utraty ogona u skorpionów.",
+    "source": "https://improbable.com/ig/winners/#:~:text=scorpions"
+  },
+  {
+    "id": 972,
+    "category": "Kuchnia",
+    "question": "Ile pełnych tysięcy funtów ważył krąg sera, który Andrew Jackson przyjął w prezencie i którym później częstował tłum w Białym Domu?",
+    "answer": 1,
+    "explanation": "Ser ważył około 1400 funtów, czyli mniej więcej 635 kg.",
+    "source": "https://prologue.blogs.archives.gov/2014/01/29/a-big-cheese-for-the-big-cheese-in-1837/"
+  },
+  {
+    "id": 973,
+    "category": "Transport",
+    "question": "Ile z tych pojazdów przekroczyło 200 km/h w rekordowych przejazdach — kubeł na śmieci Michaela Wallheada i szopa ogrodowa Briana Cade’a?",
+    "answer": 0,
+    "explanation": "Kubeł osiągnął 88,344 km/h. Szopie zabrakło bardzo niewiele, bo rozpędziła się do 198,65 km/h.",
+    "source": "https://www.guinnessworldrecords.com/world-records/417406-fastest-wheelie-bin",
+    "extra": "https://www.guinnessworldrecords.com/world-records/fastest-garden-shed"
+  },
+  {
+    "id": 974,
+    "category": "Nauka",
+    "question": "Ilu laureatów Ig Nobla z 2016 roku sprawdzało, czy świat wygląda inaczej, gdy oglądamy go między własnymi nogami?",
+    "answer": 2,
+    "explanation": "Atsuki Higashiyama i Kohei Adachi badali postrzeganie wielkości i odległości po takim skłonie.",
+    "source": "https://improbable.com/ig/winners/#:~:text=Higashiyama"
+  },
+  {
+    "id": 975,
+    "category": "Geografia",
+    "question": "Ile apostrofów ma w oficjalnej amerykańskiej nazwie Wieża Diabła w Wyoming, choć aż się prosi o angielski dopełniacz?",
+    "answer": 0,
+    "explanation": "W nazwie Devils Tower słowo Devils zapisano bez apostrofu. Taką pisownię stosuje park narodowy.",
+    "source": "https://www.nps.gov/deto/faqs.htm?fullweb=1"
+  },
+  {
+    "id": 976,
+    "category": "Zwierzęta",
+    "question": "Ile głów wychyla się z jednej skorupy, gdy żółw Janus z genewskiego Muzeum Historii Naturalnej postanawia pokazać się w całej okazałości?",
+    "answer": 2,
+    "explanation": "Janus to dwugłowy żółw grecki. Imię dostał po rzymskim bogu o dwóch twarzach.",
+    "source": "https://institutions.ville-geneve.ch/fileadmin/user_upload/mhn/images/votre_visite/presse/communique_Janus_Bioparc_Museum_Geneve.pdf#page=1"
+  },
+  {
+    "id": 977,
+    "category": "Historia",
+    "question": "Ilu psychologów wymienia werdykt pokojowego Ig Nobla z 2024 roku za projekt naprowadzania pocisków przez gołębie?",
+    "answer": 1,
+    "explanation": "Nagrodę przyznano pośmiertnie B.F. Skinnerowi za eksperymenty znane jako Project Pigeon.",
+    "source": "https://improbable.com/ig/winners/#:~:text=Skinner"
+  },
+  {
+    "id": 978,
+    "category": "Zwierzęta",
+    "question": "Ile długich „rogów” wystaje z niezwykłej czaszki narwala, którą londyńskie Muzeum Historii Naturalnej pokazuje jako wyjątek od reguły?",
+    "answer": 2,
+    "explanation": "Przeważnie wyrasta jeden długi kieł. W tym okazie wyrosły oba.",
+    "source": "https://www.nhm.ac.uk/discover/narwhals-mysterious-unicorns-of-the-sea.html"
+  },
+  {
+    "id": 979,
+    "category": "Astronomia",
+    "question": "Ile prawdziwych goryli sprowadzono na Międzynarodową Stację Kosmiczną do słynnego nagrania z małpą ścigającą astronautę?",
+    "answer": 0,
+    "explanation": "Astronauta przebrał się za goryla. NASA wspomina kostium wśród nietypowych przedmiotów na stacji.",
+    "source": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/low-earth-orbit-and-beyond/"
+  },
+  {
+    "id": 980,
+    "category": "Zwierzęta",
+    "question": "Ile uderzeń serca na minutę miał pstrąg podczas słynnego pokazu pływania opisanego przez Jamesa Liao, za który dostał Ig Nobla?",
+    "answer": 0,
+    "explanation": "Martwy pstrąg poruszał się dzięki wirom wody.",
+    "source": "https://improbable.com/ig/winners/#:~:text=dead%20trout"
+  },
+  {
+    "id": 981,
+    "category": "Sztuka",
+    "question": "Ile kół zamontował Marcel Duchamp w kuchennym stołku w 1913 roku, zanim uznał dzieło za gotowe?",
+    "answer": 1,
+    "explanation": "Jedno rowerowe koło umieścił widelcem w dół. Patrzenie na jego obrót porównywał do oglądania ognia w kominku.",
+    "source": "https://www.moma.org/explore/inside_out/2016/01/15/marcel-duchamps-readymades-celebrating-the-centennial/"
+  },
+  {
+    "id": 982,
+    "category": "Zwierzęta",
+    "question": "Ile pełnych metrów kota mieściło się od czubka nosa do końca ogona rekordowego maine coona Stewiego?",
+    "answer": 1,
+    "explanation": "Stewie mierzył 123 cm. Po odmierzeniu metra zostawały jeszcze 23 cm kota.",
+    "source": "https://www.guinnessworldrecords.com/world-records/108492-longest-domestic-cat-ever"
+  },
+  {
+    "id": 983,
+    "category": "Nauka",
+    "question": "Ile z tych produktów wywoływało badany skanerem mózgu wstręt w pracy nagrodzonej medycznym Ig Noblem w 2017 roku — ser, marcepan, majonez?",
+    "answer": 1,
+    "explanation": "Zespół porównywał reakcje ludzi uwielbiających ser i tych, którzy nie mogli go znieść.",
+    "source": "https://improbable.com/ig/winners/#:~:text=Disgust%20for%20Cheese"
+  },
+  {
+    "id": 984,
+    "category": "Zwierzęta",
+    "question": "Ile kotów w różowej satynie stanowiło młodą parę na wystawnym weselu w największej dyskotece Tajlandii w 1996 roku?",
+    "answer": 2,
+    "explanation": "Phet i Ploy były kotami. Według Guinnessa sama uroczystość kosztowała ponad 16 tysięcy dolarów.",
+    "source": "https://www.guinnessworldrecords.com/world-records/most-expensive-wedding-for-pets"
+  },
+  {
+    "id": 985,
+    "category": "Codzienność",
+    "question": "Ile pełnych tysięcy klaśnięć zmieścił w jednej minucie Dalton Meyer podczas próby w USA w marcu 2022 roku?",
+    "answer": 1,
+    "explanation": "Zarejestrowano 1140 klaśnięć, czyli średnio 19 na sekundę.",
+    "source": "https://www.guinnessworldrecords.com/world-records/most-claps-in-a-minute"
+  },
+  {
+    "id": 986,
+    "category": "Nauka",
+    "question": "Ile nagród Ig Nobla miała na koncie Patricia Yang tuż po ceremonii, na której nagrodzono ją za kupę wombata?",
+    "answer": 2,
+    "explanation": "W 2015 roku wyróżniono jej badania czasu oddawania moczu u ssaków. W 2019 roku doszła fizyka sześciennych odchodów.",
+    "source": "https://improbable.com/ig/winners/#:~:text=Patricia%20Yang"
+  },
+  {
+    "id": 987,
+    "category": "Zwierzęta",
+    "question": "Ile lat miała belgijska gołębica New Kim, gdy na aukcji ktoś o pseudonimie Super Duper dał za nią 1,6 miliona euro?",
+    "answer": 2,
+    "explanation": "W momencie sprzedaży w 2020 roku była dwuletnią emerytką po karierze wyścigowej.",
+    "source": "https://www.guinnessworldrecords.com/world-records/62602-most-expensive-pigeon"
+  },
+  {
+    "id": 988,
+    "category": "Sport",
+    "question": "Ile razy można by w całości odtworzyć pięciominutowy utwór podczas rekordowego podwodnego pocałunku Beth Neale i Milesa Cloutiera na Malediwach?",
+    "answer": 0,
+    "explanation": "W 2023 roku para wytrzymała 4 minuty i 6 sekund. Do końca utworu zabrakłoby 54 sekund.",
+    "source": "https://www.guinnessworldrecords.com/world-records/longest-underwater-kiss-apnea"
+  },
+  {
+    "id": 989,
+    "category": "Zwierzęta",
+    "question": "Ile kóz znalazło się na liście laureatów biologicznego Ig Nobla za życie wśród kóz i innych zwierząt w 2016 roku?",
+    "answer": 0,
+    "explanation": "Nagrodę dostali dwaj ludzie. Thomas Thwaites skonstruował protezy do poruszania się jak koza i dołączył do stada.",
+    "source": "https://improbable.com/ig/winners/#:~:text=GoatMan"
+  },
+  {
+    "id": 990,
+    "category": "Codzienność",
+    "question": "Ile paznokci prawej dłoni wchodziło w skład ponad dziewięciometrowej kolekcji, którą Shridhar Chillal zapuszczał przez 66 lat?",
+    "answer": 0,
+    "explanation": "Od 1952 roku Chillal zapuszczał paznokcie wyłącznie na lewej dłoni. W 2018 roku wreszcie je obciął.",
+    "source": "https://www.guinnessworldrecords.com/world-records/746374-longest-fingernail-ever"
+  },
+  {
+    "id": 991,
+    "category": "Transport",
+    "question": "Ilu konstruktorów wymienia Guinness przy francuskim rowerze o wysokości 7,77 metra, na którym naprawdę dało się jechać?",
+    "answer": 2,
+    "explanation": "Rekord należy do Nicolasa Barrioza i Davida Peyrou. Wysokość roweru odpowiada mniej więcej dwóm piętrom budynku.",
+    "source": "https://www.guinnessworldrecords.com/world-records/tallest-rideable-bicycle"
+  },
+  {
+    "id": 992,
+    "category": "Nauka",
+    "question": "Ilu z tych zjawisk dotyczą badania nagrodzone Ig Noblem — kichanie na rozkaz, udrażnianie nosa przez orgazm, łagodzenie świądu z pomocą lustra?",
+    "answer": 2,
+    "explanation": "Lustro pojawiło się w werdykcie z 2016 roku, a orgazm w badaniu nagrodzonym w 2021 roku.",
+    "source": "https://improbable.com/ig/winners/#:~:text=orgasms"
+  },
+  {
+    "id": 993,
+    "category": "Zwierzęta",
+    "question": "Ile pełnych lat przeżył kogut Mike po tym, jak farmer odciął mu większość głowy?",
+    "answer": 1,
+    "explanation": "Mike żył jeszcze około 18 miesięcy. Właściciel karmił go za pomocą zakraplacza.",
+    "source": "https://www.guinnessworldrecords.com/world-records/74471-longest-surviving-headless-chicken"
+  },
+  {
+    "id": 994,
+    "category": "Codzienność",
+    "question": "Ile prawdziwych pingwinów wliczono do wyniku 972 uczestników pingwinowego zgromadzenia na Youngstown State University?",
+    "answer": 0,
+    "explanation": "Guinness liczył wyłącznie ludzi przebranych za pingwiny.",
+    "source": "https://www.guinnessworldrecords.com/world-records/largest-gathering-of-people-dressed-as-penguins"
+  },
+  {
+    "id": 995,
+    "category": "Zwierzęta",
+    "question": "Ile nóg ma zwierzę, którego rozród badacze powiązali z mieszaniem się wód oceanu w pracy nagrodzonej Ig Noblem w 2023 roku?",
+    "answer": 0,
+    "explanation": "Chodzi o sardele. Badacze przyglądali się turbulencjom towarzyszącym tarłu tych ryb.",
+    "source": "https://improbable.com/ig/winners/#:~:text=anchovies"
+  },
+  {
+    "id": 996,
+    "category": "Historia",
+    "question": "Ile razy według historycznej relacji przytoczonej przez Guinnessa pierwsza żona Fiodora Wasiljewa urodziła tylko jedno dziecko?",
+    "answer": 0,
+    "explanation": "To trudna do zweryfikowania opowieść o 69 dzieciach z 27 porodów. Wymienia 16 par bliźniąt, siedem porodów trojaczych i cztery czworacze.",
+    "source": "https://www.guinnessworldrecords.com/world-records/most-prolific-mother-ever"
+  },
+  {
+    "id": 997,
+    "category": "Kuchnia",
+    "question": "Ile Big Maców dziennie według relacji Guinnessa z okazji zjedzenia 35-tysięcznej kanapki dokładał do swojego wyniku Donald Gorske?",
+    "answer": 2,
+    "explanation": "Gorske miał wówczas zwyczaj zjadania dwóch dziennie. Licznik ruszył w 1972 roku.",
+    "source": "https://www.guinnessworldrecords.com/news/2025/3/man-who-enjoys-daily-burgers-has-35000th-big-mac-since-1972-where-did-the-time-go"
+  },
+  {
+    "id": 998,
+    "category": "Nauka",
+    "question": "Ile z tych przedmiotów służyło w badaniu nocnych erekcji nagrodzonym Ig Noblem — znaczki pocztowe, paragony, karty biblioteczne?",
+    "answer": 1,
+    "explanation": "Naukowcy wykorzystali pasek połączonych znaczków. Przerwanie papierowego pierścienia zostawiało ślad zdarzenia.",
+    "source": "https://improbable.com/ig/winners/#:~:text=postage%20stamps"
+  },
+  {
+    "id": 999,
+    "category": "Sport",
+    "question": "Ile razy Thomas Vincent wygrał mistrzostwa świata w wyścigach ślimaków, zanim w wieku 15 lat przeszedł na sportową emeryturę?",
+    "answer": 2,
+    "explanation": "Wygrał w 1998 i 2000 roku. Vincent był człowiekiem.",
+    "source": "https://www.guinnessworldrecords.com/world-records/93087-most-wins-of-the-world-snail-racing-championships"
+  },
+  {
+    "id": 1000,
+    "category": "Historia",
+    "question": "Ile osób zranił kosmiczny kamień, który w 1954 roku przebił dach domu Ann Hodges w Alabamie?",
+    "answer": 1,
+    "explanation": "Fragment meteorytu trafił Ann Hodges. Skończyło się na siniakach. W tym starciu punkt dla kamieni.",
+    "source": "https://www.guinnessworldrecords.com/world-records/first-person-injured-by-a-meteorite-"
   }
 ]

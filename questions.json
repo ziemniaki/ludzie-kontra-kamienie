@@ -5905,5 +5905,809 @@
     "answer": 0,
     "explanation": "Drugie zdanie wyklucza dwa. Pierwsze wyklucza dokładnie jeden. Zostaje zero.",
     "source": "https://github.com/ziemniaki/ludzie-kontra-kamienie/blob/main/logic.cjs#L170"
+  },
+  {
+    "id": 711,
+    "category": "Transport",
+    "question": "Ile razy niemiecki pancernik „Bismarck” wyszedł na atlantycki rejs bojowy?",
+    "answer": 1,
+    "explanation": "Operacja „Rheinübung” w maju 1941 roku była jego jedyną misją bojową — po zatopieniu HMS Hood został osaczony i poszedł na dno dziewięć dni po wyjściu z Gdyni.",
+    "source": "https://en.wikipedia.org/wiki/German_battleship_Bismarck"
+  },
+  {
+    "id": 712,
+    "category": "Historia",
+    "question": "Ile razy Adolf Hitler i Winston Churchill spotkali się osobiście twarzą w twarz?",
+    "answer": 0,
+    "explanation": "W 1932 roku w Monachium planowano ich spotkanie w hotelu, ale Hitler ostatecznie się na nim nie pojawił — nigdy w życiu się nie spotkali.",
+    "source": "https://winstonchurchill.org/churchill-central/storyelement/did-churchill-ever-meet-hitler/"
+  },
+  {
+    "id": 713,
+    "category": "Historia",
+    "question": "Ilu spośród trójki głównych przywódców państw Osi — Adolfa Hitlera, Benita Mussoliniego i cesarza Hirohito — zmarło śmiercią naturalną w podeszłym wieku?",
+    "answer": 1,
+    "explanation": "Wyłącznie cesarz Hirohito, który pozostał na tronie Japonii aż do swojej śmierci w 1989 roku w wieku 87 lat.",
+    "source": "https://en.wikipedia.org/wiki/Axis_leaders_of_World_War_II"
+  },
+  {
+    "id": 714,
+    "category": "Historia",
+    "question": "Ile razy z powodu sztormowej pogody generał Dwight Eisenhower przesunął o dobę datę lądowania aliantów w Normandii (D-Day)?",
+    "answer": 1,
+    "explanation": "Pierwotnie desant miał ruszyć 5 czerwca 1944 roku — po prognozie krótkiego okna pogodowego przeniesiono go na 6 czerwca.",
+    "source": "https://www.comitedudebarquement.fr/en/operation-overlord/la-preparation-de-loperation-overlord/les-bulletins-meteo/"
+  },
+  {
+    "id": 715,
+    "category": "Historia",
+    "question": "Ile dni dzieliło daty śmierci Benita Mussoliniego i Adolfa Hitlera?",
+    "answer": 2,
+    "explanation": "Mussolini zginął 28 kwietnia 1945 roku, a Hitler 30 kwietnia.",
+    "source": "https://en.wikipedia.org/wiki/Death_of_Benito_Mussolini",
+    "extra": "https://en.wikipedia.org/wiki/Death_of_Adolf_Hitler"
+  },
+  {
+    "id": 716,
+    "category": "Geografia",
+    "question": "Ile spośród trzech skandynawskich królestw (Danii, Norwegii i Szwecji) zostało podbitych i okupowanych przez III Rzeszę w trakcie II wojny światowej?",
+    "answer": 2,
+    "explanation": "Dania i Norwegia zaatakowane w kwietniu 1940 roku; Szwecja pozostała neutralna przez całą wojnę.",
+    "source": "https://www.annefrank.org/en/timeline/61/the-german-invasion-of-denmark-and-norway/"
+  },
+  {
+    "id": 717,
+    "category": "Historia",
+    "question": "Ile państw spośród Niemiec, Wielkiej Brytanii i Włoch odznaczyło podczas wojny podwójnego agenta Juana Pujola Garcíę („Garbo”)?",
+    "answer": 2,
+    "explanation": "Niemcy przyznali mu Krzyż Żelazny za zmyśloną siatkę szpiegów, a król Jerzy VI Order Imperium Brytyjskiego za wzorowe oszukanie Hitlera przed D-Day.",
+    "source": "https://www.mi5.gov.uk/history/world-war-ii/agent-garbo"
+  },
+  {
+    "id": 718,
+    "category": "Transport",
+    "question": "Ile okrętów typu „Yamato” ukończono jako pancerniki?",
+    "answer": 2,
+    "explanation": "„Yamato” i „Musashi” — trzeci kadłub, „Shinano”, w trakcie budowy przebudowano na najcięższy ówczesny lotniskowiec świata.",
+    "source": "https://en.wikipedia.org/wiki/Yamato-class_battleship"
+  },
+  {
+    "id": 719,
+    "category": "Historia",
+    "question": "Ile dni kalendarzowych dzieliło datę ślubu Hitlera z Evą Braun od daty jego śmierci?",
+    "answer": 1,
+    "explanation": "Ślub odbył się 29 kwietnia 1945 roku. Hitler zmarł następnego dnia.",
+    "source": "https://www.archives.gov/files/publications/ebooks/pubs/making-their-mark.pdf#page=23"
+  },
+  {
+    "id": 720,
+    "category": "Historia",
+    "question": "Ile amerykańskich pancerników w czynnej służbie liniowej zostało bezpowrotnie utraconych (nigdy nie wróciło do służby) wskutek japońskiego ataku na Pearl Harbor?",
+    "answer": 2,
+    "explanation": "Wyłącznie USS Arizona i USS Oklahoma — pozostałe sześć uszkodzonych lub osadzonych na dnie pancerników podniesiono, wyremontowano i skierowano z powrotem na front.",
+    "source": "https://www.history.navy.mil/content/history/nhhc/about-us/leadership/director/directors-corner/h-grams/h-gram-001/h-001-1.html"
+  },
+  {
+    "id": 721,
+    "category": "Historia",
+    "question": "Ilu spośród trzech polskich kryptologów, którzy przed wojną złamali Enigmę (Marian Rejewski, Jerzy Różycki, Henryk Zygalski), zginęło w trakcie II wojny światowej?",
+    "answer": 1,
+    "explanation": "Jerzy Różycki zginął w styczniu 1942 roku w katastrofie francuskiego statku pasażerskiego „Lamoricière” na Morzu Śródziemnym; Rejewski i Zygalski przeżyli wojnę.",
+    "source": "https://en.wikipedia.org/wiki/Jerzy_R%C3%B3%C5%BCycki"
+  },
+  {
+    "id": 722,
+    "category": "Sztuka",
+    "question": "Ile razy do końca 2025 roku odnaleziono w całości oryginalną Bursztynową Komnatę po jej zaginięciu w czasie wojny?",
+    "answer": 0,
+    "explanation": "Odnaleziono pojedyncze elementy wystroju. Komnata udostępniona w 2003 roku to rekonstrukcja.",
+    "source": "https://en.wikipedia.org/wiki/Amber_Room"
+  },
+  {
+    "id": 723,
+    "category": "Historia",
+    "question": "Ile pełnych dni trwała zbrojna obrona Danii przed niemiecką inwazją 9 kwietnia 1940 roku?",
+    "answer": 0,
+    "explanation": "Walki zakończyły się kapitulacją już po około sześciu godzinach od przekroczenia granicy.",
+    "source": "https://en.wikipedia.org/wiki/German_invasion_of_Denmark_%281940%29"
+  },
+  {
+    "id": 724,
+    "category": "Transport",
+    "question": "Ile okrętów z serii niemieckich pancerników typu „Bismarck” („Bismarck” i „Tirpitz”) przetrwało II wojnę światową?",
+    "answer": 0,
+    "explanation": "„Bismarck” zatonął na Atlantyku w maju 1941 r., a „Tirpitz” został przewrócony do góry dnem przez bombowce RAF w Norwegii w listopadzie 1944 r.",
+    "source": "https://en.wikipedia.org/wiki/Bismarck-class_battleship"
+  },
+  {
+    "id": 725,
+    "category": "Historia",
+    "question": "Ile razy w 1942 roku Jan Karski potajemnie przedostał się do warszawskiego getta, by zebrać naoczne świadectwo dla zachodnich przywódców?",
+    "answer": 2,
+    "explanation": "Został przemycony do getta dwukrotnie przez działaczy żydowskiego podziemia, zanim ruszył z raportem na Zachód.",
+    "source": "https://sprawiedliwi.org.pl/pl/historie-pomocy/historia-jana-karskiego"
+  },
+  {
+    "id": 726,
+    "category": "Transport",
+    "question": "Ile silników tłokowych napędzało najnowocześniejszy przedwojenny polski bombowiec PZL.37 Łoś, który walczył we wrześniu 1939 roku?",
+    "answer": 2,
+    "explanation": "Był to dwusilnikowy bombowiec średni wyróżniający się podwójnym usterzeniem pionowym.",
+    "source": "https://en.wikipedia.org/wiki/PZL.37_%C5%81o%C5%9B"
+  },
+  {
+    "id": 727,
+    "category": "Historia",
+    "question": "Ilu japońskich żołnierzy zastali na wyspie Kiska (Aleuty) alianci, gdy 15 sierpnia 1943 roku przeprowadzili tam wielki desant w ramach operacji „Cottage”?",
+    "answer": 0,
+    "explanation": "Japończycy potajemnie ewakuowali cały ponad pięciotysięczny garnizon pod osłoną mgły pod koniec lipca. Mimo braku wroga alianci ponieśli ponad 300 strat od min, pułapek i bratobójczego ognia.",
+    "source": "https://lermuseum.org/second-world-war-1939-45/1943/kiska-landings-15-16-aug-1943/"
+  },
+  {
+    "id": 728,
+    "category": "Geografia",
+    "question": "Ile kontynentalnych państw Ameryki Południowej wysłało własne wojska lądowe do walk na froncie europejskim podczas II wojny światowej?",
+    "answer": 1,
+    "explanation": "Wyłącznie Brazylia — Brazylijski Korpus Ekspedycyjny (ok. 25 tysięcy żołnierzy) walczył u boku aliantów we Włoszech.",
+    "source": "https://en.wikipedia.org/wiki/Brazilian_Expeditionary_Force"
+  },
+  {
+    "id": 729,
+    "category": "Historia",
+    "question": "Ilu spośród trójki głównych przywódców państw Osi — Adolfa Hitlera, Benita Mussoliniego i cesarza Hirohito — stanęło po wojnie przed międzynarodowym trybunałem za zbrodnie wojenne?",
+    "answer": 0,
+    "explanation": "Hitler popełnił samobójstwo, Mussoliniego rozstrzelali włoscy partyzanci bez międzynarodowego procesu, a Hirohito otrzymał immunitet od władz USA.",
+    "source": "https://www.ushmm.org/learn/holocaust/holocaust-explainer-videos/nuremberg-trials-explainer"
+  },
+  {
+    "id": 730,
+    "category": "Geografia",
+    "question": "Ile z trzech wysp — Jersey, Guernsey i Man — okupowały wojska niemieckie podczas II wojny światowej?",
+    "answer": 2,
+    "explanation": "Niemcy zajęli Jersey i Guernsey na kanale La Manche. Wyspa Man na Morzu Irlandzkim pozostała poza zasięgiem okupacji.",
+    "source": "https://www.jerseyheritage.org/history/the-german-occupation"
+  },
+  {
+    "id": 731,
+    "category": "Historia",
+    "question": "Ilu członków Kongresu Stanów Zjednoczonych zagłosowało przeciwko wypowiedzeniu wojny Japonii 8 grudnia 1941 roku, dzień po ataku na Pearl Harbor?",
+    "answer": 1,
+    "explanation": "Wyłącznie kongresmenka Jeannette Rankin z Montany — jedyna osoba w historii USA, która głosowała przeciwko wejściu do obu wojen światowych.",
+    "source": "https://history.house.gov/HouseRecord/Detail/15032449727?current_search_qs=%3FTerm%3DSearch%26TermType%3DAll%26Doctype%3D%26State%3D%26CongressNumberList%3D%26PreviousSearch%3DSearch%252cAll%252c%252c%252cMostRecommended%26CurrentPage%3D20%26SortOrder%3DMostRecommended%26Command%3D23"
+  },
+  {
+    "id": 732,
+    "category": "Architektura",
+    "question": "Ile warszawskich mostów przez Wisłę ocalało w stanie nienaruszonym do momentu wkroczenia wojsk do lewobrzeżnej Warszawy w styczniu 1945 roku?",
+    "answer": 0,
+    "explanation": "Wszystkie stałe mosty w mieście — drogowe i kolejowe — zostały wysadzone przez wycofujących się Niemców we wrześniu 1944 roku.",
+    "source": "https://dzieje.pl/wiadomosci/78-lat-temu-niemcy-wysadzili-wszystkie-warszawskie-mosty"
+  },
+  {
+    "id": 733,
+    "category": "Architektura",
+    "question": "Ile razy Adolf Hitler wjechał lub wszedł na szczyt wieży Eiffla podczas swojej wizyty w okupowanym Paryżu w czerwcu 1940 roku?",
+    "answer": 0,
+    "explanation": "Pozował jedynie do słynnego zdjęcia z tarasu Trocadéro — windy na wieży nie działały, a po schodach na górę nie wszedł.",
+    "source": "https://www.annefrank.org/en/timeline/205/adolf-hitler-in-paris/"
+  },
+  {
+    "id": 734,
+    "category": "Historia",
+    "question": "Ile kobiet znalazło się wśród dwudziestu czterech oskarżonych postawionych przed Międzynarodowym Trybunałem Wojskowym w głównym procesie norymberskim (1945–1946)?",
+    "answer": 0,
+    "explanation": "Wszystkich dwudziestu czterech głównych oskarżonych w Norymberdze było mężczyznami.",
+    "source": "https://museums.nuernberg.de/memorium-nuremberg-trials/the-nuremberg-trials/the-international-military-tribunal/the-defendants/"
+  },
+  {
+    "id": 735,
+    "category": "Nauka",
+    "question": "Ile szyfrów niemieckiej maszyny Enigma złamał słynny brytyjski komputer elektroniczny Colossus z Bletchley Park?",
+    "answer": 0,
+    "explanation": "Colossusa zbudowano wyłącznie do łamania wyższego szczebla szyfru dalekopisowego Lorenz SZ 40/42 („Tunny”), a nie Enigmy.",
+    "source": "https://artsandculture.google.com/story/3wVBxstJZA4A8A"
+  },
+  {
+    "id": 736,
+    "category": "Historia",
+    "question": "Ile spośród czterech japońskich lotniskowców biorących udział w bitwie pod Midway (Akagi, Kaga, Sōryū, Hiryū) przetrwało tę bitwę?",
+    "answer": 0,
+    "explanation": "Wszystkie cztery zostały zatopione w ciągu dwóch dni w czerwcu 1942 roku, co stało się punktem zwrotnym wojny na Pacyfiku.",
+    "source": "https://www.history.navy.mil/content/history/nhhc/research/library/online-reading-room/title-list-alphabetically/b/battle-of-midway-3-6-june-1942-combat-narrative.html"
+  },
+  {
+    "id": 737,
+    "category": "Historia",
+    "question": "Ile bomb atomowych zrzucono na dawną stolicę Japonii, Kioto, mimo że pierwotnie znajdowała się wysoko na liście celów?",
+    "answer": 0,
+    "explanation": "Amerykański sekretarz wojny Henry Stimson skutecznie wymógł wykreślenie Kioto z listy celów ze względu na jego kulturowe i historyczne znaczenie.",
+    "source": "https://en.wikipedia.org/wiki/Henry_L._Stimson"
+  },
+  {
+    "id": 738,
+    "category": "Sztuka",
+    "question": "Ile dni „Mona Lisa” Leonarda da Vinci wisiała na ekspozycji w paryskim Luwrze w trakcie niemieckiej okupacji Paryża (1940–1944)?",
+    "answer": 0,
+    "explanation": "Obraz ewakuowano jeszcze przed wybuchem wojny, w sierpniu 1939 roku, i przez całą okupację przewożono w tajemnicy między francuskimi zamkami.",
+    "source": "https://en.wikipedia.org/wiki/Evacuation_of_the_Louvre_collection_during_World_War_II"
+  },
+  {
+    "id": 739,
+    "category": "Historia",
+    "question": "Ile zrekonstruowanych w Polsce kopii maszyny szyfrującej Enigma polscy kryptolodzy przekazali sojusznikom (Francuzom i Brytyjczykom) po konferencji w Pyrach w lipcu 1939 roku?",
+    "answer": 2,
+    "explanation": "Polacy przekazali po jednej replice Francuzom i Brytyjczykom.",
+    "source": "https://www.lubelska.tv/artykul/6904%2Ctajemnice-enigmy-mniej-tajemnicze"
+  },
+  {
+    "id": 740,
+    "category": "Geografia",
+    "question": "Ile europejskich stolic podzielono po II wojnie światowej na cztery strefy okupacyjne (amerykańską, brytyjską, francuską i radziecką)?",
+    "answer": 2,
+    "explanation": "Berlin oraz Wiedeń — w Austrii czterostrefowa okupacja aliantów trwała aż do 1955 roku.",
+    "source": "https://www.davidgrant.org/holidays/2016-canals/10-vienna/vienna.html"
+  },
+  {
+    "id": 741,
+    "category": "Nauka",
+    "question": "Ile z dwóch bomb atomowych zrzuconych bojowo na Japonię w sierpniu 1945 roku zawierało ładunek rozszczepialny z uranu-235?",
+    "answer": 1,
+    "explanation": "Tylko „Little Boy” zrzucony na Hiroszimę — w bombie „Fat Man” zrzuconej na Nagasaki użyto plutonu-239.",
+    "source": "https://ahf.nuclearmuseum.org/ahf/history/little-boy-and-fat-man/"
+  },
+  {
+    "id": 742,
+    "category": "Historia",
+    "question": "Ile zbrojnych powstań przeciwko niemieckiemu okupantowi wybuchło w Warszawie w trakcie II wojny światowej?",
+    "answer": 2,
+    "explanation": "Powstanie w getcie warszawskim w kwietniu 1943 roku oraz Powstanie Warszawskie w sierpniu 1944 roku.",
+    "source": "https://www.gov.pl/web/kultura/obchodzimy-80-rocznice-wybuchu-powstania-warszawskiego"
+  },
+  {
+    "id": 743,
+    "category": "Historia",
+    "question": "Ilu prezydentów Stanów Zjednoczonych sprawowało urząd w trakcie II wojny światowej (od 1 września 1939 do 2 września 1945 roku)?",
+    "answer": 2,
+    "explanation": "Franklin D. Roosevelt oraz — po jego śmierci 12 kwietnia 1945 roku — Harry S. Truman.",
+    "source": "https://history.house.gov/Institution/Presidents-Coinciding/Presidents-Coinciding/"
+  },
+  {
+    "id": 744,
+    "category": "Historia",
+    "question": "Ilu premierów Wielkiej Brytanii kierowało rządem od wybuchu wojny w Europie (1 września 1939 r.) do dnia kapitulacji Niemiec (8 maja 1945 r.)?",
+    "answer": 2,
+    "explanation": "Neville Chamberlain oraz od maja 1940 roku Winston Churchill (Clement Attlee objął urząd dopiero pod koniec lipca 1945 roku).",
+    "source": "https://www.upi.com/Archives/1940/05/10/Chamberlain-out-Churchill-agrees-to-form-new-British-government/4180385113134/"
+  },
+  {
+    "id": 745,
+    "category": "Transport",
+    "question": "Ile kół głównego podwozia pozostawało przy niemieckim myśliwcu rakietowym Messerschmitt Me 163 Komet w momencie lądowania?",
+    "answer": 0,
+    "explanation": "Wózek z kołami głównymi odrzucano tuż po starcie dla zmniejszenia masy, a samolot lądował na wysuwanej płozie pod kadłubem.",
+    "source": "https://de.wikipedia.org/wiki/Messerschmitt_Me_163"
+  },
+  {
+    "id": 746,
+    "category": "Historia",
+    "question": "Ile amerykańskich lotniskowców zostało zatopionych w bitwie pod Midway w czerwcu 1942 roku?",
+    "answer": 1,
+    "explanation": "Zatonął USS Yorktown — pozostałe dwa amerykańskie lotniskowce biorące udział w bitwie (Enterprise i Hornet) przetrwały starcie.",
+    "source": "https://www.nationalww2museum.org/war/topics/battle-of-midway"
+  },
+  {
+    "id": 747,
+    "category": "Historia",
+    "question": "Ile polskich dywizjonów myśliwskich walczyło w składzie RAF podczas Bitwy o Anglię (lipiec–październik 1940 roku)?",
+    "answer": 2,
+    "explanation": "Dywizjon 302 „Poznański” i Dywizjon 303 „Kościuszkowski” (polskie dywizjony 300 i 301 były jednostkami bombowymi).",
+    "source": "https://ipn.gov.pl/download.php?id=48530&s=1#page=1"
+  },
+  {
+    "id": 748,
+    "category": "Historia",
+    "question": "Ile odrębnych wojen przeciwko Związkowi Radzieckiemu stoczyła Finlandia między listopadem 1939 a wrześniem 1944 roku?",
+    "answer": 2,
+    "explanation": "Wojnę zimową (1939–1940) oraz wojnę kontynuacyjną (1941–1944); trzecia wojna, lapońska, toczyła się już przeciwko wycofującym się Niemcom.",
+    "source": "https://www.belfercenter.org/sites/default/files/2024-08/DiscPaper_UkraineHistory_6.13.pdf#page=40"
+  },
+  {
+    "id": 749,
+    "category": "Historia",
+    "question": "Ilu amerykańskich jeńców było wśród trzech uciekinierów ze Stalagu Luft III w Żaganiu, którym w marcu 1944 roku udało się zbiec na wolność podczas słynnej „Wielkiej ucieczki”?",
+    "answer": 0,
+    "explanation": "Na wolność przedostali się dwaj Norwegowie i Holender.",
+    "source": "https://apnews.com/article/fb7d7dd1388c9e5c27b13ca1d7b176f2"
+  },
+  {
+    "id": 750,
+    "category": "Historia",
+    "question": "Ilu współwięźniów uciekło z obozu Auschwitz razem z rotmistrzem Witoldem Pileckim w nocy z 26 na 27 kwietnia 1943 roku?",
+    "answer": 2,
+    "explanation": "Z obozowej piekarni uciekli we trzech — razem z Pileckim zbiegli Jan Redzej i Edward Ciesielski.",
+    "source": "https://www.muzeum1939.pl/aktualnosci/-wojennydzien-witold-pilecki-z-dwoma-wspolwiezniami-podejmuje-udana-ucieczke-z-auschwitz--11700"
+  },
+  {
+    "id": 751,
+    "category": "Sport",
+    "question": "Ile oficjalnych meczów międzypaństwowych rozegrała seniorska piłkarska reprezentacja Polski między 1 września 1939 a 8 maja 1945 roku?",
+    "answer": 0,
+    "explanation": "Ostatni przedwojenny mecz zagrała 27 sierpnia 1939 roku z Węgrami (4:2), a pierwszy powojenny dopiero w czerwcu 1947 roku z Norwegią.",
+    "source": "https://en.wikipedia.org/wiki/Poland_national_football_team"
+  },
+  {
+    "id": 752,
+    "category": "Historia",
+    "question": "Ile dni kalendarzowych dzieliło datę objęcia urzędu kanclerza Rzeszy przez Josepha Goebbelsa od daty jego śmierci?",
+    "answer": 1,
+    "explanation": "Goebbels został kanclerzem 30 kwietnia 1945 roku i zmarł 1 maja.",
+    "source": "https://www.youtube.com/watch?v=fkGEHhM2KsE"
+  },
+  {
+    "id": 753,
+    "category": "Transport",
+    "question": "Ile z okrętów U-1206 i „Tirpitz” według popularnej relacji utracono po awarii pokładowej toalety?",
+    "answer": 1,
+    "explanation": "Ta historia dotyczy U-1206, który zatonął u wybrzeży Szkocji w kwietniu 1945 roku. Szczegóły awarii są sporne. „Tirpitz” zatonął po nalocie w Norwegii.",
+    "source": "https://en.wikipedia.org/wiki/German_submarine_U-1206",
+    "extra": "https://en.wikipedia.org/wiki/Bismarck-class_battleship"
+  },
+  {
+    "id": 754,
+    "category": "Historia",
+    "question": "Ilu europejskim państwom Osi Stany Zjednoczone formalnie wypowiedziały wojnę w grudniu 1941 roku?",
+    "answer": 2,
+    "explanation": "Niemcom i Włochom (11 grudnia 1941 r., w odpowiedzi na ich deklaracje). Węgrom, Rumunii i Bułgarii USA wypowiedziały wojnę dopiero w czerwcu 1942 roku.",
+    "source": "https://www.senate.gov/about/powers-procedures/declarations-of-war.htm"
+  },
+  {
+    "id": 755,
+    "category": "Historia",
+    "question": "Ile układów kończących stan wojny między Polską a Japonią podpisano do końca 1945 roku?",
+    "answer": 0,
+    "explanation": "Układ o przywróceniu normalnych stosunków między Polską a Japonią podpisano dopiero 8 lutego 1957 roku w Nowym Jorku.",
+    "source": "https://eli.gov.pl/api/acts/DU/1957/233/text/I/D19570233.pdf#page=1"
+  },
+  {
+    "id": 756,
+    "category": "Transport",
+    "question": "Ile spośród trzech polskich niszczycieli ewakuowanych do Wielkiej Brytanii tuż przed wojną w ramach planu „Pekin” („Błyskawica”, „Grom”, „Burza”) zostało zatopionych podczas II wojny światowej?",
+    "answer": 1,
+    "explanation": "Zatonął wyłącznie ORP „Grom”, trafiony bombami niemieckich samolotów pod Narwikiem w maju 1940 roku.",
+    "source": "https://muzeummw.pl/peking-3-kontrtorpedowce-opuszczaja-gdynie/"
+  },
+  {
+    "id": 757,
+    "category": "Kuchnia",
+    "question": "Przez ile lat w latach 30. XX wieku można było kupić Fantę w Niemczech?",
+    "answer": 0,
+    "explanation": "Fanta powstała dopiero w 1940 roku w nazistowskich Niemczech z inicjatywy tamtejszego oddziału Coca-Coli, gdy wojenna blokada odcięła dostawy oryginalnego koncentratu.",
+    "source": "https://www.coca-cola.com/es/es/about-us/faq/cual-es-el-origen-de-fanta"
+  },
+  {
+    "id": 758,
+    "category": "Historia",
+    "question": "Ilu niemieckich feldmarszałków poddało się żywych do radzieckiej niewoli pod Stalingradem na początku 1943 roku?",
+    "answer": 1,
+    "explanation": "Friedrich Paulus dostał się do niewoli 31 stycznia 1943 roku, dzień po awansie.",
+    "source": "https://ehistory.osu.edu/biographies/friedrich-paulus"
+  },
+  {
+    "id": 759,
+    "category": "Historia",
+    "question": "Ile razy kurier Polskiego Państwa Podziemnego Jan Karski został przyjęty w Białym Domu przez prezydenta USA Franklina D. Roosevelta, by zdać relację o Zagładzie?",
+    "answer": 1,
+    "explanation": "Rozmowa odbyła się 28 lipca 1943 roku w Gabinecie Owalnym.",
+    "source": "https://jankarski.muzhp.pl/mediateka/materialy/material/documents/53/"
+  },
+  {
+    "id": 760,
+    "category": "Historia",
+    "question": "Ile bitew pod El Alamein w Egipcie stoczyły w 1942 roku siły brytyjskie z wojskami Afrika Korps Erwina Rommla?",
+    "answer": 2,
+    "explanation": "Pierwszą w lipcu 1942 r., która zatrzymała marsz na Aleksandrię, i drugą na przełomie października i listopada, która przesądziła o klęsce Osi w Afryce Północnej.",
+    "source": "https://www.nam.ac.uk/explore/battle-alamein"
+  },
+  {
+    "id": 761,
+    "category": "Historia",
+    "question": "Ilu z trzech przywódców „Wielkiej Trójki” z Jałty (Roosevelt, Churchill, Stalin) wciąż sprawowało urząd w dniu zakończenia konferencji poczdamskiej 2 sierpnia 1945 roku?",
+    "answer": 1,
+    "explanation": "Wyłącznie Józef Stalin. Roosevelt zmarł w kwietniu, a Churchill przegrał wybory i w połowie obrad zastąpił go Clement Attlee.",
+    "source": "https://history.state.gov/milestones/1937-1945/potsdam-conf%3B"
+  },
+  {
+    "id": 762,
+    "category": "Historia",
+    "question": "Ile morskich bitew pod Narwikiem stoczyły niszczyciele Royal Navy i Kriegsmarine w kwietniu 1940 roku?",
+    "answer": 2,
+    "explanation": "10 kwietnia i 13 kwietnia 1940 roku w fiordzie Ofotfjorden — w drugiej Niemcy stracili niemal połowę wszystkich swoich niszczycieli.",
+    "source": "https://en.wikipedia.org/wiki/Naval_battles_of_Narvik"
+  },
+  {
+    "id": 763,
+    "category": "Historia",
+    "question": "Ile amerykańskich dywizji powietrznodesantowych skoczyło ze spadochronami nad Normandią w noc D-Day (6 czerwca 1944 roku)?",
+    "answer": 2,
+    "explanation": "82. oraz słynna z „Kompanii braci” 101. Dywizja Powietrznodesantowa (po stronie brytyjskiej skakała dodatkowo 6. Dywizja).",
+    "source": "https://airborne-museum.org/en/82nd-and-101st-airborne-on-d-day/"
+  },
+  {
+    "id": 764,
+    "category": "Historia",
+    "question": "Ile razy przed 15 sierpnia 1945 roku zwykli Japończycy słyszeli głos cesarza Hirohito nadawany przez radio?",
+    "answer": 0,
+    "explanation": "Nagrane wcześniej orędzie kapitulacyjne (Gyokuon-hōsō) było pierwszym w historii przypadkiem, gdy poddani usłyszeli głos cesarza w radiu.",
+    "source": "https://ahf.nuclearmuseum.org/ahf/key-documents/jewel-voice-broadcast/"
+  },
+  {
+    "id": 765,
+    "category": "Transport",
+    "question": "Ile wrogich okrętów nawodnych zatopił „Tirpitz” ogniem dział kalibru 380 mm?",
+    "answer": 0,
+    "explanation": "Podczas rajdu na Spitsbergen w 1943 roku „Tirpitz” ostrzelał cele na lądzie. Nie zatopił artylerią żadnego okrętu.",
+    "source": "https://en.wikipedia.org/wiki/German_battleship_Tirpitz"
+  },
+  {
+    "id": 766,
+    "category": "Historia",
+    "question": "Ile amerykańskich lotniskowców znajdowało się w porcie Pearl Harbor w chwili japońskiego ataku 7 grudnia 1941 roku?",
+    "answer": 0,
+    "explanation": "Wszystkie trzy lotniskowce Floty Pacyfiku — Enterprise, Lexington i Saratoga — były wówczas poza bazą, co uratowało amerykańską siłę uderzeniową na Pacyfiku.",
+    "source": "https://www.prideofmaui.com/blog/activities/pearl-harbor-facts-visitors-guide/"
+  },
+  {
+    "id": 767,
+    "category": "Transport",
+    "question": "Ile niemieckich pancerników typu „Bismarck” zostało zbudowanych i wprowadzonych do służby w Kriegsmarine?",
+    "answer": 2,
+    "explanation": "„Bismarck” oraz jego siostrzany okręt „Tirpitz”.",
+    "source": "https://en.wikipedia.org/wiki/Bismarck-class_battleship"
+  },
+  {
+    "id": 768,
+    "category": "Nauka",
+    "question": "Ile bomb atomowych udało się zbudować i zdetonować nazistowskim Niemcom w trakcie II wojny światowej?",
+    "answer": 0,
+    "explanation": "Niemiecki program jądrowy (Uranverein) pozostał daleko w tyle za projektem Manhattan i nie uruchomił nawet samopodtrzymującego się reaktora.",
+    "source": "https://www.mpg.de/947011/1942-german-nuclear-scientists-express-doubts-about-the-feasibility-of-an-atomic-bomb"
+  },
+  {
+    "id": 769,
+    "category": "Literatura",
+    "question": "Ilu synów pisarza J.R.R. Tolkiena służyło w brytyjskich siłach zbrojnych podczas II wojny światowej?",
+    "answer": 2,
+    "explanation": "Michael (w artylerii przeciwlotniczej) oraz Christopher (jako pilot RAF — to do niego ojciec wysyłał wojenne rozdziały „Władcy Pierścieni”). Najstarszy syn John został księdzem.",
+    "source": "https://en.wikipedia.org/wiki/Tolkien_family"
+  },
+  {
+    "id": 770,
+    "category": "Transport",
+    "question": "Ile silników odrzutowych napędzało niemiecki myśliwiec Messerschmitt Me 262 — pierwszy seryjny samolot odrzutowy użyty bojowo w historii?",
+    "answer": 2,
+    "explanation": "Dwa silniki turboodrzutowe Junkers Jumo 004 podwieszone w gondolach pod skrzydłami.",
+    "source": "https://cyberaerobreton.fr/document/pdf-anglais/me262b.pdf#page=1"
+  },
+  {
+    "id": 771,
+    "category": "Historia",
+    "question": "Ile razy w całym swoim życiu Adolf Hitler odwiedził Paryż?",
+    "answer": 1,
+    "explanation": "Rankiem 23 czerwca 1940 roku przyleciał na zaledwie trzygodzinne zwiedzanie zdobytej stolicy Francji i nigdy już tam nie wrócił.",
+    "source": "https://encyclopedia.ushmm.org/content/en/film/hitler-tours-paris"
+  },
+  {
+    "id": 772,
+    "category": "Historia",
+    "question": "Ile z dwóch radzieckich pilotek — Lidii Litwiak i Jekatieriny Budanowej — zalicza się zwykle do asów myśliwskich?",
+    "answer": 2,
+    "explanation": "Obie pilotki zalicza się do asów, choć źródła różnie podają liczbę ich zwycięstw.",
+    "source": "https://en.wikipedia.org/wiki/Yekaterina_Budanova",
+    "extra": "https://books.google.com/books/about/Lydia_Litvyak.html?id=aTC5uAAACAAJ"
+  },
+  {
+    "id": 773,
+    "category": "Historia",
+    "question": "Ile razy podczas II wojny światowej zanurzony okręt podwodny zatopił w walce inny zanurzony okręt podwodny?",
+    "answer": 1,
+    "explanation": "Jedyny taki przypadek miał miejsce 9 lutego 1945 roku u wybrzeży Norwegii, gdy brytyjski HMS Venturer storpedował niemiecki U-864.",
+    "source": "https://www.royalnavy.mod.uk/news/2025/february/07/20250207-hms-venturer-honours-their-namesake-exactly-80-years-ago"
+  },
+  {
+    "id": 774,
+    "category": "Nauka",
+    "question": "Ile pełnoskalowych próbnych eksplozji jądrowych uranowej bomby działowej typu „Little Boy” przeprowadzili Amerykanie przed zrzuceniem jej na Hiroszimę 6 sierpnia 1945 roku?",
+    "answer": 0,
+    "explanation": "Jedyny wcześniejszy test — próba Trinity w lipcu 1945 roku — dotyczył plutonowej bomby implozyjnej. Bomba z Hiroszimy wybuchła pierwszy raz dopiero nad celem.",
+    "source": "https://www.history.navy.mil/content/history/museums/nmusn/explore/photography/wwii/wwii-pacific/bombardment-japan/bombs-atomic/little-boy-hiroshima.html/1000"
+  },
+  {
+    "id": 775,
+    "category": "Transport",
+    "question": "Ile ukończonych i wcielonych do czynnej służby lotniskowców posiadała niemiecka Kriegsmarine w trakcie II wojny światowej?",
+    "answer": 0,
+    "explanation": "Zwodowany w 1938 roku lotniskowiec „Graf Zeppelin” nigdy nie został dokończony ani wprowadzony do służby bojowej.",
+    "source": "https://www.german-navy.de/kriegsmarine/ships/carrier/grafzeppelin/"
+  },
+  {
+    "id": 776,
+    "category": "Historia",
+    "question": "Ile wielkich niemieckich zapór wodnych udało się przerwać bombowcom 617. Dywizjonu RAF („Dambusters”) za pomocą skaczących bomb w operacji „Chastise” w maju 1943 roku?",
+    "answer": 2,
+    "explanation": "Przerwano zapory Möhne oraz Eder — trzecia główna zapora, ziemno-betonowa Sorpe, przetrwała atak.",
+    "source": "https://www.worldhistory.org/Operation_Chastise/"
+  },
+  {
+    "id": 777,
+    "category": "Nauka",
+    "question": "Ile Nagród Nobla (we wszystkich kategoriach łącznie) przyznano za lata 1940, 1941 i 1942?",
+    "answer": 0,
+    "explanation": "Z powodu II wojny światowej przez trzy kolejne lata nie przyznano ani jednej Nagrody Nobla.",
+    "source": "https://webarchive-beta.loc.gov/playback-services/general/20170530020806mp_/https%3A/www.nobelprize.org/nobel_prizes/facts/"
+  },
+  {
+    "id": 778,
+    "category": "Historia",
+    "question": "Ile osób na pokładzie bombowca B-24 Liberator przeżyło katastrofę lotniczą w Gibraltarze 4 lipca 1943 roku, w której zginął generał Władysław Sikorski?",
+    "answer": 1,
+    "explanation": "Z siedemnastu osób na pokładzie ocalał wyłącznie czeski pilot samolotu, kapitan Eduard Prchal.",
+    "source": "https://en.wikipedia.org/wiki/1943_Gibraltar_Liberator_AL523_crash"
+  },
+  {
+    "id": 779,
+    "category": "Historia",
+    "question": "Ilu oskarżonych sądzono zaocznie (pod swoją nieobecność) w głównym procesie norymberskim (1945–1946)?",
+    "answer": 1,
+    "explanation": "Wyłącznie Martina Bormanna. Trybunał skazał go na śmierć, choć jak potwierdzono po latach, zginął podczas ucieczki z Berlina już w maju 1945 roku.",
+    "source": "https://encyclopedia.ushmm.org/content/en/article/martin-bormann"
+  },
+  {
+    "id": 780,
+    "category": "Historia",
+    "question": "Ile razy 23 lutego 1945 roku amerykańscy marines zatknęli flagę USA na szczycie góry Suribachi na Iwo Jimie?",
+    "answer": 2,
+    "explanation": "Słynne zdjęcie Joego Rosenthala uwieczniło dopiero drugie podniesienie — większej flagi, bo pierwszą uznano za zbyt małą, by była widoczna z plaż i okrętów.",
+    "source": "https://www.marines.mil/portals/1/Publications/Closing%20In-Marines%20in%20the%20Seizure%20of%20Iwo%20Jima%20PCN%2019000313100.pdf#page=28"
+  },
+  {
+    "id": 781,
+    "category": "Historia",
+    "question": "Ile spośród trzech ukrytych części podziemnego Archiwum Ringelbluma z getta warszawskiego nigdy nie zostało odnalezionych (do końca 2025 roku)?",
+    "answer": 1,
+    "explanation": "Pierwszą część odkopano w 1946 roku, a drugą w 1950 roku w bańkach po mleku — trzeciej, zakopanej tuż przed powstaniem w getcie, wciąż nie odnaleziono.",
+    "source": "https://historia.interia.pl/aktualnosci/news-archiwum-ringelbluma-glos-swiata-ktory-juz-nie-istnieje%2CnId%2C2570711"
+  },
+  {
+    "id": 782,
+    "category": "Historia",
+    "question": "Ile z pięciu normandzkich plaż desantowych w D-Day (6 czerwca 1944 roku) przydzielono do zdobycia przede wszystkim wojskom kanadyjskim?",
+    "answer": 1,
+    "explanation": "Plażę Juno. Amerykanie lądowali na Utah i Omaha, a Brytyjczycy na Gold i Sword.",
+    "source": "https://www.comitedudebarquement.fr/en/operation-overlord/le-jour-j-6-juin/jour-j-a-juno-beach/"
+  },
+  {
+    "id": 783,
+    "category": "Historia",
+    "question": "Ilu skazanych na karę śmierci w głównym procesie norymberskim popełniło samobójstwo już po ogłoszeniu wyroku, tuż przed wykonaniem egzekucji?",
+    "answer": 1,
+    "explanation": "Hermann Göring rozgryzł kapsułkę z cyjankiem wieczorem przed egzekucją (Robert Ley odebrał sobie życie jeszcze przed rozpoczęciem procesu).",
+    "source": "https://www.pbs.org/wgbh/nova/holocaust/time1945n04.html"
+  },
+  {
+    "id": 784,
+    "category": "Historia",
+    "question": "Ile amerykańskich czołgów Sherman broniło zamku Itter w Tyrolu 5 maja 1945 roku, gdy żołnierze USA, Wehrmachtu i francuscy więźniowie walczyli razem przeciwko Waffen-SS?",
+    "answer": 1,
+    "explanation": "Bramy zamku bronił pojedynczy Sherman o nazwie „Besotten Jenny”, zniszczony w trakcie walki ogniem niemieckiego działa 88 mm.",
+    "source": "https://www.sabaton.net/historical-facts/the-battle-of-castle-itter/"
+  },
+  {
+    "id": 785,
+    "category": "Sport",
+    "question": "Ile edycji letnich igrzysk olimpijskich odwołano z powodu II wojny światowej?",
+    "answer": 2,
+    "explanation": "Igrzyska z 1940 r. miały się odbyć w Tokio, a potem w Helsinkach; edycję z 1944 r. przyznano Londynowi.",
+    "source": "https://www.fei.org/history/olympic-games/1940-cancelled"
+  },
+  {
+    "id": 786,
+    "category": "Historia",
+    "question": "Ile razy w swoim słynnym radiowym orędziu z 15 sierpnia 1945 roku cesarz Hirohito użył wprost słowa „kapitulacja” (poddanie się)?",
+    "answer": 0,
+    "explanation": "Użył dworskiego języka i słynnego eufemizmu, że „sytuacja wojenna rozwinęła się niekoniecznie na korzyść Japonii” — wielu słuchaczy nie od razu zrozumiało, że wojna się skończyła.",
+    "source": "https://ahf.nuclearmuseum.org/ahf/key-documents/jewel-voice-broadcast/"
+  },
+  {
+    "id": 787,
+    "category": "Historia",
+    "question": "Na ilu konferencjach podczas II wojny światowej spotkali się osobiście Stalin, Churchill i Roosevelt w komplecie?",
+    "answer": 2,
+    "explanation": "W Teheranie (1943) oraz w Jałcie (1945). Na konferencji w Poczdamie Roosevelta zastąpił już Truman, a Churchilla w trakcie obrad — Attlee.",
+    "source": "https://www.cambridge.org/core/books/abs/from-ostpolitik-to-reunification/second-world-war-and-its-aftermath-19451974/BCE6CADFBA511A81A1FA980C9B22168C"
+  },
+  {
+    "id": 788,
+    "category": "Transport",
+    "question": "Ile polskich okrętów podwodnych przedarło się w 1939 roku z Bałtyku przez cieśniny duńskie do Wielkiej Brytanii?",
+    "answer": 2,
+    "explanation": "ORP „Wilk” oraz słynny ORP „Orzeł” po brawurowej ucieczce z Tallinna — pozostałe trzy („Sęp”, „Ryś”, „Żbik”) internowano w Szwecji.",
+    "source": "https://en.wikipedia.org/wiki/Wilk-class_submarine",
+    "extra": "https://en.wikipedia.org/wiki/Orze%C5%82-class_submarine"
+  },
+  {
+    "id": 789,
+    "category": "Historia",
+    "question": "Ile lunet celowniczych montował na swoim karabinie legendarny fiński snajper Simo Häyhä („Biała Śmierć”) podczas wojny zimowej (1939–1940)?",
+    "answer": 0,
+    "explanation": "Korzystał wyłącznie z mechanicznych przyrządów celowniczych — bez lunety nie ryzykował odblasku szkła i mógł trzymać głowę niżej w śniegu.",
+    "source": "https://www.ospreypublishing.com/uk/osprey-blog/2015/simo-haeyhae-the-white-death/"
+  },
+  {
+    "id": 790,
+    "category": "Sport",
+    "question": "Ile edycji kolarskiego wyścigu Tour de France rozegrano w latach 1940–1946?",
+    "answer": 0,
+    "explanation": "Wyścig zawieszono na czas wojny i pierwszego roku pokoju — kolarze wrócili na trasę dopiero w 1947 roku.",
+    "source": "https://www.letour.fr/en/news/2020/1940-the-tour-that-wasnt-4-10/1283547"
+  },
+  {
+    "id": 791,
+    "category": "Transport",
+    "question": "Ile japońskich okrętów typu „Yamato” („Yamato”, „Musashi” i przebudowany na lotniskowiec „Shinano”) przetrwało II wojnę światową?",
+    "answer": 0,
+    "explanation": "Wszystkie trzy giganty zostały zatopione przez Amerykanów między październikiem 1944 a kwietniem 1945 roku.",
+    "source": "https://en.wikipedia.org/wiki/Yamato-class_battleship"
+  },
+  {
+    "id": 792,
+    "category": "Historia",
+    "question": "Ile oczu miał pułkownik Claus von Stauffenberg w dniu zamachu na Hitlera w Wilczym Szańcu 20 lipca 1944 roku?",
+    "answer": 1,
+    "explanation": "Rok wcześniej w Tunezji stracił lewe oko, prawą dłoń oraz dwa palce lewej dłoni.",
+    "source": "https://www.publikationen-bundesregierung.de/resource/blob/2277952/730652/26f6bfc19d6851f809c1e65ca1ae8386/der-bendlerblock-download-bmvg-data.pdf?download=1#page=16"
+  },
+  {
+    "id": 793,
+    "category": "Historia",
+    "question": "Ile razy podczas II wojny światowej nowozelandzki oficer Charles Upham został odznaczony najwyższym brytyjskim orderem wojennym — Krzyżem Wiktorii (Victoria Cross)?",
+    "answer": 2,
+    "explanation": "Za walki na Krecie (1941) i pod El Alamein (1942) — pozostaje jedynym żołnierzem liniowym w historii uhonorowanym Krzyżem Wiktorii dwukrotnie.",
+    "source": "https://nzhistory.govt.nz/people/charles-upham"
+  },
+  {
+    "id": 794,
+    "category": "Transport",
+    "question": "Ile razy niemieckie sterowce (zeppeliny) zbombardowały Londyn w trakcie II wojny światowej?",
+    "answer": 0,
+    "explanation": "Naloty zeppelinów na Londyn należą do I wojny światowej — w 1940 roku ostatnie niemieckie sterowce rozebrano na złom aluminiowy.",
+    "source": "https://www.londonmuseum.org.uk/collections/london-stories/first-world-war-air-raids-london/"
+  },
+  {
+    "id": 795,
+    "category": "Transport",
+    "question": "Ile uzbrojonych torped przypadkowo wystrzelił amerykański niszczyciel USS William D. Porter w stronę pancernika USS Iowa z prezydentem Rooseveltem na pokładzie w listopadzie 1943 roku?",
+    "answer": 1,
+    "explanation": "Podczas ćwiczeń zapomniano rozbroić wyrzutnię. Pancernik zdążył wykonać ostry manewr i torpeda eksplodowała w kilwaterze, a eskortowiec zasłynął jako najbardziej pechowy okręt floty.",
+    "source": "https://www.usni.org/magazines/naval-history/2021/june/fact-or-fiction"
+  },
+  {
+    "id": 796,
+    "category": "Historia",
+    "question": "Ile z dwóch japońskich miast zbombardowanych bronią atomową w sierpniu 1945 roku — Hiroszima i Nagasaki — było pierwotnym, głównym celem swojej misji?",
+    "answer": 1,
+    "explanation": "Wyłącznie Hiroszima. 9 sierpnia głównym celem była Kokura, ale z powodu chmur i dymu bombowiec Bockscar poleciał nad cel zapasowy — Nagasaki.",
+    "source": "https://www.nationalww2museum.org/war/articles/bombing-nagasaki-august-9-1945"
+  },
+  {
+    "id": 797,
+    "category": "Historia",
+    "question": "Ile nalotów bombowych na kontynentalne terytorium Stanów Zjednoczonych (lasy stanu Oregon) przeprowadził we wrześniu 1942 roku japoński pilot Nobuo Fujita startujący z okrętu podwodnego I-25?",
+    "answer": 2,
+    "explanation": "Zrzucił bomby zapalające 9 i 29 września 1942 roku — wilgotne lasy nie spłonęły, nikt nie zginął, a po wojnie Fujita przekazał miastu Brookings swój rodzinny miecz samurajski.",
+    "source": "https://en.wikipedia.org/wiki/Lookout_Air_Raids"
+  },
+  {
+    "id": 798,
+    "category": "Historia",
+    "question": "Ile osób z ośmiorga ukrywających się w amsterdamskiej Oficynie, wliczając Anne Frank, przeżyło wojnę?",
+    "answer": 1,
+    "explanation": "Wyłącznie jej ojciec, Otto Frank — to on wrócił po wojnie z Auschwitz i doprowadził do publikacji dziennika córki.",
+    "source": "https://www.annefrank.org/annes-wereld/the-return-of-otto-frank"
+  },
+  {
+    "id": 799,
+    "category": "Literatura",
+    "question": "Ile Literackich Nagród Nobla otrzymał Winston Churchill?",
+    "answer": 1,
+    "explanation": "Otrzymał ją w 1953 roku — wbrew częstemu skojarzeniu nigdy nie dostał natomiast Pokojowej Nagrody Nobla.",
+    "source": "https://winstonchurchill.org/churchill-central/storyelement/the-nobel-prize-for-literature/"
+  },
+  {
+    "id": 800,
+    "category": "Historia",
+    "question": "Ile razy w maju 1945 roku podpisano akt bezwarunkowej kapitulacji wszystkich niemieckich sił zbrojnych?",
+    "answer": 2,
+    "explanation": "Pierwszy akt podpisano 7 maja w Reims. Drugą ceremonię przeprowadzono w Berlinie-Karlshorst w nocy z 8 na 9 maja.",
+    "source": "https://www.archives.gov/milestone-documents/surrender-of-germany"
+  },
+  {
+    "id": 801,
+    "category": "Transport",
+    "question": "Ile z szesnastu amerykańskich bombowców B-25 biorących udział w słynnym rajdzie pułkownika Doolittle’a na Japonię w kwietniu 1942 roku wylądowało na terytorium ZSRR?",
+    "answer": 1,
+    "explanation": "Samolot nr 8 kpt. Edwarda Yorka z powodu braku paliwa wylądował pod Władywostokiem. ZSRR był neutralny wobec Japonii, więc maszynę przejął, a załogę internował.",
+    "source": "https://en.wikipedia.org/wiki/Doolittle_Raid"
+  },
+  {
+    "id": 802,
+    "category": "Sport",
+    "question": "W ilu edycjach igrzysk olimpijskich wziął udział jako zawodnik słynny amerykański generał George S. Patton, zanim został dowódcą w II wojnie światowej?",
+    "answer": 1,
+    "explanation": "Wystartował w Sztokholmie w 1912 roku w debiutującym wówczas pięcioboju nowoczesnym, zajmując piąte miejsce.",
+    "source": "https://www.olympedia.org/athletes/35165"
+  },
+  {
+    "id": 803,
+    "category": "Geografia",
+    "question": "Ile wysp w alaskańskim archipelagu Aleutów zostało zajętych przez wojska japońskie w czerwcu 1942 roku?",
+    "answer": 2,
+    "explanation": "Attu i Kiska — jedyne skrawki terytorium Ameryki Północnej okupowane przez Japonię w trakcie wojny.",
+    "source": "https://en.wikipedia.org/wiki/Aleutian_Islands_campaign"
+  },
+  {
+    "id": 804,
+    "category": "Film",
+    "question": "Ile ceremonii rozdania Oscarów zostało odwołanych z powodu II wojny światowej?",
+    "answer": 0,
+    "explanation": "Gale odbywały się co roku bez przerwy — jedynie przez trzy lata z powodu deficytu metalu wręczano tymczasowe statuetki z malowanego gipsu.",
+    "source": "https://www.thepopverse.com/movies-oscars-2025-la-wildfires-the-sun-cancelled-march-2"
+  },
+  {
+    "id": 805,
+    "category": "Film",
+    "question": "Ile statuetek Oscara zdobyła słynna antynazistowska satyra Charliego Chaplina „Dyktator” z 1940 roku?",
+    "answer": 0,
+    "explanation": "Film zdobył pięć nominacji (w tym za najlepszy film i rolę główną), ale nie wygrał ani jednej statuetki.",
+    "source": "https://www.oscars.org/oscars/ceremonies/1941"
+  },
+  {
+    "id": 806,
+    "category": "Sztuka",
+    "question": "Ile spośród trzech najsłynniejszych obrazów z krakowskiego Muzeum Książąt Czartoryskich zrabowanych przez Niemców (Leonardo da Vinci, Rembrandt, Rafael) nigdy nie wróciło do Polski?",
+    "answer": 1,
+    "explanation": "„Portret młodzieńca” Rafaela Santiego zaginął bez śladu — „Dama z gronostajem” i „Krajobraz z miłosiernym Samarytaninem” wróciły po wojnie do Krakowa.",
+    "source": "https://en.wikipedia.org/wiki/Portrait_of_a_Young_Man_%28Raphael%29"
+  },
+  {
+    "id": 807,
+    "category": "Historia",
+    "question": "Ile z dwóch ładunków wybuchowych przywiezionych do Wilczego Szańca zdążył uzbroić i umieścić w teczce Claus von Stauffenberg 20 lipca 1944 roku?",
+    "answer": 1,
+    "explanation": "Przerwano mu wezwaniem na naradę, zanim zdążył uzbroić drugi pakunek — historycy oceniają, że oba ładunki razem najpewniej zabiłyby Hitlera.",
+    "source": "https://en.wikipedia.org/wiki/20_July_plot"
+  },
+  {
+    "id": 808,
+    "category": "Nauka",
+    "question": "Ile ekranów elektronicznych miała standardowa wojskowa Enigma z czasów II wojny światowej?",
+    "answer": 0,
+    "explanation": "Wynik odczytywano z tablicy z podświetlanymi literami.",
+    "source": "https://en.wikipedia.org/wiki/Enigma_machine"
+  },
+  {
+    "id": 809,
+    "category": "Nauka",
+    "question": "Ile państw wystrzeliło podczas II wojny światowej rakietę, która przekroczyła umowną granicę kosmosu (linię Kármána na wysokości 100 km)?",
+    "answer": 1,
+    "explanation": "Nazistowskie Niemcy — testowa rakieta A-4 (V-2) osiągnęła w czerwcu 1944 roku wysokość ok. 176 km, stając się pierwszym dziełem człowieka w przestrzeni kosmicznej.",
+    "source": "https://www.guinnessworldrecords.com/world-records/448031-first-manmade-object-to-enter-space"
+  },
+  {
+    "id": 810,
+    "category": "Geografia",
+    "question": "Na ilu różnych głównych wyspach Japonii leżały dwa miasta zniszczone bombami atomowymi w sierpniu 1945 roku (Hiroszima i Nagasaki)?",
+    "answer": 2,
+    "explanation": "Hiroszima leży na głównej wyspie Honsiu, natomiast Nagasaki na wyspie Kiusiu.",
+    "source": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
   }
 ]

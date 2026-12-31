@@ -130,7 +130,7 @@ assert.deepEqual([0,1,2].map(n=>data.filter(q=>q.id<=660&&q.answer===n).length),
 const puzzles=data.slice(660,710)
 const solutions=require('./logic.cjs')
 const lines=fs.readFileSync('logic.cjs','utf8').split('\n')
-assert.equal(data.length,810)
+assert.equal(data.length,910)
 assert.equal(Object.keys(solutions).length,50)
 for(const [i,q] of puzzles.entries()){
  assert.equal(q.id,661+i)
@@ -141,8 +141,11 @@ for(const [i,q] of puzzles.entries()){
  assert(lines[line-1].trim().startsWith(q.id+':'))
  assert.equal(lines[line-2].trim(),'// '+q.question)
 }
-assert.deepEqual([0,1,2].map(n=>data.filter(q=>q.answer===n).length),[270,270,270])
+assert.deepEqual([0,1,2].map(n=>data.filter(q=>q.answer===n).length),[303,303,304])
 const war=data.slice(710,810)
 assert.deepEqual(war.map(q=>q.id),Array.from({length:100},(_,i)=>711+i))
 assert(war.every(q=>categories.has(q.category)&&q.question.endsWith('?')&&q.explanation.trim()))
+const food=data.slice(810,910)
+assert.deepEqual(food.map(q=>q.id),Array.from({length:100},(_,i)=>811+i))
+assert(food.every(q=>categories.has(q.category)&&q.question.endsWith('?')&&q.explanation.trim()))
 console.log('OK',data.length,'pytań,',new Set(data.map(q=>q.category)).size,'kategorii')

@@ -6709,5 +6709,805 @@
     "answer": 2,
     "explanation": "Hiroszima leży na głównej wyspie Honsiu, natomiast Nagasaki na wyspie Kiusiu.",
     "source": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
+  },
+  {
+    "id": 811,
+    "category": "Kuchnia polska",
+    "question": "Do ilu tortownic wlewa się ciasto podczas tradycyjnego wypieku podlaskiego sękacza nad ogniem?",
+    "answer": 0,
+    "explanation": "Ciasto wylewa się kolejnymi warstwami na obracający się stożkowy wałek nad paleniskiem, skąd biorą się charakterystyczne „sęki”.",
+    "source": "https://www.gov.pl/web/rolnictwo/sekacz-podlaski"
+  },
+  {
+    "id": 812,
+    "category": "Nauka",
+    "question": "Ile jednostek w skali ostrości Scoville’a (SHU) ma klasyczna, słodka papryka warzywna?",
+    "answer": 0,
+    "explanation": "Słodka papryka nie wytwarza kapsaicyny i wyznacza dokładnie punkt zerowy całej skali ostrości.",
+    "source": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/peppers-by-scoville-units/"
+  },
+  {
+    "id": 813,
+    "category": "Kuchnia polska",
+    "question": "Z ilu głównych warzyw korzeniowych przygotowuje się tradycyjną polską wielkanocną ćwikłę?",
+    "answer": 2,
+    "explanation": "Z dwóch — z pieczonych lub gotowanych buraków ćwikłowych oraz ze startego korzenia chrzanu.",
+    "source": "https://www.przepisy.pl/przepis/cwikla"
+  },
+  {
+    "id": 814,
+    "category": "Kuchnia",
+    "question": "Z ilu gatunków agawy wolno zgodnie z meksykańskim prawem produkować oryginalną tequilę?",
+    "answer": 1,
+    "explanation": "Jedyną dopuszczoną agawą jest agawa niebieska (Agave tequilana Weber, odmiana Azul). W kategorii „100% agave” pochodzą z niej wszystkie cukry do fermentacji.",
+    "source": "https://www.crt.org.mx/en/our-tequila/"
+  },
+  {
+    "id": 815,
+    "category": "Kuchnia",
+    "question": "Ile standardowych butelek wina (po 0,75 litra) mieści się w jednej butelce wina lub szampana typu Magnum?",
+    "answer": 2,
+    "explanation": "Magnum ma pojemność dokładnie 1,5 litra, czyli równowartość dwóch klasycznych butelek.",
+    "source": "https://www.champagne-terroir.fr/en/31-magnum"
+  },
+  {
+    "id": 816,
+    "category": "Biologia",
+    "question": "Ile ziaren kawy (nasion) znajduje się zazwyczaj wewnątrz jednego dojrzałego owocu (tzw. wiśni) kawowca?",
+    "answer": 2,
+    "explanation": "Dwa półokrągłe ziarna zwrócone płaskimi stronami do siebie — pojedyncze ziarno (tzw. peaberry) rozwija się tylko w niewielkim ułamku owoców.",
+    "source": "https://caffeinelimited.com/caffeine-academy-what-is-a-coffee-cherry/"
+  },
+  {
+    "id": 817,
+    "category": "Kuchnia",
+    "question": "Ile pełnych lat dojrzewa w rzeczywistości chińskie „jajko stuletnie” (pidan)?",
+    "answer": 0,
+    "explanation": "Mimo dramatycznej nazwy peklowanie jajka w mieszance gliny, popiołu, soli i wapna trwa zaledwie od kilku tygodni do paru miesięcy.",
+    "source": "https://onolicioushawaii.com/century-egg/"
+  },
+  {
+    "id": 818,
+    "category": "Kuchnia",
+    "question": "Ile kromek chleba stanowi podstawę jednej tradycyjnej duńskiej otwartej kanapki smørrebrød?",
+    "answer": 1,
+    "explanation": "Smørrebrød to kanapka otwarta na pojedynczej kromce gęstego chleba żytniego, obficie ułożonej dodatkami i jedzonej nożem i widelcem.",
+    "source": "https://skandibaking.com/smorrebrod-danish-open-faced-sandwiches/"
+  },
+  {
+    "id": 819,
+    "category": "Kuchnia",
+    "question": "Co ile lat rozgrywany jest w Lyonie prestiżowy międzynarodowy konkurs kulinarny Bocuse d’Or, nazywany olimpiadą szefów kuchni?",
+    "answer": 2,
+    "explanation": "Wielki finał odbywa się regularnie co dwa lata (zawsze w latach nieparzystych) od 1987 roku.",
+    "source": "https://www.debuyer.com/en/content/83-bocuse-d-or"
+  },
+  {
+    "id": 820,
+    "category": "Kuchnia",
+    "question": "Ile gramów mąki pszennej potrzebujesz do zagęszczenia klasycznego francuskiego sosu holenderskiego (sauce hollandaise)?",
+    "answer": 0,
+    "explanation": "Sos holenderski zagęszcza się wyłącznie przez emulgowanie żółtek z klarowanym masłem i sokiem z cytryny, bez grama zasmażki.",
+    "source": "https://www.bbcgoodfood.com/recipes/hollandaise-sauce"
+  },
+  {
+    "id": 821,
+    "category": "Biologia",
+    "question": "Do ilu gatunków botanicznych należą łącznie kapusta biała, brokuł, kalafior, brukselka, jarmuż i kalarepa?",
+    "answer": 1,
+    "explanation": "Wszystkie te warzywa to odmiany uprawne wyhodowane na przestrzeni wieków z jednego gatunku dzikiej kapusty warzywnej (Brassica oleracea).",
+    "source": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/cole-crop-confusion/"
+  },
+  {
+    "id": 822,
+    "category": "Kuchnia polska",
+    "question": "Ile składników poza samym cukrem wymienia etykieta cukru wanilinowego Dr. Oetkera w saszetce 16 g?",
+    "answer": 2,
+    "explanation": "Lista zawiera cukier, etylowanilinę i ekstrakt wanilii. Mimo nazwy w tej wersji jest też naturalny ekstrakt.",
+    "source": "https://www.oetker.pl/produkty/p/cukier-wanilinowy-16-g"
+  },
+  {
+    "id": 823,
+    "category": "Kuchnia",
+    "question": "Ile głównych składników (oprócz szczypty soli) oznacza dosłownie katalońska nazwa sosu „allioli” (aioli)?",
+    "answer": 2,
+    "explanation": "„All” to czosnek, a „oli” to oliwa — w najczystszej, purystycznej wersji uciera się je w moździerzu na gęstą emulsję bez jajek.",
+    "source": "https://en.wikipedia.org/wiki/Aioli"
+  },
+  {
+    "id": 824,
+    "category": "Kuchnia",
+    "question": "Ile z tych dwóch dodatków — kapary i oliwki — to w swojej typowej postaci pąki kwiatowe?",
+    "answer": 1,
+    "explanation": "Kapary to nierozwinięte pąki kwiatowe kapara ciernistego, podczas gdy oliwki są owocami (pestkowcami).",
+    "source": "https://www.acfchefs.org/Downloads/IOTM/202207.pdf#page=1"
+  },
+  {
+    "id": 825,
+    "category": "Historia",
+    "question": "O ile więcej dni ma rok przestępny, niż wynosi liczba obiadów w tytule słynnej książki Lucyny Ćwierczakiewiczowej?",
+    "answer": 1,
+    "explanation": "Rok przestępny ma 366 dni, więc jeden dzień wypada poza tytułową liczbę 365.",
+    "source": "https://polona2.pl/item/365-obiadow%2CODQ5MTIwMzI/"
+  },
+  {
+    "id": 826,
+    "category": "Biologia",
+    "question": "Z ilu owoców muszkatołowca można uzyskać jednocześnie jedną gałkę muszkatołową i otaczający ją macis?",
+    "answer": 1,
+    "explanation": "Z jednego owocu uzyskuje się nasiono oraz jego osnówkę, zwaną kwiatem muszkatołowym.",
+    "source": "https://spices.res.in/products/spices/nutmeg-mace.html"
+  },
+  {
+    "id": 827,
+    "category": "Kuchnia",
+    "question": "Ile procent białych winogron (np. Chardonnay) wchodzi w skład szampana oznaczonego na etykiecie jako „Blanc de Noirs”?",
+    "answer": 0,
+    "explanation": "„Białe z czarnych” to białe wino musujące tłoczone wyłącznie z ciemnych winogron (Pinot Noir i Meunier) bez kontaktu soku ze skórkami.",
+    "source": "https://www.champagne.fr/en/champagne-tasting/choosing-your-champagne/blanc-de-noirs"
+  },
+  {
+    "id": 828,
+    "category": "Kuchnia",
+    "question": "Ilu głównych gazów używa się do wysycenia piwa Guinness Draught?",
+    "answer": 2,
+    "explanation": "Azot i dwutlenek węgla wspólnie odpowiadają za charakterystyczną pianę.",
+    "source": "https://www.wits.ac.za/media/wits-university/conferences/misgsa/documents/2018/The%20initiation%20of%20Guinness.pdf#page=2"
+  },
+  {
+    "id": 829,
+    "category": "Kuchnia",
+    "question": "Ile gramów orzechów włoskich przewiduje przepis mistrzostw świata w ucieraniu pesto w Genui?",
+    "answer": 0,
+    "explanation": "W konkursowej recepturze używa się orzeszków piniowych.",
+    "source": "https://www.pestochampionship.it/en/mortar-made-pesto-sauce-recipe/"
+  },
+  {
+    "id": 830,
+    "category": "Kuchnia",
+    "question": "Ile całych polędwic wołowych pozyskuje się podczas rozbioru jednej dorosłej sztuki bydła?",
+    "answer": 2,
+    "explanation": "Po jednej z lewej i prawej strony kręgosłupa — stanowią zaledwie ułamek masy całej tuszy, skąd wynika ich wysoka cena.",
+    "source": "https://s3-ap-southeast-1.amazonaws.com/themeatspecialist/RQM/ButcherInsiderTips1.pdf#page=13"
+  },
+  {
+    "id": 831,
+    "category": "Geografia",
+    "question": "Na terytorium ilu współczesnych państw leży historyczny region winiarski Tokaj?",
+    "answer": 2,
+    "explanation": "Większa część znajduje się na Węgrzech, a mniejsza — po traktacie z Trianon — na Słowacji.",
+    "source": "https://www.tokajwine.sk/en/tokay-region.html"
+  },
+  {
+    "id": 832,
+    "category": "Kuchnia",
+    "question": "Ile gatunków kawowca dominuje w światowym handlu kawą, odpowiadając łącznie za ponad 95% globalnej produkcji?",
+    "answer": 2,
+    "explanation": "Arabika (Coffea arabica) oraz Robusta (Coffea canephora) — pozostałe gatunki, jak Liberica, stanowią zaledwie ułamek rynku.",
+    "source": "https://varieties.worldcoffeeresearch.org/about-the-catalog/whats-included"
+  },
+  {
+    "id": 833,
+    "category": "Kuchnia",
+    "question": "Ile gramów drożdży lub zakwasu dodaje się do tradycyjnej żydowskiej macy wypiekanej na święto Pesach?",
+    "answer": 0,
+    "explanation": "Tradycyjna maca powstaje z mąki i wody. Ciasto przygotowuje się i wypieka szybko, bez dodatku drożdży czy zakwasu.",
+    "source": "https://www.chabad.org/holidays/passover/pesach_cdo/aid/661092/jewish/What-Is-Matzo-Matzah.htm"
+  },
+  {
+    "id": 834,
+    "category": "Kuchnia",
+    "question": "Ile odrębnych fermentacji alkoholowych przechodzi wino musujące produkowane metodą tradycyjną, tak jak szampan czy hiszpańska cava?",
+    "answer": 2,
+    "explanation": "Pierwsza fermentacja daje spokojne wino bazowe, a druga — w zakorkowanej butelce — wytwarza naturalne bąbelki.",
+    "source": "https://www.champagne.fr/en/about-champagne/how-champagne-is-made/bottling-and-second-fermentation"
+  },
+  {
+    "id": 835,
+    "category": "Kuchnia",
+    "question": "Ile gatunków owoców cytrusowych wchodzi w skład klasycznego kubańskiego koktajlu Mojito według oficjalnej receptury IBA?",
+    "answer": 1,
+    "explanation": "Wyłącznie limonka — połączona z białym rumem, cukrem, świeżą miętą i wodą gazowaną.",
+    "source": "https://iba-world.com/iba-cocktail/mojito/"
+  },
+  {
+    "id": 836,
+    "category": "Kuchnia",
+    "question": "Ile kolejnych partii bourbona można starzyć od początku w tej samej beczce zgodnie z amerykańskim standardem produkcji?",
+    "answer": 1,
+    "explanation": "Prawo USA wymaga zawsze nowych beczek — po jednokrotnym użyciu trafiają one masowo do destylarni w Szkocji, Irlandii czy na Karaibach.",
+    "source": "https://www.law.cornell.edu/cfr/text/27/5.143"
+  },
+  {
+    "id": 837,
+    "category": "Kuchnia",
+    "question": "Które z kolei gotowanie sugeruje włoska nazwa „ricotta”, jeśli pierwsze odbyło się przy produkcji sera?",
+    "answer": 2,
+    "explanation": "Włoskie „ricotta” znaczy „ponownie gotowana” — serwatkę pozostałą po wyrobie pierwszego sera podgrzewa się po raz drugi.",
+    "source": "https://app.ckbk.com/reference/food77337c18s001e085/ricotta"
+  },
+  {
+    "id": 838,
+    "category": "Kuchnia polska",
+    "question": "Z ilu gatunków owoców powstaje tradycyjny małopolski produkt regionalny (ChOG) znany jako „suska sechlońska”?",
+    "answer": 1,
+    "explanation": "To wyłącznie śliwki (odmian węgierkowatych), podsuszane i podwędzane gorącym dymem z drewna liściastego w okolicach Sechnej.",
+    "source": "https://www.gov.pl/web/rolnictwo/suska-sechlonska"
+  },
+  {
+    "id": 839,
+    "category": "Biologia",
+    "question": "Z ilu gatunków rośliny produkuje się jednocześnie prawdziwy pieprz czarny, zielony i biały?",
+    "answer": 1,
+    "explanation": "Wszystkie trzy pochodzą z tego samego pnącza Piper nigrum — różnią się wyłącznie stopniem dojrzałości owoców i sposobem obróbki (biały to ziarna obrane ze skórki).",
+    "source": "https://gardeningsg.nparks.gov.sg/gardening-resource-library/common-pepper/"
+  },
+  {
+    "id": 840,
+    "category": "Kuchnia polska",
+    "question": "Ile procent alkoholu w czystej „Polskiej Wódce” może pochodzić z kukurydzy?",
+    "answer": 0,
+    "explanation": "Ustawa zastrzega to oznaczenie wyłącznie dla wódek z żyta, pszenicy, jęczmienia, owsa, pszenżyta lub ziemniaków — zero kukurydzy czy melasy.",
+    "source": "https://eli.gov.pl/api/acts/DU/2020/1419/text.pdf#page=10"
+  },
+  {
+    "id": 841,
+    "category": "Kuchnia",
+    "question": "Z ilu konkretnych destylarni pochodzi cała szkocka whisky oznaczona na etykiecie jako „Single Malt”?",
+    "answer": 1,
+    "explanation": "„Single” nie oznacza jednej beczki ani rocznika, lecz wyłącznie to, że cały trunek powstał ze słodowanego jęczmienia w jednej destylarni.",
+    "source": "https://www.scotch-whisky.org.uk/discover-scotch/enjoying-scotch/scotch-whisky-categories/single-malt-scotch-whisky"
+  },
+  {
+    "id": 842,
+    "category": "Kuchnia",
+    "question": "Ile ziarenek ryżu wchodzi w skład samego tradycyjnego japońskiego sashimi (w odróżnieniu od nigiri sushi)?",
+    "answer": 0,
+    "explanation": "Sashimi to wyłącznie cienko pokrojone kawałki surowej ryby lub owoców morza podawane bez ryżu.",
+    "source": "https://www.sushi-pedia.com/en/encyclopedia/sashimi"
+  },
+  {
+    "id": 843,
+    "category": "Kuchnia",
+    "question": "Ile jajek przewiduje przepis BBC Food na waniliową panna cottę z żelatyną?",
+    "answer": 0,
+    "explanation": "Deser tężeje dzięki żelatynie. W tej recepturze nie ma jajek.",
+    "source": "https://www.bbc.co.uk/food/recipes/vanillapannacotta_87907"
+  },
+  {
+    "id": 844,
+    "category": "Kuchnia",
+    "question": "Ile ząbków czosnku przewiduje oficjalna specyfikacja neapolitańskiej pizzy Margherita według stowarzyszenia AVPN?",
+    "answer": 0,
+    "explanation": "Czosnek i oregano trafiają do pizzy Marinara — w klasycznej Marghericie są wyłącznie pomidory, mozzarella, bazylia i oliwa.",
+    "source": "https://www.pizzanapoletana.org/public/pdf/Disciplinare_AVPN_2022_en.pdf#page=3"
+  },
+  {
+    "id": 845,
+    "category": "Historia",
+    "question": "Od nazwisk ilu różnych wspólników pochodzi nazwa słynnych czekoladowych drażetek M&M’s?",
+    "answer": 2,
+    "explanation": "Litery M oznaczają Forresta Marsa i Bruce’a Murriego, syna prezesa firmy Hershey — to on zapewnił dostęp do reglamentowanej w czasie wojny czekolady.",
+    "source": "https://www.mars.com/pl-pl/news-and-stories/articles/mmsr-swietuja-80-urodziny"
+  },
+  {
+    "id": 846,
+    "category": "Kuchnia",
+    "question": "Ile gramów cukru wolno dodać po usunięciu osadu (w ramach tzw. dosage) do szampana oznaczonego jako Brut Nature?",
+    "answer": 0,
+    "explanation": "To najbardziej wytrawny styl szampana (zwany też Pas Dosé) — nie dosładza się go wcale, więc w butelce pozostaje wyłącznie śladowy cukier naturalny.",
+    "source": "https://www.champagne.fr/en/about-champagne/how-champagne-is-made/dosage"
+  },
+  {
+    "id": 847,
+    "category": "Biologia",
+    "question": "Ile spośród trzech popularnych przypraw — wanilii, cynamonu i goździków — jest owocem storczyka?",
+    "answer": 1,
+    "explanation": "Wyłącznie wanilia. Cynamon pozyskuje się z kory drzewa, a goździki to suszone pąki kwiatowe.",
+    "source": "https://www.kew.org/plants/vanilla"
+  },
+  {
+    "id": 848,
+    "category": "Nauka",
+    "question": "Z ilu cząsteczek cukrów prostych zbudowana jest jedna cząsteczka zwykłego białego cukru stołowego, czyli sacharozy?",
+    "answer": 2,
+    "explanation": "Sacharoza to dwucukier łączący jedną cząsteczkę glukozy z jedną cząsteczką fruktozy.",
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/68013395"
+  },
+  {
+    "id": 849,
+    "category": "Kuchnia",
+    "question": "Z ilu gatunków zbóż powstaje kuskus według normy Codex Alimentarius CXS 202-1995?",
+    "answer": 1,
+    "explanation": "Norma opisuje kuskus z semoliny z pszenicy durum. Regionalne przepisy mogą wykorzystywać także inne zboża.",
+    "source": "https://www.fao.org/input/download/standards/65/CXS_202e.pdf#page=1"
+  },
+  {
+    "id": 850,
+    "category": "Kuchnia",
+    "question": "Ile pełnych lat musi dojrzewać w dębowej beczce najmłodszy destylat w oryginalnym francuskim koniaku oznaczonym symbolem VS (Very Special)?",
+    "answer": 2,
+    "explanation": "Dla klasy VS minimum to 2 lata, dla VSOP — 4 lata, a dla XO — co najmniej 10 lat.",
+    "source": "https://china.cognac.fr/en/discoveries.php?no=194"
+  },
+  {
+    "id": 851,
+    "category": "Kuchnia",
+    "question": "Ile rodzajów owoców spośród jabłek, gruszek i śliwek dopuszcza się do produkcji calvadosu?",
+    "answer": 2,
+    "explanation": "Choć kojarzy się głównie z jabłkami, normandzkie apelacje Calvados — szczególnie Domfrontais — szeroko wykorzystują również gruszki.",
+    "source": "https://drinkcalvados.com/en/discover/the-history-of-calvados/"
+  },
+  {
+    "id": 852,
+    "category": "Kuchnia",
+    "question": "Ile gwiazdek w oficjalnej definicji Przewodnika Michelin oznacza kuchnię tak wybitną, że „warto dla niej zboczyć z trasy”?",
+    "answer": 2,
+    "explanation": "Jedna gwiazdka to wysoka jakość warta postoju, dwie oznaczają kuchnię wartą zboczenia z drogi, a trzy — wartą osobnej podróży.",
+    "source": "https://guide.michelin.com/gb/en/article/features/the-michelin-guide-101"
+  },
+  {
+    "id": 853,
+    "category": "Kuchnia polska",
+    "question": "Ile jasnych obwódek (pasków niezanurzonego ciasta) powinno biec dookoła idealnie usmażonego tradycyjnego polskiego pączka?",
+    "answer": 1,
+    "explanation": "Pojedyncza jasna obrączka pośrodku świadczy o tym, że dobrze wyrośnięte ciasto lekko unosiło się na tłuszczu podczas smażenia obu stron.",
+    "source": "https://pysznosci.pl/biala-obraczka-wokol-paczka-cukiernik-zdradzil-co-ona-oznacza%2C6985348704959008a"
+  },
+  {
+    "id": 854,
+    "category": "Kuchnia",
+    "question": "Ile głównych części wołowiny rozdziela kość w klasycznym steku T-bone?",
+    "answer": 2,
+    "explanation": "Po jednej stronie kości znajduje się delikatna polędwica, a po drugiej aromatyczny rostbef.",
+    "source": "https://www.omahasteaks.com/blog/what-is-a-t-bone/"
+  },
+  {
+    "id": 855,
+    "category": "Kuchnia",
+    "question": "Z ilu podstawowych składników (nie licząc soli) przygotowuje się klasyczną francuską zasmażkę, czyli roux?",
+    "answer": 2,
+    "explanation": "Wyłącznie z tłuszczu (najczęściej masła) oraz mąki pszennej, zazwyczaj w równej proporcji wagowej.",
+    "source": "https://guide.michelin.com/en/article/dining-in/what-is-roux"
+  },
+  {
+    "id": 856,
+    "category": "Kuchnia",
+    "question": "Ile części mleka przypada na jedną część espresso w przepisie firmy Cuisinart na cortado?",
+    "answer": 1,
+    "explanation": "W tym przepisie mleko i espresso łączy się w równych proporcjach.",
+    "source": "https://www.cuisinart.com/recipes/beverages/Cortado.html"
+  },
+  {
+    "id": 857,
+    "category": "Kuchnia",
+    "question": "Ile restauracji na całym świecie posiada cztery gwiazdki w oficjalnym Przewodniku Michelin?",
+    "answer": 0,
+    "explanation": "Skala Przewodnika Michelin od 1931 roku kończy się na trzech gwiazdkach — czwarta nie istnieje.",
+    "source": "https://guide.michelin.com/pl/en/article/features/what-is-a-michelin-star"
+  },
+  {
+    "id": 858,
+    "category": "Kuchnia",
+    "question": "Ile minut gotuje się na ogniu lub smaży na patelni surową rybę w tradycyjnym peruwiańskim ceviche?",
+    "answer": 0,
+    "explanation": "Białko ryby ścina się na zimno wyłącznie pod wpływem kwasu z soku limonki.",
+    "source": "https://uwyoextension.org/uwnutrition/wp-content/uploads/2025/06/6-26-25-Ceviche-podcast-transcript.pdf#page=1"
+  },
+  {
+    "id": 859,
+    "category": "Kuchnia",
+    "question": "Z ilu rodzajów cytrusów pochodzi olejek nadający klasycznej herbacie Earl Grey jej charakterystyczny aromat?",
+    "answer": 1,
+    "explanation": "Wyłącznie olejek z pomarańczy bergamoty, uprawianej głównie na południu Włoch w Kalabrii.",
+    "source": "https://inpursuitoftea.com/products/earl-grey?variant=51327056871647"
+  },
+  {
+    "id": 860,
+    "category": "Kuchnia",
+    "question": "Ile minut piecze się w piekarniku złożone, klasyczne włoskie tiramisu?",
+    "answer": 0,
+    "explanation": "Tiramisu to deser całkowicie bez pieczenia — biszkopty savoiardi nasączone kawą przekłada się na zimno kremem z mascarpone i schładza.",
+    "source": "https://www.youtube.com/watch?v=LIEWnl9HO8k"
+  },
+  {
+    "id": 861,
+    "category": "Kuchnia",
+    "question": "Ile razy smaży się ziemniaki w gorącym tłuszczu podczas przygotowywania autentycznych frytek belgijskich?",
+    "answer": 2,
+    "explanation": "Pierwsze smażenie w niższej temperaturze gotuje wnętrze frytki, a drugie w wyższej tworzy chrupiącą, złotą skórkę.",
+    "source": "https://www.turismobelgica.com/en/food-in-belgium/belgian-fries"
+  },
+  {
+    "id": 862,
+    "category": "Kuchnia polska",
+    "question": "Ile polskich restauracji posiadało dwie gwiazdki Michelin w 2023 roku, kiedy Polska po raz pierwszy w historii zdobyła takie wyróżnienie?",
+    "answer": 1,
+    "explanation": "Pierwszym dwugwiazdkowym lokalem w Polsce została w czerwcu 2023 roku krakowska Bottiglieria 1881.",
+    "source": "https://guide.michelin.com/pl/en/article/michelin-guide-ceremony/the-full-list-of-michelin-star-restaurants-in-poland"
+  },
+  {
+    "id": 863,
+    "category": "Codzienność",
+    "question": "Która cyfra na początku kodu wybitego na skorupce jajka w Unii Europejskiej oznacza chów ściółkowy (bez wybiegu na zewnątrz, ale bez klatek)?",
+    "answer": 2,
+    "explanation": "Unijny kod zaczyna się od 0 dla chowu ekologicznego, 1 dla wolnego wybiegu, 2 dla ściółkowego i 3 dla klatkowego.",
+    "source": "https://www.gov.pl/web/ijhars/Wielkanocny-koszyk-jakosci-IJHARS-jaja--co-warto-wiedziec-przed-ich-zakupem"
+  },
+  {
+    "id": 864,
+    "category": "Kuchnia",
+    "question": "Ile gałek lodów przewiduje przepis Eataly na pojedynczą porcję affogato?",
+    "answer": 1,
+    "explanation": "Jedną gałkę lodów zalewa się gorącym espresso. Affogato znaczy „utopiony”.",
+    "source": "https://www.eataly.com/recipes/recipe-affogato.html"
+  },
+  {
+    "id": 865,
+    "category": "Kuchnia polska",
+    "question": "Z ilu rodzajów zbóż powstaje słód do klasycznego Piwa z Grodziska?",
+    "answer": 1,
+    "explanation": "Browar w Grodzisku używa słodu pszenicznego wędzonego dymem dębowym.",
+    "source": "https://browargrodzisk.com/piwa/piwo-grodziskie/"
+  },
+  {
+    "id": 866,
+    "category": "Biologia",
+    "question": "Ile z tych dwóch popularnych produktów spożywczych — banan i pomidor — jest z punktu widzenia botaniki prawdziwą jagodą?",
+    "answer": 2,
+    "explanation": "Oba. Z botanicznego punktu widzenia jagodami są m.in. banany, pomidory, winogrona i bakłażany — w przeciwieństwie do truskawek czy malin.",
+    "source": "https://artikel.lmspedia.com/en/Fruit"
+  },
+  {
+    "id": 867,
+    "category": "Kuchnia",
+    "question": "Ile razy destyluje się w alembiku tradycyjne japońskie sake (nihonshu)?",
+    "answer": 0,
+    "explanation": "Mimo potocznego określenia „ryżowa wódka”, sake nie jest destylatem — to napój fermentowany z ryżu, technologicznie bliższy piwu niż wódce.",
+    "source": "https://japansake.or.jp/sake/en/basic/how-is-sake-made/"
+  },
+  {
+    "id": 868,
+    "category": "Kuchnia",
+    "question": "Ile odrębnych etapów obróbki cieplnej przechodzi tradycyjny bajgiel, zanim będzie gotowy do jedzenia?",
+    "answer": 2,
+    "explanation": "Najpierw krótkie obgotowanie w wodzie, a dopiero potem wypiek w piecu — to właśnie gotowanie nadaje mu lśniącą, sprężystą skórkę.",
+    "source": "https://www.youtube.com/watch?v=EnDS9xcokcI"
+  },
+  {
+    "id": 869,
+    "category": "Kuchnia",
+    "question": "Ile razy tradycyjnie destyluje się w kolumnie ciągłej większość francuskiego armaniaku — w przeciwieństwie do podwójnie destylowanego koniaku?",
+    "answer": 1,
+    "explanation": "Pojedyncza destylacja ciągła sprawia, że armaniak zachowuje cięższy, bogatszy i bardziej rustykalny profil aromatyczny niż koniak.",
+    "source": "https://www.armagnac-le-marque.com/en/savoir-faire/"
+  },
+  {
+    "id": 870,
+    "category": "Kuchnia polska",
+    "question": "Ile godzin wędzi się w dymie tradycyjną surową polską białą kiełbasę przed sprzedażą?",
+    "answer": 0,
+    "explanation": "Swoją jasną barwę zawdzięcza właśnie temu, że jest kiełbasą niewędzoną i niepeklowaną solą peklującą.",
+    "source": "https://www.gov.pl/web/rolnictwo/kielbasa-biala-surowa"
+  },
+  {
+    "id": 871,
+    "category": "Kuchnia",
+    "question": "Przy produkcji ilu z tych napojów — piwa, kawy i herbaty — powstają drożdże używane do wyrobu pasty Marmite?",
+    "answer": 1,
+    "explanation": "Gęsta, słona pasta o intensywnym smaku umami powstaje z ekstraktu drożdży piwowarskich pozostałych po warzeniu piwa.",
+    "source": "https://www.marmite.co.uk/faq.html"
+  },
+  {
+    "id": 872,
+    "category": "Kuchnia",
+    "question": "Ile mililitrów śmietany przewiduje przepis „Bon Appétit” na spaghetti carbonara?",
+    "answer": 0,
+    "explanation": "Kremowy sos powstaje dzięki połączeniu jajek, sera, tłuszczu i wody po gotowaniu makaronu.",
+    "source": "https://www.bonappetit.com/recipe/simple-spaghetti-carbonara"
+  },
+  {
+    "id": 873,
+    "category": "Kuchnia",
+    "question": "Ile maksymalnie „Zielonych Gwiazdek” (za zrównoważoną gastronomię) może otrzymać jedna restauracja w Przewodniku Michelin?",
+    "answer": 1,
+    "explanation": "W przeciwieństwie do zwykłych gwiazdek przyznawanych w skali od 1 do 3, Zielona Gwiazdka jest pojedynczym, binarnym wyróżnieniem.",
+    "source": "https://guide.michelin.com/qa/en/article/features/what-is-a-michelin-green-star-dubai"
+  },
+  {
+    "id": 874,
+    "category": "Biologia",
+    "question": "Ile owocostanów rozwija się zwykle na pojedynczym pędzie głównym ananasa?",
+    "answer": 1,
+    "explanation": "Z licznych kwiatów na szczycie pędu powstaje jeden złożony owocostan.",
+    "source": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/pineapple/?trk=public_post_comment-text"
+  },
+  {
+    "id": 875,
+    "category": "Kuchnia",
+    "question": "Ile ryb trzeba co najmniej użyć, żeby przygotować sushi?",
+    "answer": 0,
+    "explanation": "Słowo „sushi” odnosi się do zakwaszonego ryżu, a nie surowej ryby — pełnoprawnym sushi są np. rolki z ogórkiem albo omletem tamago.",
+    "source": "https://www.japansociety.org.uk/rsn/lessons/culturenotes/RSN-CultureNotes-Sushi.pdf#page=1"
+  },
+  {
+    "id": 876,
+    "category": "Geografia",
+    "question": "Na terytorium ilu państw leży kopalnia Khewra, znana z wydobycia różowej soli himalajskiej?",
+    "answer": 1,
+    "explanation": "Słynna różowa sól pochodzi z pakistańskich kopalni — głównie z Khewry w Pendżabie — oddalonych o setki kilometrów od najwyższych szczytów Himalajów.",
+    "source": "https://www.khewra.com.pk/"
+  },
+  {
+    "id": 877,
+    "category": "Zwierzęta",
+    "question": "Ile z trzech narządów pszczoły — wole, jelito środkowe i serce — należy do układu pokarmowego?",
+    "answer": 2,
+    "explanation": "Wole magazynuje nektar, a jelito środkowe służy trawieniu. Serce należy do układu krążenia.",
+    "source": "https://www.alamancebeekeepers.org/wp-content/uploads/2021/01/Anatomy_of_Bees_Rev1.pdf#page=15"
+  },
+  {
+    "id": 878,
+    "category": "Kuchnia",
+    "question": "Ile głównych składników (nie licząc samej wody) parzy się, żeby uzyskać klasyczny japoński bulion bazowy awase dashi?",
+    "answer": 2,
+    "explanation": "Suszone wodorosty kombu oraz suszone, wędzone płatki tuńczyka bonito (katsuobushi).",
+    "source": "https://www.takarasake.com/recipe/awase-dashi-japanese-stock/"
+  },
+  {
+    "id": 879,
+    "category": "Kuchnia",
+    "question": "Ile procent mleka krowiego dopuszcza unijna specyfikacja (ChNP) w oryginalnej greckiej fecie?",
+    "answer": 0,
+    "explanation": "Prawdziwa feta powstaje wyłącznie z mleka owczego (minimum 70%) oraz maksymalnie 30% mleka koziego.",
+    "source": "https://agriculture.ec.europa.eu/farming/geographical-indications-and-quality-schemes/geographical-indications-food-and-drink/feta-pdo_en"
+  },
+  {
+    "id": 880,
+    "category": "Biologia",
+    "question": "Ile głównych grup mikroorganizmów tworzy symbiotyczną florę żywego zakwasu chlebowego?",
+    "answer": 2,
+    "explanation": "Dzikie drożdże spulchniają ciasto dwutlenkiem węgla, a bakterie kwasu mlekowego nadają kwaśny aromat i naturalnie przedłużają świeżość pieczywa.",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0168160515301288"
+  },
+  {
+    "id": 881,
+    "category": "Kuchnia",
+    "question": "Ile procent ziaren prawdziwego pieprzu (Piper nigrum) zawiera czysta przyprawa znana jako pieprz kajeński (cayenne)?",
+    "answer": 0,
+    "explanation": "Pieprz kajeński to w 100% zmielona ostra papryka chili z rodziny psiankowatych — z pieprzem łączy go wyłącznie nazwa.",
+    "source": "https://www.mccormickasia.com/products/cayenne-pepper"
+  },
+  {
+    "id": 882,
+    "category": "Historia",
+    "question": "Ile egzemplarzy XVI-wiecznego „Kuchmistrzostwa”, starszego niż „Compendium ferculorum”, zachowało się w całości?",
+    "answer": 0,
+    "explanation": "Z „Kuchmistrzostwa” znamy jedynie fragmenty. Dzieło Stanisława Czernieckiego z 1682 roku zachowało się w całości.",
+    "source": "https://cyfrowemazowsze.pl/dlibra/publication/71007/edition/65559"
+  },
+  {
+    "id": 883,
+    "category": "Nauka",
+    "question": "Ile głównych klas związków chemicznych musi ze sobą zareagować, żeby zaszła reakcja Maillarda odpowiedzialna za brązowienie skórki chleba i steka?",
+    "answer": 2,
+    "explanation": "W reakcji Maillarda uczestniczą cukry redukujące i związki z wolnymi grupami aminowymi, np. aminokwasy.",
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/68015416"
+  },
+  {
+    "id": 884,
+    "category": "Kuchnia",
+    "question": "Ile standardowych porcji (shotów) espresso wchodzi w skład włoskiej kawy zamawianej jako „doppio”?",
+    "answer": 2,
+    "explanation": "Włoskie słowo „doppio” oznacza dosłownie podwójne espresso, parzone z podwójnej dozy kawy.",
+    "source": "https://www.nespresso.com/pl/en/blog-o-kawie/kawa-doppio-czyli-podwojne-espresso"
+  },
+  {
+    "id": 885,
+    "category": "Nauka",
+    "question": "Ile kilokalorii (kcal) dostarcza organizmowi człowieka 100 gramów czystej soli kuchennej (chlorku sodu)?",
+    "answer": 0,
+    "explanation": "Sól to związek nieorganiczny bez tłuszczów, białek i węglowodanów, więc jej wartość energetyczna wynosi dokładnie zero.",
+    "source": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/SR28/reports/sr28fg02.pdf#page=22"
+  },
+  {
+    "id": 886,
+    "category": "Kuchnia",
+    "question": "Ile państw Pacyfiku od dekad spiera się ze sobą o tytuł ojczyzny słynnego tortu bezowego Pavlova?",
+    "answer": 2,
+    "explanation": "Australia i Nowa Zelandia — oba kraje przekonują, że deser wymyślono właśnie u nich podczas tournée rosyjskiej baleriny Anny Pawłowej.",
+    "source": "https://portrait.gov.au/aboutface/2014/12/the-pavlova"
+  },
+  {
+    "id": 887,
+    "category": "Kuchnia",
+    "question": "Ile gramów glutenu naturalnie zawiera czysta, niezanieczyszczona innymi zbożami kasza gryczana?",
+    "answer": 0,
+    "explanation": "Gryka nie jest zbożem z rodziny traw, lecz pseudozbożem z rodziny rdestowatych — dlatego jest naturalnie bezglutenowa.",
+    "source": "https://www.beyondceliac.org/gluten-free-diet/is-it-gluten-free/buckwheat/"
+  },
+  {
+    "id": 888,
+    "category": "Historia",
+    "question": "Ile razy w swoim życiu rzymski dyktator Juliusz Cezar jadł słynną sałatkę Cezar (Caesar salad)?",
+    "answer": 0,
+    "explanation": "Sałatka nie pochodzi ze starożytnego Rzymu — wymyślił ją dopiero w 1924 roku włoski imigrant Caesar Cardini w meksykańskiej Tijuanie.",
+    "source": "https://www.kpbs.org/news/2024/07/03/hail-caesar-salad-born-100-years-ago-in-tijuana"
+  },
+  {
+    "id": 889,
+    "category": "Kuchnia",
+    "question": "Z ilu głównych składników składa się oryginalny wenecki koktajl Bellini, wymyślony w 1948 roku w Harry’s Bar?",
+    "answer": 2,
+    "explanation": "Wyłącznie z włoskiego wina musującego prosecco oraz purée ze świeżych białych brzoskwiń.",
+    "source": "https://www.prosecco.wine/en/recipe/bellini/"
+  },
+  {
+    "id": 890,
+    "category": "Kuchnia polska",
+    "question": "Ile polskich restauracji posiadało gwiazdkę Michelin w 2013 roku, kiedy Polska po raz pierwszy w historii zdobyła to wyróżnienie?",
+    "answer": 1,
+    "explanation": "Historyczną, pierwszą polską gwiazdkę Michelin zdobyło w marcu 2013 roku warszawskie Atelier Amaro.",
+    "source": "https://tvn24.pl/tvnwarszawa/najnowsze/warszawska-restauracja-zdobyla-gwiazdke-michelin-ls408363"
+  },
+  {
+    "id": 891,
+    "category": "Kuchnia polska",
+    "question": "Ile mililitrów octu spirytusowego dodaje się do zalewy na tradycyjne polskie ogórki kiszone?",
+    "answer": 0,
+    "explanation": "Ogórki kiszone zakwaszają się wyłącznie dzięki naturalnej fermentacji mlekowej w solance — ocet trafia dopiero do ogórków konserwowych.",
+    "source": "https://aniagotuje.pl/przepis/ogorki-kiszone"
+  },
+  {
+    "id": 892,
+    "category": "Kuchnia polska",
+    "question": "Ile ciemnych blatów kakaowego biszkoptu przekłada się bitą śmietaną i konfiturą w klasycznym warszawskim ciastku W-Z (wuzetce)?",
+    "answer": 2,
+    "explanation": "Dwa płaty kakaowego biszkoptu, bita śmietana z dżemem w środku oraz czekoladowa polewa z kleksem śmietany na wierzchu.",
+    "source": "https://www.dogrzanekalorie.pl/wuzetka/"
+  },
+  {
+    "id": 893,
+    "category": "Kuchnia",
+    "question": "Ile plastrów mlecznego sera może zawierać tradycyjny koszerny burger wołowy według zasad kaszrutu?",
+    "answer": 0,
+    "explanation": "Zasady koszerności bezwzględnie zakazują łączenia mięsa ssaków z nabiałem w jednym posiłku.",
+    "source": "https://www.chabad.org/library/article_cdo/aid/82658/jewish/Separating-Meat-Dairy-and-Pareve.htm"
+  },
+  {
+    "id": 894,
+    "category": "Kuchnia",
+    "question": "Ile z tych organizmów — Aspergillus oryzae, drożdże piekarskie i bakterie mlekowe — to pleśnie używane do produkcji żółtego kōji?",
+    "answer": 1,
+    "explanation": "Aspergillus oryzae to pleśń wykorzystywana m.in. przy produkcji sake. Drożdże i bakterie nie są pleśniami.",
+    "source": "https://www.nrib.go.jp/English/sake/pdf/SakeNo02_en.pdf#page=4"
+  },
+  {
+    "id": 895,
+    "category": "Kuchnia",
+    "question": "Ile jajek dodaje się do klasycznego francuskiego sosu beszamelowego?",
+    "answer": 0,
+    "explanation": "Podstawą beszamelu są mleko oraz zasmażka z masła i mąki.",
+    "source": "https://www.bbcgoodfood.com/recipes/white-sauce"
+  },
+  {
+    "id": 896,
+    "category": "Kuchnia",
+    "question": "Ile gramów mąki pszennej zawiera klasyczna receptura francuskich makaroników (macarons)?",
+    "answer": 0,
+    "explanation": "Skorupki makaroników piecze się z mąki migdałowej, cukru i białek jaj, dzięki czemu są naturalnie bezglutenowe.",
+    "source": "https://www.kingarthurbaking.com/recipes/french-macarons-recipe"
+  },
+  {
+    "id": 897,
+    "category": "Historia",
+    "question": "Ile batoników według popularnej opowieści o wynalezieniu mikrofalówki roztopiło się w kieszeni Percy’ego Spencera?",
+    "answer": 1,
+    "explanation": "Według tej relacji Spencer zauważył przy pracującym magnetronie, że w kieszeni roztopił mu się jeden batonik.",
+    "source": "https://spark.iop.org/melting-bar-exploding-egg"
+  },
+  {
+    "id": 898,
+    "category": "Kuchnia polska",
+    "question": "Ile warstw kruchego spodu z ciasta ma pod sobą klasyczny sernik wiedeński?",
+    "answer": 0,
+    "explanation": "Cechą rozpoznawczą sernika wiedeńskiego jest całkowity brak spodu — w formie piecze się samą masę serową.",
+    "source": "https://mojdietetyk.pl/przepisy/sernik-wiedenski-bez-spodu/"
+  },
+  {
+    "id": 899,
+    "category": "Kuchnia",
+    "question": "Ile głównych składników (nie licząc wody z gotowania makaronu) kryje się w samej nazwie i sosie rzymskiego dania „cacio e pepe”?",
+    "answer": 2,
+    "explanation": "Słowo „cacio” oznacza tarty owczy ser Pecorino Romano, a „pepe” to świeżo mielony czarny pieprz.",
+    "source": "https://www.mccormick.com/blogs/chefs-recipes/cacio-e-pepe"
+  },
+  {
+    "id": 900,
+    "category": "Kuchnia",
+    "question": "Po ilu stronach ostrza jest tradycyjnie zeszlifowany japoński nóż do krojenia sashimi zwany yanagiba?",
+    "answer": 1,
+    "explanation": "W przeciwieństwie do dwustronnych noży europejskich, klasyczna yanagiba ma szlif jednostronny, pozwalający ciąć rybę jednym gładkim ruchem.",
+    "source": "https://www.tasfish.com/images/reports-2014/2014-12/sashimi-knife.pdf#page=1"
+  },
+  {
+    "id": 901,
+    "category": "Kuchnia",
+    "question": "Ile z sosów — beszamel, velouté, espagnole, pomidorowy i holenderski — to klasyczne emulsje masła i żółtek?",
+    "answer": 1,
+    "explanation": "Tylko sos holenderski powstaje przez emulgowanie masła z żółtkami.",
+    "source": "https://insights.ehl.edu/5-mother-sauces"
+  },
+  {
+    "id": 902,
+    "category": "Kuchnia",
+    "question": "Ile zer ma w oznaczeniu włoska mąka pszenna typu „doppio zero” do pizzy?",
+    "answer": 2,
+    "explanation": "Doppio zero oznacza typ 00. Oznaczenie typu odnosi się do zawartości popiołu, a nie do samej drobności przemiału.",
+    "source": "https://www.pizzanapoletana.org/public/pdf/Disciplinare_AVPN_2022.pdf#page=4"
+  },
+  {
+    "id": 903,
+    "category": "Kuchnia",
+    "question": "Ile procent odtłuszczonej suchej masy kakaowej (nie licząc samego tłuszczu kakaowego) zawiera klasyczna biała czekolada?",
+    "answer": 0,
+    "explanation": "Klasyczna biała czekolada zawiera tłuszcz kakaowy, ale nie dodaje się do niej odtłuszczonych stałych składników kakao.",
+    "source": "https://www.phillipschocolate.com/blogs/news/what-is-white-chocolate"
+  },
+  {
+    "id": 904,
+    "category": "Kuchnia",
+    "question": "Ile mililitrów włoskiego wermutu (np. marki Martini) przewiduje oficjalny przepis IBA na koktajl Espresso Martini?",
+    "answer": 0,
+    "explanation": "Drink składa się z wódki, likieru kawowego, espresso i syropu cukrowego — słowo „Martini” w nazwie pochodzi wyłącznie od kształtu kieliszka.",
+    "source": "https://iba-world.com/iba-cocktail/espresso-martini/"
+  },
+  {
+    "id": 905,
+    "category": "Biologia",
+    "question": "Z ilu gatunków drzewa zbiera się zarówno zielone, jak i naturalnie czarne oliwki?",
+    "answer": 1,
+    "explanation": "To owoce tej samej oliwki europejskiej — zielone zbiera się niedojrzałe, a czarne dopiero po pełnym dojrzeniu na drzewie.",
+    "source": "https://carapelli.com/frequently-asked-questions-about-black-olive-tree/"
+  },
+  {
+    "id": 906,
+    "category": "Kuchnia polska",
+    "question": "Z ilu podstawowych składników (nie licząc ewentualnych dodatków smakowych, jak kakao czy sok z cytryny) składa się klasyczny polski kogel-mogel?",
+    "answer": 2,
+    "explanation": "Wyłącznie z surowego żółtka jajka oraz cukru, utartych razem na puszysty krem.",
+    "source": "https://kuron.com.pl/artykuly/przepisy/desery/kogel-mogel/"
+  },
+  {
+    "id": 907,
+    "category": "Kuchnia",
+    "question": "Ile żółtek jaj dodaje się do klasycznej francuskiej bezy (np. na tort Pawłowej)?",
+    "answer": 0,
+    "explanation": "Beza powstaje wyłącznie z białek i cukru — nawet odrobina tłuszczu z żółtka potrafi zepsuć ubijanie sztywnej piany.",
+    "source": "https://www.cordonbleu.edu/news/technique-making-french-meringue/en"
+  },
+  {
+    "id": 908,
+    "category": "Geografia",
+    "question": "W ilu oficjalnych regionach świata wolno zgodnie z unijnym prawem chronionej nazwy pochodzenia (AOP) produkować wino musujące pod nazwą „Champagne” (szampan)?",
+    "answer": 1,
+    "explanation": "Wyłącznie we francuskiej Szampanii — pozostałe wina robione tą samą metodą noszą inne nazwy, np. Crémant, Cava czy Franciacorta.",
+    "source": "https://www.champagne.fr/en/about-champagne/a-great-blended-wine/the-champagne-region"
+  },
+  {
+    "id": 909,
+    "category": "Biologia",
+    "question": "Ile dni pozostaje otwarty pojedynczy kwiat storczyka waniliowego, dając plantatorom okno na jego ręczne zapylenie?",
+    "answer": 1,
+    "explanation": "Kwiat otwiera się o świcie i więdnie po południu tego samego dnia — jeśli nie zostanie wtedy zapylony, opada i nie wyda laski wanilii.",
+    "source": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/vanilla/"
+  },
+  {
+    "id": 910,
+    "category": "Kuchnia",
+    "question": "Ile odrębnych fermentacji alkoholowych przechodzi naturalne wino musujące typu Pét-Nat (metoda ancestralna), butelkowane jeszcze podczas pracy drożdży?",
+    "answer": 1,
+    "explanation": "W odróżnieniu od szampana z drugą fermentacją w butelce, Pét-Nat zamyka się kapslem jeszcze w trakcie pierwszej i jedynej fermentacji.",
+    "source": "https://morenaturalwine.com/en-pl/blogs/natural-wine/pet-what-the-lowdown-on-pet-nat"
   }
 ]
